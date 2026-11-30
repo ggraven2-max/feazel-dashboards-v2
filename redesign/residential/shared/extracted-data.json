@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "builtAt": "2026-11-25T14:04:26.697Z",
+    "builtAt": "2026-11-30T14:16:38.499Z",
     "pipelineVersion": "2.0.0",
     "lob": "residential",
     "lastBuiltProjects": [
@@ -13,45 +13,45 @@
       {
         "id": "installs-ytd",
         "version": "1.0-rules-encoded",
-        "elapsedMs": 158,
-        "builtAt": "2026-11-25T14:04:26.697Z"
+        "elapsedMs": 183,
+        "builtAt": "2026-11-30T14:16:38.499Z"
       },
       {
         "id": "sales-overview",
         "version": "1.0-rules-encoded",
-        "elapsedMs": 719,
-        "builtAt": "2026-11-25T14:04:26.697Z"
+        "elapsedMs": 827,
+        "builtAt": "2026-11-30T14:16:38.499Z"
       },
       {
         "id": "revenue-forecast",
         "version": "V5-baseline-2026-05-04-shell-1.1",
-        "elapsedMs": 2364,
-        "builtAt": "2026-11-25T14:04:26.697Z"
+        "elapsedMs": 2592,
+        "builtAt": "2026-11-30T14:16:38.499Z"
       },
       {
         "id": "backlog",
         "version": "1.0-rules-encoded",
-        "elapsedMs": 23,
-        "builtAt": "2026-11-25T14:04:26.697Z"
+        "elapsedMs": 24,
+        "builtAt": "2026-11-30T14:16:38.499Z"
       }
     ]
   },
   "INSTALLS_YTD": {
     "_source": "calculator/installs-ytd.js v1.0-rules-encoded",
     "title": "Residential Installs YTD",
-    "subtitle": "Invoiced Jobs - Jan 06, 2026 - Nov 24, 2026 - De-Duplicated at Job Level - 4,578 Jobs - 14 Markets - 34 PMs",
-    "generated": "2026-11-25",
+    "subtitle": "Invoiced Jobs - Jan 06, 2026 - Nov 25, 2026 - De-Duplicated at Job Level - 4,611 Jobs - 14 Markets - 35 PMs",
+    "generated": "2026-11-30",
     "headerMeta": {
-      "trueRevenue": 89026147.4,
-      "uniqueJobs": 4578,
+      "trueRevenue": 89798457.82,
+      "uniqueJobs": 4611,
       "markets": 14,
-      "pms": 34,
+      "pms": 35,
       "medianComplete": 28.4,
       "avgStart": 26.5,
-      "multiTradeJobs": 1620,
-      "singleTradeJobs": 2958,
-      "multiTradePct": 35.4,
-      "lastBuild": "2026-11-25T14:04:26.697Z"
+      "multiTradeJobs": 1635,
+      "singleTradeJobs": 2976,
+      "multiTradePct": 35.5,
+      "lastBuild": "2026-11-30T14:16:38.499Z"
     },
     "tabs": [
       {
@@ -94,12 +94,12 @@
     "kpis": [
       {
         "label": "True Revenue",
-        "value": "$89.03M",
-        "sub": "4,578 unique jobs invoiced"
+        "value": "$89.80M",
+        "sub": "4,611 unique jobs invoiced"
       },
       {
         "label": "Avg Contract Value",
-        "value": "$19,447",
+        "value": "$19,475",
         "sub": "Per job (deduped)"
       },
       {
@@ -114,30 +114,30 @@
       },
       {
         "label": "Multi-Trade Jobs",
-        "value": "1,620",
-        "sub": "35.4% of book"
+        "value": "1,635",
+        "sub": "35.5% of book"
       },
       {
         "label": "Single-Trade Jobs",
-        "value": "2,958",
-        "sub": "64.6% of book"
+        "value": "2,976",
+        "sub": "64.5% of book"
       }
     ],
     "kpisMultiTrade": [
       {
         "label": "Multi-Trade Avg Contract",
-        "value": "$24,323",
-        "sub": "+45.0% vs single-trade"
+        "value": "$24,361",
+        "sub": "+45.1% vs single-trade"
       },
       {
         "label": "Single-Trade Avg Contract",
-        "value": "$16,776",
+        "value": "$16,790",
         "sub": "Baseline ticket"
       },
       {
         "label": "Completion Time Gap",
         "value": "+20.8d",
-        "sub": "MT 42.4d vs ST 21.7d"
+        "sub": "MT 42.4d vs ST 21.6d"
       }
     ],
     "monthly": [
@@ -235,9 +235,9 @@
         "m": "2026-11",
         "label": "November",
         "key": "2026-11",
-        "rev": 8552707.21,
-        "jobs": 410,
-        "med": 33.2,
+        "rev": 9325017.63,
+        "jobs": 443,
+        "med": 32.6,
         "start": 27.3
       }
     ],
@@ -271,7 +271,7 @@
               9087763.55,
               9372427.08,
               12163438.13,
-              8552707.21
+              9325017.63
             ]
           },
           {
@@ -287,7 +287,7 @@
               451,
               484,
               619,
-              410
+              443
             ]
           }
         ]
@@ -321,7 +321,7 @@
               29.5,
               28.7,
               32.5,
-              33.2
+              32.6
             ]
           },
           {
@@ -351,13 +351,13 @@
           {
             "label": "Multi-Trade",
             "data": [
-              1620
+              1635
             ]
           },
           {
             "label": "Single-Trade",
             "data": [
-              2958
+              2976
             ]
           }
         ]
@@ -378,11 +378,11 @@
           {
             "label": "Jobs",
             "data": [
-              1030,
-              112,
-              102,
-              94,
-              30,
+              1040,
+              113,
+              103,
+              95,
+              31,
               26,
               24,
               19
@@ -412,17 +412,17 @@
           {
             "label": "MT %",
             "data": [
-              36.5,
-              30.9,
-              47.5,
-              30.7,
-              38.7,
-              39.5,
-              28.1,
+              36.7,
+              31.1,
+              47.1,
+              31,
+              38.4,
+              39.4,
+              28.4,
               30,
-              21.6,
-              32.5,
-              42.9,
+              21.5,
+              32.3,
+              42.5,
               40,
               41.7,
               100
@@ -453,9 +453,9 @@
             "label": "MT Median",
             "data": [
               46.6,
-              43.4,
+              43.5,
               58.6,
-              22.2,
+              22.5,
               25.4,
               35.7,
               41.6,
@@ -471,17 +471,17 @@
           {
             "label": "ST Median",
             "data": [
-              21.6,
-              25,
-              31.4,
+              21.5,
+              25.4,
+              31.5,
               18.7,
               14.6,
               13.6,
               24.4,
               22.7,
               19.6,
-              16.5,
-              18.1,
+              16.4,
+              19.5,
               32.6,
               35.6,
               0
@@ -511,17 +511,17 @@
           {
             "label": "Revenue",
             "data": [
-              34346614.96,
-              12104494.73,
-              7497485.42,
-              6689468.27,
-              5875083.02,
-              4676172.23,
-              4498281.38,
+              34729233.83,
+              12302411.48,
+              7542736.51,
+              6710521.27,
+              5911115.07,
+              4692363.12,
+              4542204.44,
               4086688.85,
-              3003030.85,
-              2873335.2,
-              2077618.93,
+              3007530.85,
+              2888759.2,
+              2087019.64,
               633235.35,
               630943.8,
               33694.41
@@ -554,7 +554,7 @@
               30.5,
               29.5,
               42.4,
-              20.4,
+              20.5,
               19.5,
               20.5,
               28.4,
@@ -592,21 +592,21 @@
           {
             "label": "Fractional Revenue",
             "data": [
-              7471121.23,
-              7266952.33,
-              5980360.27,
-              5398575.76,
-              4839181.8,
-              4698555.57,
-              4337605.01,
-              4056597.24,
-              3855260.15,
-              3693429.72,
+              7524958.44,
+              7320519.11,
+              6028595.27,
+              5425544.01,
+              4960610.26,
+              4783808.65,
+              4359566.54,
+              4072788.13,
+              3886566.37,
+              3717747.3,
               3196925.47,
-              3053560.39,
+              3058060.39,
               2999113.41,
-              2870978.98,
-              2748525.61
+              2907011.03,
+              2812554.11
             ]
           }
         ]
@@ -647,7 +647,8 @@
           "Neil Laux",
           "Justin Milliron",
           "Chris Atkins",
-          "Spencer Boyette"
+          "Spencer Boyette",
+          "Richard Lenyk"
         ],
         "datasets": [
           {
@@ -655,62 +656,62 @@
             "data": [
               {
                 "x": 32.5,
-                "y": 7471121.23,
-                "wos": 488,
+                "y": 7524958.44,
+                "wos": 492,
                 "name": "Mason Bryant"
               },
               {
-                "x": 29.6,
-                "y": 7266952.33,
-                "wos": 456,
+                "x": 29.5,
+                "y": 7320519.11,
+                "wos": 459,
                 "name": "Eric Isakov"
               },
               {
-                "x": 33.5,
-                "y": 5980360.27,
-                "wos": 413,
+                "x": 33.1,
+                "y": 6028595.27,
+                "wos": 416,
                 "name": "Richard Williams"
               },
               {
-                "x": 32.5,
-                "y": 5398575.76,
-                "wos": 331,
+                "x": 32.6,
+                "y": 5425544.01,
+                "wos": 333,
                 "name": "Landon Little"
               },
               {
                 "x": 33.7,
-                "y": 4839181.8,
-                "wos": 554,
+                "y": 4960610.26,
+                "wos": 563,
                 "name": "Drew Bailey"
               },
               {
                 "x": 32.6,
-                "y": 4698555.57,
-                "wos": 280,
+                "y": 4783808.65,
+                "wos": 285,
                 "name": "Brandon Skrzypek"
               },
               {
                 "x": 30.5,
-                "y": 4337605.01,
-                "wos": 357,
+                "y": 4359566.54,
+                "wos": 358,
                 "name": "Joseph Yager"
               },
               {
                 "x": 21.5,
-                "y": 4056597.24,
-                "wos": 296,
+                "y": 4072788.13,
+                "wos": 297,
                 "name": "Alex Dubanoski"
               },
               {
-                "x": 46.4,
-                "y": 3855260.15,
-                "wos": 385,
+                "x": 45.7,
+                "y": 3886566.37,
+                "wos": 387,
                 "name": "Shawn Oehlstrom"
               },
               {
                 "x": 35.4,
-                "y": 3693429.72,
-                "wos": 361,
+                "y": 3717747.3,
+                "wos": 362,
                 "name": "Jason Andrews-INACTIVE"
               },
               {
@@ -721,8 +722,8 @@
               },
               {
                 "x": 22.4,
-                "y": 3053560.39,
-                "wos": 228,
+                "y": 3058060.39,
+                "wos": 230,
                 "name": "Kaden Carter"
               },
               {
@@ -732,21 +733,21 @@
                 "name": "Brady Weingartner"
               },
               {
-                "x": 20.5,
-                "y": 2870978.98,
-                "wos": 253,
+                "x": 20.1,
+                "y": 2907011.03,
+                "wos": 255,
                 "name": "Galo Munive"
               },
               {
                 "x": 27.5,
-                "y": 2748525.61,
-                "wos": 176,
+                "y": 2812554.11,
+                "wos": 179,
                 "name": "Malik Ford"
               },
               {
                 "x": 20.5,
-                "y": 2635510.11,
-                "wos": 201,
+                "y": 2650934.11,
+                "wos": 202,
                 "name": "Joseph Jones"
               },
               {
@@ -768,21 +769,21 @@
                 "name": "Abraham Santiago"
               },
               {
-                "x": 56.7,
-                "y": 1867019.69,
-                "wos": 166,
+                "x": 57.1,
+                "y": 1887371.06,
+                "wos": 170,
                 "name": "Daniel Galli"
               },
               {
                 "x": 21.5,
-                "y": 1583364.38,
-                "wos": 151,
+                "y": 1592765.09,
+                "wos": 152,
                 "name": "Michael Blevins"
               },
               {
                 "x": 19.5,
-                "y": 1532394.86,
-                "wos": 111,
+                "y": 1522908.87,
+                "wos": 110,
                 "name": "Adam Marrero-INACTIVE"
               },
               {
@@ -793,8 +794,8 @@
               },
               {
                 "x": 28.5,
-                "y": 972143.45,
-                "wos": 68,
+                "y": 994104.98,
+                "wos": 69,
                 "name": "Austin Weingartner-INACTIVE"
               },
               {
@@ -805,14 +806,14 @@
               },
               {
                 "x": 42.5,
-                "y": 734166.09,
-                "wos": 81,
+                "y": 771966.09,
+                "wos": 82,
                 "name": "(Unassigned)"
               },
               {
-                "x": 100.6,
-                "y": 545223.41,
-                "wos": 47,
+                "x": 99.1,
+                "y": 559168.28,
+                "wos": 48,
                 "name": "Michael McLaughlin"
               },
               {
@@ -822,15 +823,15 @@
                 "name": "Cody Mitchell-INACTIVE"
               },
               {
-                "x": 20,
-                "y": 467351.39,
-                "wos": 21,
+                "x": 21.5,
+                "y": 488404.39,
+                "wos": 23,
                 "name": "Nathaniel Pardes"
               },
               {
-                "x": 56.6,
-                "y": 462753.13,
-                "wos": 63,
+                "x": 55.7,
+                "y": 464003.13,
+                "wos": 64,
                 "name": "Mike Scott"
               },
               {
@@ -846,16 +847,22 @@
                 "name": "Justin Milliron"
               },
               {
-                "x": 49.1,
-                "y": 273709.23,
-                "wos": 45,
+                "x": 49.5,
+                "y": 298026.82,
+                "wos": 46,
                 "name": "Chris Atkins"
               },
               {
-                "x": 22.1,
-                "y": 257927.94,
-                "wos": 12,
+                "x": 28.5,
+                "y": 277109.74,
+                "wos": 13,
                 "name": "Spencer Boyette"
+              },
+              {
+                "x": 26.6,
+                "y": 64704.56,
+                "wos": 5,
+                "name": "Richard Lenyk"
               }
             ]
           }
@@ -887,14 +894,14 @@
           {
             "label": "Revenue",
             "data": [
-              63317558.05,
-              15537820.68,
-              4987887.29,
+              63793552.57,
+              15738585.19,
+              5020450.34,
               1186423.82,
-              967320.4,
+              976565.9,
               769465.21,
-              431527.56,
-              413282.34,
+              469327.56,
+              429225.18,
               406662.67,
               284395.1,
               272489.87,
@@ -941,8 +948,8 @@
               70.4,
               55.5,
               66.6,
-              72.6,
-              48.9,
+              70.6,
+              47.4,
               77.1,
               41.5,
               49.5,
@@ -978,14 +985,14 @@
           {
             "label": "Jobs",
             "data": [
-              1399,
-              1166,
+              1405,
+              1169,
               514,
-              414,
-              366,
+              423,
+              376,
               318,
-              271,
-              76,
+              275,
+              77,
               23,
               20,
               9,
@@ -1023,7 +1030,7 @@
               26.6,
               31.6,
               29.5,
-              38,
+              37.4,
               127.5,
               34,
               39.6,
@@ -1057,11 +1064,11 @@
               39.1,
               31.7,
               29.2,
-              39.4,
-              34.2,
+              39.2,
+              34.3,
               36.5,
-              33.6,
-              46.1,
+              34.5,
+              46.8,
               60.9,
               30,
               33.3,
@@ -1094,14 +1101,14 @@
             "data": [
               {
                 "x": 31.6,
-                "y": 19825.22,
-                "jobs": 1399,
+                "y": 19858.89,
+                "jobs": 1405,
                 "name": "Brandon Vera"
               },
               {
                 "x": 24.6,
-                "y": 19846.36,
-                "jobs": 1166,
+                "y": 19820.52,
+                "jobs": 1169,
                 "name": "David Schwan"
               },
               {
@@ -1112,14 +1119,14 @@
               },
               {
                 "x": 27.5,
-                "y": 19647.28,
-                "jobs": 414,
+                "y": 19701.39,
+                "jobs": 423,
                 "name": "Allison Webb"
               },
               {
                 "x": 26.6,
-                "y": 19362.92,
-                "jobs": 366,
+                "y": 19414.03,
+                "jobs": 376,
                 "name": "Ethan Wolfe"
               },
               {
@@ -1130,14 +1137,14 @@
               },
               {
                 "x": 29.5,
-                "y": 19383.55,
-                "jobs": 271,
+                "y": 19622.06,
+                "jobs": 275,
                 "name": "Thomas Hayes"
               },
               {
-                "x": 38,
-                "y": 18526.08,
-                "jobs": 76,
+                "x": 37.4,
+                "y": 18558.9,
+                "jobs": 77,
                 "name": "Bruce Lemon Jr."
               },
               {
@@ -1193,78 +1200,78 @@
         "rows": [
           [
             "Columbus",
-            1717,
-            34346614.96,
-            20003.85,
+            1733,
+            34729233.83,
+            20039.95,
             30.5,
             28.1,
-            36.5,
+            36.7,
             46.6,
-            21.6
+            21.5
           ],
           [
             "Detroit Metro",
-            643,
-            12104494.73,
-            18825.03,
+            649,
+            12302411.48,
+            18955.95,
             29.5,
             33.3,
-            30.9,
-            43.4,
-            25
+            31.1,
+            43.5,
+            25.4
           ],
           [
             "Cleveland",
-            413,
-            7497485.42,
-            18153.72,
+            416,
+            7542736.51,
+            18131.58,
             42.4,
-            37.6,
-            47.5,
+            37.7,
+            47.1,
             58.6,
-            31.4
+            31.5
           ],
           [
             "Nashville",
-            293,
-            6689468.27,
-            22830.95,
-            20.4,
+            294,
+            6710521.27,
+            22824.9,
+            20.5,
             20.1,
-            30.7,
-            22.2,
+            31,
+            22.5,
             18.7
           ],
           [
             "DC Metro",
-            313,
-            5875083.02,
-            18770.23,
+            315,
+            5911115.07,
+            18765.44,
             19.5,
-            19.9,
-            38.7,
+            19.8,
+            38.4,
             25.4,
             14.6
           ],
           [
             "Richmond",
-            220,
-            4676172.23,
-            21255.33,
+            221,
+            4692363.12,
+            21232.41,
             20.5,
-            16.1,
-            39.5,
+            16.2,
+            39.4,
             35.7,
             13.6
           ],
           [
             "Cincinnati",
-            235,
-            4498281.38,
-            19141.62,
+            236,
+            4542204.44,
+            19246.63,
             28.4,
-            24.1,
-            28.1,
+            24,
+            28.4,
             41.6,
             24.4
           ],
@@ -1281,36 +1288,36 @@
           ],
           [
             "Raleigh",
-            176,
-            3003030.85,
-            17062.68,
+            177,
+            3007530.85,
+            16991.7,
             21.5,
-            20.8,
-            21.6,
+            20.7,
+            21.5,
             35.1,
             19.6
           ],
           [
             "Knoxville",
-            166,
-            2873335.2,
-            17309.25,
+            167,
+            2888759.2,
+            17297.96,
             20.5,
             14.8,
-            32.5,
+            32.3,
             27.5,
-            16.5
+            16.4
           ],
           [
             "Greenville",
-            112,
-            2077618.93,
-            18550.17,
+            113,
+            2087019.64,
+            18469.2,
             21.5,
             17.1,
-            42.9,
+            42.5,
             26.5,
-            18.1
+            19.5
           ],
           [
             "NOVA",
@@ -1362,93 +1369,93 @@
         "rows": [
           [
             "Mason Bryant",
-            488,
-            418,
-            7471121.23,
-            15309.67,
+            492,
+            421,
+            7524958.44,
+            15294.63,
             32.5,
-            24.3
+            24.4
           ],
           [
             "Eric Isakov",
-            456,
-            372,
-            7266952.33,
-            15936.3,
-            29.6,
-            25.1
+            459,
+            375,
+            7320519.11,
+            15948.84,
+            29.5,
+            25
           ],
           [
             "Richard Williams",
-            413,
-            369,
-            5980360.27,
-            14480.29,
-            33.5,
-            28.7
+            416,
+            372,
+            6028595.27,
+            14491.82,
+            33.1,
+            28.6
           ],
           [
             "Landon Little",
-            331,
-            297,
-            5398575.76,
-            16309.9,
-            32.5,
+            333,
+            299,
+            5425544.01,
+            16292.92,
+            32.6,
             27.8
           ],
           [
             "Drew Bailey",
-            554,
-            497,
-            4839181.8,
-            8734.99,
+            563,
+            505,
+            4960610.26,
+            8811.03,
             33.7,
-            25.8
+            25.6
           ],
           [
             "Brandon Skrzypek",
-            280,
-            272,
-            4698555.57,
-            16780.56,
+            285,
+            276,
+            4783808.65,
+            16785.29,
             32.6,
-            31.8
+            31.9
           ],
           [
             "Joseph Yager",
-            357,
-            280,
-            4337605.01,
-            12150.15,
+            358,
+            281,
+            4359566.54,
+            12177.56,
             30.5,
-            22.6
+            22.5
           ],
           [
             "Alex Dubanoski",
-            296,
-            215,
-            4056597.24,
-            13704.72,
+            297,
+            216,
+            4072788.13,
+            13713.09,
             21.5,
-            16.5
+            16.6
           ],
           [
             "Shawn Oehlstrom",
-            385,
-            287,
-            3855260.15,
-            10013.66,
-            46.4,
-            39.4
+            387,
+            289,
+            3886566.37,
+            10042.81,
+            45.7,
+            39.3
           ],
           [
             "Jason Andrews-INACTIVE",
-            361,
-            302,
-            3693429.72,
-            10231.11,
+            362,
+            303,
+            3717747.3,
+            10270.02,
             35.4,
-            35.9
+            36
           ],
           [
             "Alejandro Alvarado",
@@ -1461,12 +1468,12 @@
           ],
           [
             "Kaden Carter",
-            228,
-            182,
-            3053560.39,
-            13392.81,
+            230,
+            183,
+            3058060.39,
+            13295.91,
             22.4,
-            21.1
+            21
           ],
           [
             "Brady Weingartner",
@@ -1479,28 +1486,28 @@
           ],
           [
             "Galo Munive",
-            253,
-            196,
-            2870978.98,
-            11347.74,
-            20.5,
-            22.6
+            255,
+            198,
+            2907011.03,
+            11400.04,
+            20.1,
+            22.5
           ],
           [
             "Malik Ford",
-            176,
-            168,
-            2748525.61,
-            15616.62,
+            179,
+            171,
+            2812554.11,
+            15712.59,
             27.5,
             28.9
           ],
           [
             "Joseph Jones",
-            201,
-            157,
-            2635510.11,
-            13111.99,
+            202,
+            158,
+            2650934.11,
+            13123.44,
             20.5,
             14.6
           ],
@@ -1533,30 +1540,30 @@
           ],
           [
             "Daniel Galli",
-            166,
-            132,
-            1867019.69,
-            11247.11,
-            56.7,
-            42.2
+            170,
+            134,
+            1887371.06,
+            11102.18,
+            57.1,
+            42.7
           ],
           [
             "Michael Blevins",
-            151,
-            99,
-            1583364.38,
-            10485.86,
+            152,
+            100,
+            1592765.09,
+            10478.72,
             21.5,
             17.3
           ],
           [
             "Adam Marrero-INACTIVE",
-            111,
-            91,
-            1532394.86,
-            13805.36,
+            110,
+            90,
+            1522908.87,
+            13844.63,
             19.5,
-            19.6
+            19.5
           ],
           [
             "Levi Nieman - INACTIVE",
@@ -1569,12 +1576,12 @@
           ],
           [
             "Austin Weingartner-INACTIVE",
-            68,
-            65,
-            972143.45,
-            14296.23,
+            69,
+            66,
+            994104.98,
+            14407.32,
             28.5,
-            22.7
+            22.5
           ],
           [
             "Chad Williams",
@@ -1587,21 +1594,21 @@
           ],
           [
             "(Unassigned)",
-            81,
-            74,
-            734166.09,
-            9063.78,
+            82,
+            75,
+            771966.09,
+            9414.22,
             42.5,
-            35.4
+            35.9
           ],
           [
             "Michael McLaughlin",
-            47,
-            47,
-            545223.41,
-            11600.5,
-            100.6,
-            63
+            48,
+            48,
+            559168.28,
+            11649.34,
+            99.1,
+            63.5
           ],
           [
             "Cody Mitchell-INACTIVE",
@@ -1614,21 +1621,21 @@
           ],
           [
             "Nathaniel Pardes",
-            21,
-            18,
-            467351.39,
-            22254.83,
-            20,
-            24.4
+            23,
+            19,
+            488404.39,
+            21234.97,
+            21.5,
+            23.8
           ],
           [
             "Mike Scott",
+            64,
             63,
-            62,
-            462753.13,
-            7345.29,
-            56.6,
-            32.3
+            464003.13,
+            7250.05,
+            55.7,
+            32
           ],
           [
             "Neil Laux",
@@ -1650,21 +1657,30 @@
           ],
           [
             "Chris Atkins",
-            45,
-            40,
-            273709.23,
-            6082.43,
-            49.1,
-            47.3
+            46,
+            41,
+            298026.82,
+            6478.84,
+            49.5,
+            47.6
           ],
           [
             "Spencer Boyette",
-            12,
-            12,
-            257927.94,
-            21494,
-            22.1,
-            24.6
+            13,
+            13,
+            277109.74,
+            21316.13,
+            28.5,
+            24.8
+          ],
+          [
+            "Richard Lenyk",
+            5,
+            5,
+            64704.56,
+            12940.91,
+            26.6,
+            15
           ]
         ]
       },
@@ -1681,23 +1697,23 @@
         "rows": [
           [
             "Roofing",
-            4109,
-            63317558.05,
-            15409.48,
+            4138,
+            63793552.57,
+            15416.52,
             27.7
           ],
           [
             "Gutters",
-            1639,
-            15537820.68,
-            9480.06,
+            1655,
+            15738585.19,
+            9509.72,
             36.5
           ],
           [
             "Siding",
-            511,
-            4987887.29,
-            9761.03,
+            515,
+            5020450.34,
+            9748.45,
             53.5
           ],
           [
@@ -1709,9 +1725,9 @@
           ],
           [
             "Masonry",
-            86,
-            967320.4,
-            11247.91,
+            87,
+            976565.9,
+            11224.9,
             55.5
           ],
           [
@@ -1723,17 +1739,17 @@
           ],
           [
             "Rack Mounted Solar",
-            38,
-            431527.56,
-            11355.99,
-            72.6
+            39,
+            469327.56,
+            12034.04,
+            70.6
           ],
           [
             "Painting",
-            32,
-            413282.34,
-            12915.07,
-            48.9
+            33,
+            429225.18,
+            13006.82,
+            47.4
           ],
           [
             "GAF Solar",
@@ -1823,23 +1839,23 @@
         "rows": [
           [
             "Brandon Vera",
-            1399,
-            27735484.01,
-            19825.22,
+            1405,
+            27901738.75,
+            19858.89,
             "31.6d",
-            "27.6d",
+            "27.7d",
             39.1,
-            19825.22
+            19858.89
           ],
           [
             "David Schwan",
-            1166,
-            23140857.96,
-            19846.36,
+            1169,
+            23170182.67,
+            19820.52,
             "24.6d",
             "24.1d",
             31.7,
-            19846.36
+            19820.52
           ],
           [
             "Amanda Wade - INACTIVE",
@@ -1853,23 +1869,23 @@
           ],
           [
             "Allison Webb",
-            414,
-            8133975.53,
-            19647.28,
+            423,
+            8333686.13,
+            19701.39,
             "27.5d",
-            "20.9d",
-            39.4,
-            19647.28
+            "21.1d",
+            39.2,
+            19701.39
           ],
           [
             "Ethan Wolfe",
-            366,
-            7086829.94,
-            19362.92,
+            376,
+            7299673.75,
+            19414.03,
             "26.6d",
-            "21d",
-            34.2,
-            19362.92
+            "21.1d",
+            34.3,
+            19414.03
           ],
           [
             "Bradley Essex - INACTIVE",
@@ -1883,23 +1899,23 @@
           ],
           [
             "Thomas Hayes",
-            271,
-            5252942.77,
-            19383.55,
+            275,
+            5396066.33,
+            19622.06,
             "29.5d",
-            "30.9d",
-            33.6,
-            19383.55
+            "30.6d",
+            34.5,
+            19622.06
           ],
           [
             "Bruce Lemon Jr.",
-            76,
-            1407981.98,
-            18526.08,
-            "38d",
-            "29.4d",
-            46.1,
-            18526.08
+            77,
+            1429034.98,
+            18558.9,
+            "37.4d",
+            "29.2d",
+            46.8,
+            18558.9
           ],
           [
             "Morgan Valois",
@@ -1978,8 +1994,8 @@
           [
             "Allison Webb",
             68,
-            30,
-            258,
+            31,
+            266,
             13,
             32,
             8,
@@ -1991,7 +2007,7 @@
             0,
             1,
             3,
-            414
+            423
           ],
           [
             "Amanda Wade - INACTIVE",
@@ -2051,10 +2067,10 @@
             "Brandon Vera",
             74,
             156,
-            343,
-            292,
+            345,
+            294,
             98,
-            158,
+            159,
             20,
             0,
             7,
@@ -2062,8 +2078,8 @@
             30,
             0,
             15,
-            206,
-            1399
+            207,
+            1405
           ],
           [
             "Brenda Dixon-INACTIVE",
@@ -2096,10 +2112,10 @@
             2,
             0,
             0,
-            1,
+            2,
             0,
             4,
-            76
+            77
           ],
           [
             "David Schwan",
@@ -2111,22 +2127,22 @@
             96,
             3,
             0,
-            48,
-            166,
+            49,
+            167,
             0,
             291,
-            81,
+            82,
             6,
-            1166
+            1169
           ],
           [
             "Ethan Wolfe",
             4,
-            20,
-            182,
+            22,
+            185,
             0,
             2,
-            154,
+            159,
             4,
             0,
             0,
@@ -2135,7 +2151,7 @@
             0,
             0,
             0,
-            366
+            376
           ],
           [
             "Jeff Craft",
@@ -2193,9 +2209,9 @@
           ],
           [
             "Thomas Hayes",
-            4,
+            5,
             10,
-            60,
+            63,
             0,
             3,
             185,
@@ -2207,43 +2223,43 @@
             0,
             0,
             1,
-            271
+            275
           ],
           [
             "Total",
-            235,
-            413,
-            1717,
-            313,
+            236,
+            416,
+            1733,
+            315,
             223,
-            643,
+            649,
             36,
             1,
-            112,
-            166,
+            113,
+            167,
             30,
-            293,
-            176,
-            220,
-            4578
+            294,
+            177,
+            221,
+            4611
           ]
         ]
       }
     ],
     "commentary": {
       "areasOfConcern": [
-        "Michael McLaughlin: 47 WOs, $545K revenue, 100.6-day median complete, top-volume PM with the slowest cycle in the network.",
+        "Michael McLaughlin: 48 WOs, $559K revenue, 99.1-day median complete, top-volume PM with the slowest cycle in the network.",
         "Multi-trade penalty is severe in 1 markets: NOVA MT 64.6d vs ST 32.6d.",
-        "Days to Start averages 26.5 days company-wide and 37.6 days in Cleveland (a sold job sits weeks before a crew touches it)."
+        "Days to Start averages 26.5 days company-wide and 37.7 days in Cleveland (a sold job sits weeks before a crew touches it)."
       ],
       "watchList": [
         "Gutters-only work runs at 36.5-day median complete versus 27.7 days for roofing, 32% slower cycle on the lowest-priced trade."
       ],
       "positivesToBuildOn": [
         "October delivered $12.16M across 619 invoiced jobs at 32.5-day median complete, the highest revenue month and one of the fastest cycles of the year.",
-        "DC Metro hits 19.5-day median complete and a $18,770 average contract on 313 jobs.",
-        "Multi-trade jobs carry a $24,323 average contract versus $16,776 for single-trade, a 45% revenue lift per job.",
-        "Nashville is the best-balanced market: 20.4-day median complete, 30.7% multi-trade attach, $22,831 average contract on 293 jobs."
+        "DC Metro hits 19.5-day median complete and a $18,765 average contract on 315 jobs.",
+        "Multi-trade jobs carry a $24,361 average contract versus $16,790 for single-trade, a 45% revenue lift per job.",
+        "Nashville is the best-balanced market: 20.5-day median complete, 31.0% multi-trade attach, $22,825 average contract on 294 jobs."
       ]
     }
   },
@@ -2252,8 +2268,8 @@
     "title": "Residential Sales Overview",
     "subtitle": "YTD 2026",
     "lastSigned": "2026-12-08",
-    "ytdDays": 328,
-    "rowCount": 5823,
+    "ytdDays": 333,
+    "rowCount": 5845,
     "tabs": [
       {
         "id": "overview",
@@ -2311,23 +2327,23 @@
     "kpis": [
       {
         "label": "Signed Contracts YTD",
-        "value": "$100.53M",
-        "sub": "5,823 signed contracts across 13 markets"
+        "value": "$100.90M",
+        "sub": "5,845 signed contracts across 13 markets"
       },
       {
         "label": "Sold",
-        "value": "$98.53M",
-        "sub": "5,720 deals | 98.2% of signed contracts"
+        "value": "$99.10M",
+        "sub": "5,751 deals | 98.4% of signed contracts"
       },
       {
         "label": "Production Review",
-        "value": "$1.65M",
-        "sub": "81 deals | Ops Review, PM Review, Contracted"
+        "value": "$1.21M",
+        "sub": "65 deals | Ops Review, PM Review, Contracted"
       },
       {
         "label": "Kicked Back",
-        "value": "$283K",
-        "sub": "17 deals | 0.3% of signed contracts",
+        "value": "$516K",
+        "sub": "24 deals | 0.4% of signed contracts",
         "trend": "negative"
       },
       {
@@ -2338,8 +2354,8 @@
       },
       {
         "label": "Avg Deal Size",
-        "value": "$17,265",
-        "sub": "Median: $16,007 | Install avg: $19,668"
+        "value": "$17,262",
+        "sub": "Median: $16,007 | Install avg: $19,678"
       },
       {
         "label": "Organization",
@@ -2348,30 +2364,30 @@
       },
       {
         "label": "Annualized Sales Rate",
-        "value": "~$111.88M",
-        "sub": "Based on 328 days YTD"
+        "value": "~$110.59M",
+        "sub": "Based on 333 days YTD"
       },
       {
         "label": "Install vs Repair",
         "value": "86.0% / 13.9%",
-        "sub": "5,005 installs | 811 repairs"
+        "sub": "5,024 installs | 815 repairs"
       }
     ],
     "pipelineBuckets": [
       {
         "label": "Sold",
-        "count": 5720,
-        "amount": 98529718.67
+        "count": 5751,
+        "amount": 99102582.95
       },
       {
         "label": "Production Review",
-        "count": 81,
-        "amount": 1651191.42
+        "count": 65,
+        "amount": 1208026.39
       },
       {
         "label": "Kicked Back",
-        "count": 17,
-        "amount": 282993.97
+        "count": 24,
+        "amount": 515995.55
       },
       {
         "label": "Sales Action",
@@ -2472,13 +2488,13 @@
         "key": "2026-07",
         "label": "July",
         "count": 605,
-        "amount": 11265564.01,
+        "amount": 11267364.01,
         "installs": 519,
         "repairs": 86,
-        "avgDeal": 18621,
+        "avgDeal": 18624,
         "repairPct": 14.2,
         "installAvg": 21241,
-        "repairAvg": 2811
+        "repairAvg": 2832
       },
       {
         "key": "2026-08",
@@ -2496,12 +2512,12 @@
         "key": "2026-09",
         "label": "September",
         "count": 667,
-        "amount": 11368181.31,
+        "amount": 11371681.31,
         "installs": 577,
         "repairs": 90,
-        "avgDeal": 17044,
+        "avgDeal": 17049,
         "repairPct": 13.5,
-        "installAvg": 19338,
+        "installAvg": 19344,
         "repairAvg": 2335
       },
       {
@@ -2519,14 +2535,14 @@
       {
         "key": "2026-11",
         "label": "November",
-        "count": 349,
-        "amount": 5996061.99,
-        "installs": 294,
-        "repairs": 49,
-        "avgDeal": 17181,
-        "repairPct": 14,
-        "installAvg": 19508,
-        "repairAvg": 1943
+        "count": 371,
+        "amount": 6353462.82,
+        "installs": 313,
+        "repairs": 53,
+        "avgDeal": 17125,
+        "repairPct": 14.3,
+        "installAvg": 19661,
+        "repairAvg": 1820
       },
       {
         "key": "2026-12",
@@ -2549,11 +2565,11 @@
         "2026-04": 4946562.91,
         "2026-05": 4246843.79,
         "2026-06": 4233213.92,
-        "2026-07": 4797515.11,
+        "2026-07": 4799315.11,
         "2026-08": 4803321.2,
-        "2026-09": 4451311.08,
-        "2026-10": 4254145.9,
-        "2026-11": 1980609.62,
+        "2026-09": 4454811.08,
+        "2026-10": 4270383.62,
+        "2026-11": 2146695.98,
         "2026-12": 3412
       },
       "Insurance": {
@@ -2567,7 +2583,7 @@
         "2026-08": 4512423.02,
         "2026-09": 4823468.3,
         "2026-10": 5324992.77,
-        "2026-11": 1747575.01,
+        "2026-11": 1998305.71,
         "2026-12": 0
       },
       "Retail-Financing": {
@@ -2581,28 +2597,28 @@
         "2026-08": 1752357.96,
         "2026-09": 1920264.53,
         "2026-10": 1704788.34,
-        "2026-11": 943137.04,
+        "2026-11": 1033269.29,
         "2026-12": 0
       }
     },
     "jobTypeTotals": [
       {
         "jobType": "Insurance",
-        "count": 2196,
-        "amount": 45707326.52,
+        "count": 2208,
+        "amount": 45958057.22,
         "avg": 20814
       },
       {
         "jobType": "Retail-No Financing",
-        "count": 2912,
-        "amount": 39800182.55,
-        "avg": 13668
+        "count": 2927,
+        "amount": 39987806.63,
+        "avg": 13662
       },
       {
         "jobType": "Retail-Financing",
-        "count": 619,
-        "amount": 13206884.93,
-        "avg": 21336
+        "count": 623,
+        "amount": 13297017.18,
+        "avg": 21344
       }
     ],
     "weeklyTrend": [
@@ -2759,7 +2775,7 @@
       {
         "w": 31,
         "count": 128,
-        "amount": 2876686.42
+        "amount": 2878486.42
       },
       {
         "w": 32,
@@ -2789,7 +2805,7 @@
       {
         "w": 37,
         "count": 140,
-        "amount": 2227000.09
+        "amount": 2230500.09
       },
       {
         "w": 38,
@@ -2828,23 +2844,23 @@
       },
       {
         "w": 45,
-        "count": 134,
-        "amount": 2406093.36
+        "count": 135,
+        "amount": 2424381.67
       },
       {
         "w": 46,
-        "count": 97,
-        "amount": 1422103.66
+        "count": 96,
+        "amount": 1399986.79
       },
       {
         "w": 47,
-        "count": 99,
-        "amount": 1854815.6
+        "count": 107,
+        "amount": 1967958.3
       },
       {
         "w": 48,
-        "count": 19,
-        "amount": 313049.37
+        "count": 33,
+        "amount": 561136.06
       },
       {
         "w": 50,
@@ -2866,42 +2882,42 @@
       "rows": [
         [
           "Columbus",
-          39469422.91,
-          2157,
-          18298,
-          1853,
-          298,
+          39674041.14,
+          2170,
+          18283,
+          1865,
+          299,
           13.8,
           11
         ],
         [
           "Detroit Metro",
-          13845797.76,
-          861,
-          16081,
-          712,
-          149,
-          17.3,
+          13894597.76,
+          863,
+          16100,
+          715,
+          148,
+          17.1,
           5
         ],
         [
           "Cleveland",
-          11136202.76,
-          669,
-          16646,
-          579,
-          90,
+          11220355.38,
+          673,
+          16672,
+          582,
+          91,
           13.5,
           15
         ],
         [
           "Nashville",
-          6855011.85,
-          377,
-          18183,
-          296,
+          6872160.85,
+          378,
+          18180,
+          297,
           81,
-          21.5,
+          21.4,
           5
         ],
         [
@@ -2909,9 +2925,9 @@
           6080989.76,
           415,
           14653,
-          323,
-          92,
-          22.2,
+          322,
+          93,
+          22.4,
           9
         ],
         [
@@ -2919,26 +2935,26 @@
           5466857.43,
           248,
           22044,
-          236,
+          237,
           11,
           4.4,
           26
         ],
         [
           "Cincinnati",
-          5034665.97,
-          303,
-          16616,
-          271,
-          32,
-          10.6,
+          5035315.97,
+          304,
+          16564,
+          270,
+          34,
+          11.2,
           6
         ],
         [
           "Dayton",
-          4303941.48,
+          4304224.61,
           259,
-          16618,
+          16619,
           229,
           30,
           11.6,
@@ -2956,12 +2972,12 @@
         ],
         [
           "Raleigh",
-          2713656.39,
-          199,
-          13636,
-          178,
+          2720704.24,
+          200,
+          13604,
+          179,
           21,
-          10.6,
+          10.5,
           6
         ],
         [
@@ -3007,73 +3023,73 @@
       "rows": [
         {
           "branch": "Columbus",
-          "opps": 3654,
-          "soldAmt": 22158380.23,
-          "closePct": 41.7,
-          "nsli": 6064
+          "opps": 3656,
+          "soldAmt": 22405393.41,
+          "closePct": 42,
+          "nsli": 6128
         },
         {
           "branch": "Detroit",
-          "opps": 1624,
-          "soldAmt": 10559619.25,
-          "closePct": 43.8,
-          "nsli": 6502
+          "opps": 1629,
+          "soldAmt": 10570877.25,
+          "closePct": 43.7,
+          "nsli": 6489
         },
         {
           "branch": "Cleveland",
-          "opps": 1247,
-          "soldAmt": 6644251.04,
-          "closePct": 35.4,
-          "nsli": 5328
+          "opps": 1251,
+          "soldAmt": 6778186.01,
+          "closePct": 35.9,
+          "nsli": 5418
         },
         {
           "branch": "DC Metro",
-          "opps": 1013,
-          "soldAmt": 4005377.85,
+          "opps": 1016,
+          "soldAmt": 4025398.04,
           "closePct": 32.2,
-          "nsli": 3954
+          "nsli": 3962
         },
         {
           "branch": "Cincinnati",
-          "opps": 820,
-          "soldAmt": 3868998.27,
+          "opps": 824,
+          "soldAmt": 3858685.27,
           "closePct": 31.7,
-          "nsli": 4718
+          "nsli": 4683
         },
         {
           "branch": "Nashville",
           "opps": 583,
-          "soldAmt": 3704392.47,
-          "closePct": 42.7,
-          "nsli": 6354
+          "soldAmt": 3746712.85,
+          "closePct": 42.9,
+          "nsli": 6427
         },
         {
           "branch": "Dayton",
-          "opps": 480,
-          "soldAmt": 2188600.12,
-          "closePct": 31.3,
-          "nsli": 4560
+          "opps": 482,
+          "soldAmt": 2239925.36,
+          "closePct": 31.7,
+          "nsli": 4647
         },
         {
           "branch": "Raleigh",
-          "opps": 444,
-          "soldAmt": 1690860.86,
-          "closePct": 32.4,
-          "nsli": 3808
+          "opps": 442,
+          "soldAmt": 1740174,
+          "closePct": 33.3,
+          "nsli": 3937
         },
         {
           "branch": "Richmond",
-          "opps": 183,
+          "opps": 185,
           "soldAmt": 1431035.94,
-          "closePct": 42.6,
-          "nsli": 7820
+          "closePct": 42.2,
+          "nsli": 7735
         },
         {
           "branch": "Greenville",
-          "opps": 221,
+          "opps": 223,
           "soldAmt": 1296749.7,
-          "closePct": 38,
-          "nsli": 5868
+          "closePct": 37.7,
+          "nsli": 5815
         },
         {
           "branch": "Knoxville",
@@ -3084,51 +3100,51 @@
         },
         {
           "branch": "Grand Rapids",
-          "opps": 109,
+          "opps": 110,
           "soldAmt": 391221.74,
-          "closePct": 24.8,
-          "nsli": 3589
+          "closePct": 24.5,
+          "nsli": 3557
         }
       ],
       "totals": {
-        "opps": 10532,
-        "soldAmt": 58912763.74,
-        "closePct": 38.5,
-        "nsli": 5594
+        "opps": 10555,
+        "soldAmt": 59457635.84,
+        "closePct": 38.7,
+        "nsli": 5633
       },
-      "source": "Closing Percent By Branch-2026-11-25-09-00-06.xlsx",
+      "source": "Closing Percent By Branch-2026-11-30-09-01-47.xlsx",
       "format": "per-opportunity"
     },
     "marketKickbacks": [
       {
         "market": "Cleveland",
-        "kicked": 5,
-        "kickedAmount": 101201.34
+        "kicked": 8,
+        "kickedAmount": 187592.01
+      },
+      {
+        "market": "Columbus",
+        "kicked": 7,
+        "kickedAmount": 172599.46
+      },
+      {
+        "market": "Dayton",
+        "kicked": 3,
+        "kickedAmount": 50683.24
       },
       {
         "market": "Raleigh",
-        "kicked": 3,
+        "kicked": 2,
         "kickedAmount": 11673.48
       },
       {
         "market": "Cincinnati",
-        "kicked": 2,
-        "kickedAmount": 49993.66
-      },
-      {
-        "market": "Columbus",
-        "kicked": 2,
-        "kickedAmount": 62891.17
-      },
-      {
-        "market": "Detroit Metro",
-        "kicked": 2,
-        "kickedAmount": 37042
-      },
-      {
-        "market": "Dayton",
         "kicked": 1,
-        "kickedAmount": 1400
+        "kickedAmount": 19067.66
+      },
+      {
+        "market": "Richmond",
+        "kicked": 1,
+        "kickedAmount": 9259.32
       }
     ],
     "marketJobTypeChart": {
@@ -3151,6 +3167,20 @@
     },
     "topPeople": [
       {
+        "name": "Storm Drumm",
+        "amount": 2559987.84,
+        "count": 164,
+        "avg": 15610,
+        "medDays": 3,
+        "jt": {
+          "Retail-Financing": 28,
+          "Retail-No Financing": 95,
+          "Insurance": 39
+        },
+        "installs": 150,
+        "repairs": 14
+      },
+      {
         "name": "Kevin Ditty",
         "amount": 2542250.12,
         "count": 126,
@@ -3165,31 +3195,17 @@
         "repairs": 22
       },
       {
-        "name": "Storm Drumm",
-        "amount": 2539062.82,
-        "count": 163,
-        "avg": 15577,
-        "medDays": 3,
-        "jt": {
-          "Retail-Financing": 28,
-          "Retail-No Financing": 93,
-          "Insurance": 39
-        },
-        "installs": 149,
-        "repairs": 14
-      },
-      {
         "name": "Brian Ogrin",
         "amount": 2362587.81,
         "count": 84,
         "avg": 28126,
         "medDays": 62,
         "jt": {
-          "Insurance": 57,
+          "Insurance": 58,
           "Retail-No Financing": 24,
           "Retail-Financing": 1
         },
-        "installs": 76,
+        "installs": 77,
         "repairs": 6
       },
       {
@@ -3235,10 +3251,24 @@
         "repairs": 4
       },
       {
+        "name": "Bill Applegate",
+        "amount": 2004865.8,
+        "count": 96,
+        "avg": 20884,
+        "medDays": 39,
+        "jt": {
+          "Insurance": 61,
+          "Retail-No Financing": 28,
+          "Retail-Financing": 1
+        },
+        "installs": 78,
+        "repairs": 14
+      },
+      {
         "name": "Frank Drummond",
-        "amount": 1986722.47,
-        "count": 153,
-        "avg": 12985,
+        "amount": 1988153.47,
+        "count": 154,
+        "avg": 12910,
         "medDays": 6,
         "jt": {
           "Retail-No Financing": 90,
@@ -3246,76 +3276,62 @@
           "Retail-Financing": 6
         },
         "installs": 111,
-        "repairs": 42
-      },
-      {
-        "name": "Bill Applegate",
-        "amount": 1960481.72,
-        "count": 93,
-        "avg": 21080,
-        "medDays": 37,
-        "jt": {
-          "Insurance": 61,
-          "Retail-No Financing": 28,
-          "Retail-Financing": 1
-        },
-        "installs": 76,
-        "repairs": 14
+        "repairs": 43
       },
       {
         "name": "Caleb Severance",
-        "amount": 1814166.59,
+        "amount": 1828029.53,
         "count": 84,
-        "avg": 21597,
+        "avg": 21762,
         "medDays": 2,
         "jt": {
           "Retail-No Financing": 57,
-          "Retail-Financing": 23,
-          "Insurance": 1
+          "Retail-Financing": 24,
+          "Insurance": 2
         },
         "installs": 74,
         "repairs": 10
       },
       {
-        "name": "Clay Hastings",
-        "amount": 1741397.12,
-        "count": 93,
-        "avg": 18725,
-        "medDays": 7,
-        "jt": {
-          "Retail-No Financing": 31,
-          "Insurance": 33,
-          "Retail-Financing": 28
-        },
-        "installs": 85,
-        "repairs": 8
-      },
-      {
         "name": "Dave Norris",
-        "amount": 1730886.73,
-        "count": 127,
-        "avg": 13629,
+        "amount": 1767206.73,
+        "count": 129,
+        "avg": 13699,
         "medDays": 14,
         "jt": {
           "Retail-No Financing": 79,
           "Retail-Financing": 2,
           "Insurance": 46
         },
-        "installs": 90,
+        "installs": 92,
         "repairs": 37
       },
       {
+        "name": "Clay Hastings",
+        "amount": 1760507.12,
+        "count": 94,
+        "avg": 18729,
+        "medDays": 7,
+        "jt": {
+          "Retail-No Financing": 31,
+          "Insurance": 33,
+          "Retail-Financing": 28
+        },
+        "installs": 86,
+        "repairs": 8
+      },
+      {
         "name": "Cole Burgess",
-        "amount": 1688866.84,
-        "count": 91,
-        "avg": 18559,
+        "amount": 1724366.84,
+        "count": 93,
+        "avg": 18542,
         "medDays": 3,
         "jt": {
           "Retail-No Financing": 67,
           "Retail-Financing": 16,
           "Insurance": 7
         },
-        "installs": 81,
+        "installs": 83,
         "repairs": 10
       },
       {
@@ -3326,11 +3342,11 @@
         "medDays": 3,
         "jt": {
           "Retail-No Financing": 73,
-          "Insurance": 3,
+          "Insurance": 4,
           "Retail-Financing": 21
         },
-        "installs": 84,
-        "repairs": 14
+        "installs": 85,
+        "repairs": 13
       },
       {
         "name": "Derrick Sieber",
@@ -3361,6 +3377,20 @@
         "repairs": 5
       },
       {
+        "name": "Matt Busch",
+        "amount": 1582960,
+        "count": 96,
+        "avg": 16489,
+        "medDays": 4,
+        "jt": {
+          "Retail-No Financing": 63,
+          "Retail-Financing": 13,
+          "Insurance": 16
+        },
+        "installs": 79,
+        "repairs": 17
+      },
+      {
         "name": "Michael Conley-INACTIVE",
         "amount": 1575836.27,
         "count": 92,
@@ -3373,20 +3403,6 @@
         },
         "installs": 86,
         "repairs": 6
-      },
-      {
-        "name": "Matt Busch",
-        "amount": 1547260,
-        "count": 95,
-        "avg": 16287,
-        "medDays": 4,
-        "jt": {
-          "Retail-No Financing": 63,
-          "Retail-Financing": 13,
-          "Insurance": 16
-        },
-        "installs": 78,
-        "repairs": 17
       },
       {
         "name": "Mark Daggett",
@@ -3423,7 +3439,7 @@
         "avg": 13604,
         "medDays": 10,
         "jt": {
-          "Retail-No Financing": 48,
+          "Retail-No Financing": 50,
           "Insurance": 58,
           "Retail-Financing": 2
         },
@@ -3513,31 +3529,31 @@
           "label": "Retail-No Fin",
           "median": 5,
           "mean": 22,
-          "count": 2720
+          "count": 2735
         },
         {
           "label": "Retail-Fin",
           "median": 3,
           "mean": 17,
-          "count": 604
+          "count": 608
         },
         {
           "label": "Insurance",
           "median": 27,
           "mean": 63,
-          "count": 2052
+          "count": 2064
         },
         {
           "label": "Repair",
           "median": 3,
           "mean": 15,
-          "count": 751
+          "count": 753
         },
         {
           "label": "Install",
           "median": 10,
           "mean": 41,
-          "count": 4710
+          "count": 4730
         }
       ],
       "byMarket": [
@@ -3551,25 +3567,25 @@
           "market": "Nashville",
           "median": 5,
           "mean": 21,
-          "count": 360
+          "count": 361
         },
         {
           "market": "Detroit Metro",
           "median": 5,
           "mean": 23,
-          "count": 818
+          "count": 821
         },
         {
           "market": "Cincinnati",
           "median": 6,
           "mean": 29,
-          "count": 300
+          "count": 301
         },
         {
           "market": "Raleigh",
           "median": 6,
           "mean": 45,
-          "count": 193
+          "count": 194
         },
         {
           "market": "DC Metro",
@@ -3581,7 +3597,7 @@
           "market": "Columbus",
           "median": 11,
           "mean": 39,
-          "count": 1980
+          "count": 1992
         },
         {
           "market": "Knoxville",
@@ -3599,7 +3615,7 @@
           "market": "Cleveland",
           "median": 15,
           "mean": 41,
-          "count": 609
+          "count": 612
         },
         {
           "market": "NOVA",
@@ -3895,7 +3911,7 @@
           "target": 1976307
         }
       ],
-      "recent4WkAvg": 898345.16
+      "recent4WkAvg": 983123.29
     },
     "budgetRecovery": {
       "fullYearBudget": 125890005,
@@ -4161,143 +4177,143 @@
     },
     "pathToPlan": {
       "_comment": "Generated by build-path-to-plan.py from live V5 output. Conversion rates are survivorship-biased optimistic; see the module docstring. V5 remains the forecast of record.",
-      "generatedAt": "2026-11-24T09:04:42-05:00",
-      "modelRunDate": "2026-11-23",
+      "generatedAt": "2026-11-25T09:04:26-05:00",
+      "modelRunDate": "2026-11-24",
       "fiscalYear": 2026,
       "gap": {
         "fullYearBudget": 123956895,
-        "invoicedYtd": 89752345,
-        "stillToInvoice": 34204550,
-        "daysRemaining": 38,
+        "invoicedYtd": 90463025,
+        "stillToInvoice": 33493870,
+        "daysRemaining": 37,
         "weeksRemaining": 6
       },
       "bridge": {
         "rows": [
           {
             "label": "In Progress",
-            "amount": 7837785,
-            "convertPct": 84.4,
-            "lands": 6612784,
+            "amount": 7460290,
+            "convertPct": 83.7,
+            "lands": 6242818,
             "note": "Already installing. Needs completion and billing only."
           },
           {
             "label": "Not Started",
-            "amount": 8497387,
-            "convertPct": 63.5,
-            "lands": 5397550,
+            "amount": 8686664,
+            "convertPct": 62.4,
+            "lands": 5417898,
             "note": "Sold and processed, awaiting schedule. Throughput decides this."
           },
           {
             "label": "Sold Not Processed",
-            "amount": 1842328,
-            "convertPct": 63.5,
-            "lands": 1170249,
+            "amount": 1708412,
+            "convertPct": 62.4,
+            "lands": 1065542,
             "note": "Signed but not yet a job. Processing delay is pure lost time."
           }
         ],
-        "alreadySoldLands": 13180583,
-        "mustBeNewlySoldNet": 21023967,
-        "mustBeNewlySoldGross": 66461433,
-        "meanCapturePct": 31.6
+        "alreadySoldLands": 12726259,
+        "mustBeNewlySoldNet": 20767611,
+        "mustBeNewlySoldGross": 68277077,
+        "meanCapturePct": 30.4
       },
       "sellingWindow": {
         "weeks": [
           {
-            "weekStart": "11/23/2026",
-            "daysToYearEnd": 38,
-            "capturePct": 63.5,
-            "valueOfOneMillion": 635201
+            "weekStart": "11/24/2026",
+            "daysToYearEnd": 37,
+            "capturePct": 62.4,
+            "valueOfOneMillion": 623703
           },
           {
-            "weekStart": "11/30/2026",
-            "daysToYearEnd": 31,
-            "capturePct": 53.7,
-            "valueOfOneMillion": 536619
+            "weekStart": "12/01/2026",
+            "daysToYearEnd": 30,
+            "capturePct": 52.2,
+            "valueOfOneMillion": 521559
           },
           {
-            "weekStart": "12/07/2026",
-            "daysToYearEnd": 24,
-            "capturePct": 39.6,
-            "valueOfOneMillion": 395722
+            "weekStart": "12/08/2026",
+            "daysToYearEnd": 23,
+            "capturePct": 38.2,
+            "valueOfOneMillion": 382061
           },
           {
-            "weekStart": "12/14/2026",
-            "daysToYearEnd": 17,
-            "capturePct": 24,
-            "valueOfOneMillion": 239944
+            "weekStart": "12/15/2026",
+            "daysToYearEnd": 16,
+            "capturePct": 22.1,
+            "valueOfOneMillion": 221121
           },
           {
-            "weekStart": "12/21/2026",
-            "daysToYearEnd": 10,
-            "capturePct": 8.4,
-            "valueOfOneMillion": 83934
+            "weekStart": "12/22/2026",
+            "daysToYearEnd": 9,
+            "capturePct": 7.2,
+            "valueOfOneMillion": 71939
           },
           {
-            "weekStart": "12/28/2026",
-            "daysToYearEnd": 3,
-            "capturePct": 0.6,
-            "valueOfOneMillion": 6045
+            "weekStart": "12/29/2026",
+            "daysToYearEnd": 2,
+            "capturePct": 0.4,
+            "valueOfOneMillion": 3920
           }
         ],
-        "belowThreeQuartersFrom": "11/23/2026",
-        "belowHalfFrom": "12/07/2026"
+        "belowThreeQuartersFrom": "11/24/2026",
+        "belowHalfFrom": "12/08/2026"
       },
       "pullForward": {
-        "backlogTotal": 18177500,
-        "perDay": 141618,
-        "perWeek": 996709,
+        "backlogTotal": 17855366,
+        "perDay": 137145,
+        "perWeek": 1005272,
         "leverageCurve": [
           {
-            "daysBeforeYearEnd": 38,
-            "onDate": "11/23/2026",
-            "worthPerDay": 141618
+            "daysBeforeYearEnd": 37,
+            "onDate": "11/24/2026",
+            "worthPerDay": 137145
           },
           {
             "daysBeforeYearEnd": 30,
             "onDate": "12/01/2026",
-            "worthPerDay": 183956
+            "worthPerDay": 180734
           },
           {
             "daysBeforeYearEnd": 21,
             "onDate": "12/10/2026",
-            "worthPerDay": 335368
+            "worthPerDay": 331610
           },
           {
             "daysBeforeYearEnd": 14,
             "onDate": "12/17/2026",
-            "worthPerDay": 405044
+            "worthPerDay": 400994
           },
           {
             "daysBeforeYearEnd": 7,
             "onDate": "12/24/2026",
-            "worthPerDay": 499611
+            "worthPerDay": 485362
           }
         ],
-        "strandedBacklog": 4996917,
+        "strandedBacklog": 5129108,
         "completedAwaitingInvoice": {
-          "total": 2208251,
-          "jobs": 97,
-          "medianAgeDays": 6,
+          "total": 2020234,
+          "jobs": 85,
+          "medianAgeDays": 7,
           "agingBuckets": [
             {
               "bucket": "0-15 days",
-              "jobs": 60,
-              "amount": 1245156
+              "jobs": 49,
+              "amount": 1077103
             },
             {
               "bucket": "15-30 days",
-              "jobs": 15,
-              "amount": 468778
+              "jobs": 16,
+              "amount": 510836
             },
             {
               "bucket": "30-60 days",
-              "jobs": 8,
-              "amount": 209819
+              "jobs": 7,
+              "amount": 193839
             },
             {
               "bucket": "60-90 days",
-              "jobs": 4,
-              "amount": 123726
+              "jobs": 3,
+              "amount": 77686
             },
             {
               "bucket": "over 90 days",
@@ -4308,23 +4324,23 @@
           "byReason": [
             {
               "reason": "Pending Supplement",
-              "jobs": 32,
-              "amount": 983445
+              "jobs": 29,
+              "amount": 892270
             },
             {
               "reason": "Ready to Invoice",
-              "jobs": 47,
-              "amount": 933068
+              "jobs": 39,
+              "amount": 869316
             },
             {
               "reason": "Accounting Kickback",
               "jobs": 12,
-              "amount": 219315
+              "amount": 221742
             },
             {
               "reason": "Unspecified",
-              "jobs": 6,
-              "amount": 72422
+              "jobs": 5,
+              "amount": 36906
             }
           ],
           "note": "Work finished but not invoiced. No selling and no scheduling required, only the blocking process cleared."
@@ -4332,79 +4348,79 @@
         "note": "Revenue moved into 2026 by finishing and billing existing work sooner. Requires no new selling."
       },
       "capacity": {
-        "requiredPerWeek": 11076906,
-        "demonstratedPerWeek": 1923764,
-        "liftRequiredPct": 475.8,
-        "trendPerWeek": -209601
+        "requiredPerWeek": 11379513,
+        "demonstratedPerWeek": 1959616,
+        "liftRequiredPct": 480.7,
+        "trendPerWeek": -200901
       },
       "scenarios": [
         {
           "name": "Hold current pace",
-          "weeklySales": 1923764,
-          "newSalesRevenue": 3651304,
-          "landsAt": 106584232,
+          "weeklySales": 1959616,
+          "newSalesRevenue": 3576299,
+          "landsAt": 106765583,
           "note": "Trailing 4-week average, carried flat."
         },
         {
           "name": "Stretch +15%",
-          "weeklySales": 2212329,
-          "newSalesRevenue": 4199000,
-          "landsAt": 107131927,
+          "weeklySales": 2253558,
+          "newSalesRevenue": 4112744,
+          "landsAt": 107302028,
           "note": "Ambitious but inside what the team has produced before."
         },
         {
           "name": "Required to hit plan",
-          "weeklySales": 11076906,
-          "newSalesRevenue": 21023967,
+          "weeklySales": 11379513,
+          "newSalesRevenue": 20767611,
           "landsAt": 123956895,
           "note": "What closing the full gap by selling alone would take."
         }
       ],
       "modelComparison": {
-        "v5FullYear": 91925950,
-        "paceLandingZone": 106584232,
+        "v5FullYear": 92275646,
+        "paceLandingZone": 106765583,
         "note": "V5 is the forecast of record. The pace landing zone runs higher because these conversion rates are drawn from jobs that did invoice and because V5 also carries a declining sales trend."
       },
       "verdict": {
         "band": "not-reachable",
         "headline": "Plan is not reachable by selling alone. Closing the gap needs a production pull-forward, a budget reset, or both.",
         "reasons": [
-          "Required $11,076,906/wk against a demonstrated $1,923,764/wk, a 476% lift.",
-          "Sales are trending down $209,601 per week, not flat.",
-          "After 11/23/2026, under 75% of what is sold still invoices this year.",
-          "$13,180,583 of the gap is already sold and needs production, not selling."
+          "Required $11,379,513/wk against a demonstrated $1,959,616/wk, a 481% lift.",
+          "Sales are trending down $200,901 per week, not flat.",
+          "After 11/24/2026, under 75% of what is sold still invoices this year.",
+          "$12,726,259 of the gap is already sold and needs production, not selling."
         ]
       }
     },
     "commentary": {
       "whatsWorking": [
-        "Sales Trajectory: Monthly sales moved from January $3.26M to December $3K (-100%). Annualized run rate: $111.88M.",
-        "Premium Deal Types: Insurance averages $20,814 per deal. Retail-Financing averages $21,336 (highest per-deal value). Retail-No Financing averages $13,668 (the volume engine).",
-        "Sold Conversion: 5,720 of 5,823 signed contracts (98.2%) have made it to Sold status for $98.53M in confirmed sales."
+        "Sales Trajectory: Monthly sales moved from January $3.26M to December $3K (-100%). Annualized run rate: $110.59M.",
+        "Premium Deal Types: Insurance averages $20,814 per deal. Retail-Financing averages $21,344 (highest per-deal value). Retail-No Financing averages $13,662 (the volume engine).",
+        "Sold Conversion: 5,751 of 5,845 signed contracts (98.4%) have made it to Sold status for $99.10M in confirmed sales."
       ],
       "whatNeedsAttention": [
-        "Kickback Concentration: Cleveland has the most kickbacks (5, $101K). Total company kickbacks: 17 worth $283K.",
-        "Production Review Queue: 81 deals worth $1.65M sitting in Production Review. Watch for backlog growth, it delays revenue recognition."
+        "Kickback Concentration: Cleveland has the most kickbacks (8, $188K). Total company kickbacks: 24 worth $516K.",
+        "Production Review Queue: 65 deals worth $1.21M sitting in Production Review. Watch for backlog growth, it delays revenue recognition."
       ],
       "criticalRisks": [
         "Cleveland Kickback Concentration drives the company's largest single-market rework volume.",
-        "Pipeline kickbacks company-wide: 17 kickbacks totaling $283K.",
-        "Production Review backlog: 81 deals ($1.65M)."
+        "Pipeline kickbacks company-wide: 24 kickbacks totaling $516K.",
+        "Production Review backlog: 65 deals ($1.21M)."
       ],
       "strengthsToAmplify": [
-        "Retail Velocity: 4d median close on 3,324 retail deals.",
-        "Insurance Density: $20,814 avg on 2,196 deals = $45.71M; +20% lift = ~$9.14M.",
-        "Financing Lifts Ticket: Retail-Financing averages $21,336, highest per-deal value."
+        "Retail Velocity: 4d median close on 3,343 retail deals.",
+        "Insurance Density: $20,814 avg on 2,208 deals = $45.96M; +20% lift = ~$9.19M.",
+        "Financing Lifts Ticket: Retail-Financing averages $21,344, highest per-deal value."
       ],
       "fixList": [
         "Cleveland Pipeline Kickback Intervention, pull every kickback and categorize root cause.",
-        "Production Review Bottleneck, 81 deals; add temporary PM capacity.",
-        "Financing Push, 619 financing deals YTD (10.6%) at $21,336 avg. Target 15% mix."
+        "Production Review Bottleneck, 65 deals; add temporary PM capacity.",
+        "Financing Push, 623 financing deals YTD (10.7%) at $21,344 avg. Target 15% mix."
       ],
       "actionPlan": {
         "thisWeek": [
           "Cleveland Pipeline Kickback Review, meet with branch leadership.",
-          "Production Review Surge Plan, 81 deals ($1.65M) in queue."
+          "Production Review Surge Plan, 65 deals ($1.21M) in queue."
         ],
         "thisMonth": [
           "Supplement Escalation SOP, 7/14/30 day cadence with carrier escalation.",
@@ -4414,7 +4430,7 @@
         ],
         "thisQuarter": [
           "Add Kickback Reason field to accounting workflow.",
-          "Repair Business Decision, 811 repairs YTD at ~$2,350 avg.",
+          "Repair Business Decision, 815 repairs YTD at ~$2,342 avg.",
           "Ops Capacity Planning, December hit 1 deals; summer typically exceeds spring."
         ]
       }
@@ -4422,8 +4438,8 @@
   },
   "REVENUE_FORECAST": {
     "title": "Residential Revenue Forecast",
-    "subtitle": "V5 Model with Job Type Analysis · Data as of November 24, 2026",
-    "runDate": "November 24, 2026",
+    "subtitle": "V5 Model with Job Type Analysis · Data as of November 25, 2026",
+    "runDate": "November 25, 2026",
     "tabs": [
       {
         "id": "executive",
@@ -4477,27 +4493,27 @@
     "kpis": [
       {
         "label": "YTD Sales (Created)",
-        "value": "$98.5M",
+        "value": "$99.1M",
         "sub": "Jobs processed into system"
       },
       {
         "label": "Invoiced YTD",
-        "value": "$90.46M",
-        "sub": "NetSuite AR · 5068 invoices booked"
+        "value": "$91.23M",
+        "sub": "NetSuite AR · 5103 invoices booked"
       },
       {
         "label": "4-Week Avg Weekly Sales",
         "value": "$2M",
-        "sub": "Trend: -200,901/week"
+        "sub": "Trend: -192,768/week"
       },
       {
         "label": "Current Week (Projected)",
         "value": "$1.6M",
-        "sub": "WTD: $297K"
+        "sub": "WTD: $530K"
       },
       {
         "label": "Annual Forecast",
-        "value": "$107.8M",
+        "value": "$107.6M",
         "sub": "Model invoiced revenue"
       },
       {
@@ -4507,20 +4523,20 @@
       },
       {
         "label": "Forecast vs Budget",
-        "value": "-$18.1M",
-        "sub": "14.4% under plan"
+        "value": "-$18.3M",
+        "sub": "14.5% under plan"
       },
       {
         "label": "Active Pipeline",
-        "value": "$17.9M",
+        "value": "$17.3M",
         "sub": "Backlog + IP + SNP"
       }
     ],
     "execSummary": {
       "budget": 125890005.2103,
-      "modelAnnualInvoiced": 107807944.8459,
-      "gap": 18082060.3644,
-      "narrative": "The V5 model projects $107.8M in annual invoiced revenue against a $125.9M plan. The challenge is timing, not volume: Q1 ramped slowly so Q2 invoicing will lag. If the current weekly pace of $2M holds, H2 should catch up as earlier sales convert to invoiced revenue."
+      "modelAnnualInvoiced": 107634520.3746,
+      "gap": 18255484.8357,
+      "narrative": "The V5 model projects $107.6M in annual invoiced revenue against a $125.9M plan. The challenge is timing, not volume: Q1 ramped slowly so Q2 invoicing will lag. If the current weekly pace of $2M holds, H2 should catch up as earlier sales convert to invoiced revenue."
     },
     "monthRevenue": {
       "april": {
@@ -4529,10 +4545,10 @@
         "netRevenue": -698354.2799999975,
         "beginningWip": 9104314.09,
         "endingWip": 0,
-        "materialCost": 4583617.0177,
-        "laborCost": 2782343.5648,
-        "grossProfit": -4197008.0024,
-        "grossMarginPct": -132.4415
+        "materialCost": 4581043.6967,
+        "laborCost": 2776063.0388,
+        "grossProfit": -4188154.1555,
+        "grossMarginPct": -132.1621
       },
       "may": {
         "invoiced": 8564976.120000001,
@@ -4540,16 +4556,16 @@
         "netRevenue": 8564976.120000001,
         "beginningWip": 0,
         "endingWip": 0,
-        "materialCost": 3366886.8117,
-        "laborCost": 2043764.9606,
-        "grossProfit": 6615974.5789,
-        "grossMarginPct": 55.0111
+        "materialCost": 3040984.9815,
+        "laborCost": 1842804.0786,
+        "grossProfit": 7384150.3358,
+        "grossMarginPct": 60.1906
       }
     },
     "weeklyTargetsHeader": {
-      "avgWeeklyNeed": 2057706.2267,
-      "recent4WkAvg": 1959615.945,
-      "gap": 98090.2817,
+      "avgWeeklyNeed": 2067416.3374,
+      "recent4WkAvg": 1974702.46,
+      "gap": 92713.8774,
       "productionAvgWeeklyNeed": 2317416.5713,
       "productionCycleStart": 14,
       "productionCycleComplete": 7,
@@ -4557,115 +4573,115 @@
     },
     "budgetRecoveryHeader": {
       "fullYearBudget": 125890005.2103,
-      "gap": 21012109.793,
+      "gap": 21042814.1342,
       "upliftPct": 1.3,
-      "aprilGap": 464158.3396,
+      "aprilGap": 494862.6809,
       "q1OriginalBudget": 103034403.7434,
       "q1Actual": 82486452.29,
       "q1Shortfall": 20547951.4534,
-      "recoveryRatio": 2.9885
+      "recoveryRatio": 2.9893
     },
     "profitabilitySummary": {
-      "combinedGP": 64512349.79,
-      "combinedGP_pct": 39.7427,
-      "combinedRevenue": 162324975.82,
+      "combinedGP": 64943850.96,
+      "combinedGP_pct": 39.8191,
+      "combinedRevenue": 163097286.24,
       "y2025_GP_pct": 41.5376,
       "y2025_revenue": 73942457.17,
       "y2025_jobs": 3481,
-      "y2026_GP_pct": 38.241,
-      "y2026_revenue": 88382518.65,
-      "y2026_jobs": 4528,
-      "materialCost": 60624544.46,
-      "laborCost": 36800262.87,
+      "y2026_GP_pct": 38.3938,
+      "y2026_revenue": 89154829.07,
+      "y2026_jobs": 4561,
+      "materialCost": 60878786.57,
+      "laborCost": 36891887.62,
       "commissions": 13790281.65,
-      "materialPctContract": 37.3476,
-      "laborPctContract": 22.6707,
-      "commissionPctContract": 8.4955
+      "materialPctContract": 37.3267,
+      "laborPctContract": 22.6196,
+      "commissionPctContract": 8.4552
     },
     "pipelineSnapshot": {
       "stages": [
         {
           "label": "New Sales",
-          "subtitle": "88 jobs · 3d avg",
-          "value": 1708412.33,
-          "jobs": 88,
+          "subtitle": "76 jobs · 5d avg",
+          "value": 1400342.8,
+          "jobs": 76,
           "color": "#3b82f6",
           "byMarket": [
             {
               "market": "Columbus",
-              "jobs": 41,
-              "value": 878945.32
+              "jobs": 40,
+              "value": 776279.03
             },
             {
               "market": "Cleveland",
-              "jobs": 14,
-              "value": 284251.98
+              "jobs": 12,
+              "value": 271744.63
             },
             {
               "market": "Detroit Metro",
-              "jobs": 10,
-              "value": 158767
-            },
-            {
-              "market": "Cincinnati",
-              "jobs": 6,
-              "value": 103299.72
-            },
-            {
-              "market": "Richmond",
-              "jobs": 4,
-              "value": 85961.86
-            },
-            {
-              "market": "Raleigh",
-              "jobs": 4,
-              "value": 53938.77
-            },
-            {
-              "market": "Dayton",
-              "jobs": 4,
-              "value": 52442.11
-            },
-            {
-              "market": "DC Metro",
-              "jobs": 4,
-              "value": 48485.19
+              "jobs": 11,
+              "value": 179665
             },
             {
               "market": "Nashville",
+              "jobs": 2,
+              "value": 59469.38
+            },
+            {
+              "market": "Dayton",
+              "jobs": 3,
+              "value": 50683.24
+            },
+            {
+              "market": "Cincinnati",
+              "jobs": 3,
+              "value": 22636.72
+            },
+            {
+              "market": "DC Metro",
+              "jobs": 2,
+              "value": 18932
+            },
+            {
+              "market": "Raleigh",
+              "jobs": 2,
+              "value": 11673.48
+            },
+            {
+              "market": "Richmond",
               "jobs": 1,
-              "value": 42320.38
+              "value": 9259.32
             }
           ],
-          "avgDays": 3.2,
-          "medianDays": 2
+          "avgDays": 4.8,
+          "medianDays": 5
         },
         {
           "label": "Backlog",
-          "subtitle": "395 jobs · 30d avg",
-          "value": 8686663.71,
-          "jobs": 395,
+          "subtitle": "399 jobs · 33d avg",
+          "value": 8857528.29,
+          "jobs": 399,
           "color": "#f97316",
           "byMarket": [
             {
               "market": "Columbus",
-              "jobs": 149,
-              "value": 3371261.3
+              "jobs": 147,
+              "value": 3422058.79
             },
             {
               "market": "Cleveland",
-              "jobs": 84,
-              "value": 1790412.44
+              "jobs": 88,
+              "value": 1876728.38
             },
             {
               "market": "Detroit Metro",
-              "jobs": 61,
-              "value": 1454595.28
+              "jobs": 60,
+              "value": 1456888.28
             },
             {
               "market": "Cincinnati",
               "jobs": 24,
-              "value": 472500
+              "value": 492738
             },
             {
               "market": "Nashville",
@@ -4675,27 +4691,27 @@
             {
               "market": "DC Metro",
               "jobs": 20,
-              "value": 337103.72
-            },
-            {
-              "market": "Knoxville",
-              "jobs": 14,
-              "value": 251371.88
+              "value": 349156.72
             },
             {
               "market": "Richmond",
-              "jobs": 8,
-              "value": 214111.48
+              "jobs": 11,
+              "value": 290314.02
+            },
+            {
+              "market": "Knoxville",
+              "jobs": 12,
+              "value": 209230.35
+            },
+            {
+              "market": "Raleigh",
+              "jobs": 11,
+              "value": 195668.05
             },
             {
               "market": "Dayton",
               "jobs": 8,
-              "value": 196511.35
-            },
-            {
-              "market": "Raleigh",
-              "jobs": 9,
-              "value": 180118.91
+              "value": 146068.35
             },
             {
               "market": "Greenville",
@@ -4703,25 +4719,25 @@
               "value": 23559.38
             }
           ],
-          "avgDays": 30.1,
-          "medianDays": 21
+          "avgDays": 32.7,
+          "medianDays": 25
         },
         {
           "label": "In Progress",
-          "subtitle": "245 jobs",
-          "value": 7460290.31,
-          "jobs": 245,
+          "subtitle": "229 jobs",
+          "value": 7053731.06,
+          "jobs": 229,
           "color": "#22c55e",
           "byMarket": [
             {
               "market": "Columbus",
-              "jobs": 96,
-              "value": 3016170.62
+              "jobs": 95,
+              "value": 2999875.49
             },
             {
               "market": "Cleveland",
-              "jobs": 65,
-              "value": 1687050.16
+              "jobs": 57,
+              "value": 1519126.11
             },
             {
               "market": "Nashville",
@@ -4730,13 +4746,13 @@
             },
             {
               "market": "Detroit Metro",
-              "jobs": 21,
-              "value": 543036.32
+              "jobs": 19,
+              "value": 482947.32
             },
             {
               "market": "Richmond",
-              "jobs": 16,
-              "value": 520472.73
+              "jobs": 12,
+              "value": 422391.06
             },
             {
               "market": "Cincinnati",
@@ -4745,23 +4761,28 @@
             },
             {
               "market": "DC Metro",
-              "jobs": 10,
-              "value": 333868.75
+              "jobs": 8,
+              "value": 276758.75
             },
             {
               "market": "Dayton",
-              "jobs": 6,
-              "value": 147762
+              "jobs": 7,
+              "value": 200247
             },
             {
               "market": "Raleigh",
               "jobs": 3,
-              "value": 87524.59
+              "value": 49327.59
             },
             {
               "market": "Grand Rapids",
-              "jobs": 3,
-              "value": 66478.03
+              "jobs": 2,
+              "value": 34676.1
+            },
+            {
+              "market": "Knoxville",
+              "jobs": 1,
+              "value": 10454.53
             }
           ],
           "avgDays": null,
@@ -4769,40 +4790,45 @@
         },
         {
           "label": "Completed",
-          "subtitle": "86 jobs",
-          "value": 1991249.89,
-          "jobs": 86,
+          "subtitle": "93 jobs",
+          "value": 2000687.23,
+          "jobs": 93,
           "color": "#a855f7",
           "byMarket": [
             {
               "market": "Columbus",
-              "jobs": 41,
-              "value": 944417.61
+              "jobs": 38,
+              "value": 765227.82
             },
             {
               "market": "Richmond",
-              "jobs": 11,
-              "value": 331098.41
-            },
-            {
-              "market": "Detroit Metro",
-              "jobs": 7,
-              "value": 226002.74
+              "jobs": 14,
+              "value": 412989.19
             },
             {
               "market": "Cleveland",
-              "jobs": 11,
-              "value": 191941.83
+              "jobs": 18,
+              "value": 324958.82
+            },
+            {
+              "market": "Detroit Metro",
+              "jobs": 6,
+              "value": 114881.99
             },
             {
               "market": "DC Metro",
-              "jobs": 4,
-              "value": 66473.02
+              "jobs": 5,
+              "value": 104508.97
             },
             {
-              "market": "Cincinnati",
+              "market": "Grand Rapids",
               "jobs": 2,
-              "value": 56212.06
+              "value": 75352.93
+            },
+            {
+              "market": "Raleigh",
+              "jobs": 2,
+              "value": 71961
             },
             {
               "market": "Dayton",
@@ -4810,37 +4836,32 @@
               "value": 49728.87
             },
             {
-              "market": "Grand Rapids",
-              "jobs": 1,
-              "value": 43551
+              "market": "Knoxville",
+              "jobs": 2,
+              "value": 41893.58
             },
             {
               "market": "Nashville",
-              "jobs": 2,
-              "value": 41690
+              "jobs": 1,
+              "value": 20637
             },
             {
-              "market": "Knoxville",
+              "market": "Cincinnati",
               "jobs": 2,
-              "value": 25630.58
+              "value": 17944
             },
             {
               "market": "Greenville",
-              "jobs": 2,
-              "value": 10003.77
-            },
-            {
-              "market": "Raleigh",
               "jobs": 1,
-              "value": 4500
+              "value": 603.06
             }
           ],
           "avgDays": null,
           "medianDays": null
         }
       ],
-      "totalJobs": 814,
-      "totalValue": 19846616.24
+      "totalJobs": 797,
+      "totalValue": 19312289.38
     },
     "commentary": {
       "actionableRecommendations": [
@@ -4872,74 +4893,74 @@
           [
             "Apr 2026",
             8201725.06,
-            19846616.24,
+            19312289.38,
             10113960.9,
-            7279530.5857,
-            -922194.4743
+            7282778.6564,
+            -918946.4036
           ],
           [
             "May 2026",
             14117621.6688,
-            19846616.24,
+            19312289.38,
             11714245.78,
-            9757958.9422,
-            -4359662.7266
+            9758084.3392,
+            -4359537.3296
           ],
           [
             "Jun 2026",
             14800571.2162,
-            19846616.24,
+            19312289.38,
             11845208.49,
-            11601101.6652,
-            -3199469.551
+            11600631.4512,
+            -3199939.7649
           ],
           [
             "Jul 2026",
             11641331.0926,
-            19846616.24,
+            19312289.38,
             11754306.81,
-            9188036.1843,
-            -2453294.9083
+            9187749.3525,
+            -2453581.7401
           ],
           [
             "Aug 2026",
             12738223.8858,
-            19846616.24,
-            10162045.12,
-            12679919.6764,
-            -58304.2093
+            19312289.38,
+            10162305.12,
+            12678899.1355,
+            -59324.7502
           ],
           [
             "Sep 2026",
             13673037.2551,
-            19846616.24,
-            12441316.71,
-            10992683.2343,
-            -2680354.0208
+            19312289.38,
+            12444816.71,
+            10996537.973,
+            -2676499.2821
           ],
           [
             "Oct 2026",
             13483638.9808,
-            19846616.24,
-            13133952.07,
-            3322415.9405,
-            -10161223.0402
+            19312289.38,
+            12825882.54,
+            3163455.5503,
+            -10320183.4305
           ],
           [
             "Nov 2026",
             12392297.9669,
-            19846616.24,
-            12158103.0127,
-            12323130.288,
-            -69167.6789
+            19312289.38,
+            12265929.6548,
+            12292425.9468,
+            -99872.0201
           ],
           [
             "Dec 2026",
             7988852.274,
-            19363869.6805,
-            8698806.4561,
-            8320482.7956,
-            331630.5216
+            19364299.3744,
+            8724719.1278,
+            8327907.9237,
+            339055.6497
           ]
         ]
       },
@@ -4956,66 +4977,66 @@
         "rows": [
           [
             "Apr 2026",
-            19846616.24,
-            7483765.3357,
-            922194.4743,
+            19312289.38,
+            7487013.4064,
+            918946.4036,
             10113960.9
           ],
           [
             "May 2026",
-            19846616.24,
-            9858945.5588,
+            19312289.38,
+            9859070.9559,
             0,
             11714245.78
           ],
           [
             "Jun 2026",
-            19846616.24,
-            10992943.4228,
-            95479.8872,
+            19312289.38,
+            10992473.2089,
+            95950.1011,
             11845208.49
           ],
           [
             "Jul 2026",
-            19846616.24,
-            11397513.7966,
+            19312289.38,
+            11397226.9649,
             0,
             11754306.81
           ],
           [
             "Aug 2026",
-            19846616.24,
-            10737246.3732,
+            19312289.38,
+            10736225.8323,
             0,
-            10162045.12
+            10162305.12
           ],
           [
             "Sep 2026",
-            19846616.24,
-            11561748.8027,
+            19312289.38,
+            11565603.5414,
             0,
-            12441316.71
+            12444816.71
           ],
           [
             "Oct 2026",
-            19846616.24,
-            12426730.0305,
-            0,
-            13133952.07
+            19312289.38,
+            12267769.6403,
+            5497.0297,
+            12825882.54
           ],
           [
             "Nov 2026",
-            19846616.24,
-            5981966.1159,
-            6805322.5118,
-            12158103.0127
+            19312289.38,
+            5886947.3364,
+            6900341.2912,
+            12265929.6548
           ],
           [
             "Dec 2026",
-            19363869.6805,
-            2434515.6024,
-            7633797.2368,
-            8698806.4561
+            19364299.3744,
+            2401202.381,
+            7667110.4582,
+            8724719.1278
           ]
         ]
       },
@@ -5032,87 +5053,87 @@
         "rows": [
           [
             "Jan 2026 [Actual]",
-            0.2139,
+            0.2137,
             3257140.76,
             3257140.76,
             3257140.76
           ],
           [
             "Feb 2026 [Actual]",
-            1.3068,
+            1.306,
             3101368.34,
             3101368.34,
             3101368.34
           ],
           [
             "Mar 2026 [Actual]",
-            2.5961,
+            2.5944,
             5679200.03,
             5679200.03,
             5679200.03
           ],
           [
             "Apr 2026 [Actual]",
-            9.2041,
+            9.1978,
             10113960.9,
             10113960.9,
             10113960.9
           ],
           [
             "May 2026 [Actual]",
-            13.482,
+            13.4728,
             11714245.78,
             11714245.78,
             11714245.78
           ],
           [
             "Jun 2026 [Actual]",
-            12.2591,
+            12.2508,
             11845208.49,
             11845208.49,
             11845208.49
           ],
           [
             "Jul 2026 [Actual]",
-            13.605,
+            13.5957,
             11754306.81,
             11754306.81,
             11754306.81
           ],
           [
             "Aug 2026 [Actual]",
-            13.4747,
-            10162045.12,
-            10162045.12,
-            10162045.12
+            13.4655,
+            10162305.12,
+            10162305.12,
+            10162305.12
           ],
           [
             "Sep 2026 [Actual]",
-            12.0342,
-            12441316.71,
-            12441316.71,
-            12441316.71
+            12.0941,
+            12444816.71,
+            12444816.71,
+            12444816.71
           ],
           [
             "Oct 2026 [Actual]",
-            11.3697,
-            13133952.07,
-            13133952.07,
-            13133952.07
+            11.3619,
+            12825882.54,
+            12825882.54,
+            12825882.54
           ],
           [
             "Nov 2026",
-            7.6753,
+            7.6701,
             0,
-            13397168.4895,
-            15312537.1393
+            13629860.7181,
+            15410724.6589
           ],
           [
             "Dec 2026",
-            2.7791,
+            2.7772,
             0,
-            4850854.5379,
-            5544372.3296
+            4935107.875,
+            5579924.1237
           ]
         ]
       },
@@ -5128,39 +5149,39 @@
         "rows": [
           [
             "Wk 11/22",
-            8478100.2117,
-            2836890.703,
-            5641209.5088
+            8555631.4176,
+            2862050.2528,
+            5693581.1648
           ],
           [
             "Wk 11/29",
-            6615305.25,
-            2213573.5002,
-            4401731.7497
+            6651098.6586,
+            2224941.4062,
+            4426157.2524
           ],
           [
             "Wk 12/06",
-            5870187.2653,
-            1964246.6191,
-            3905940.6461
+            5889285.555,
+            1970097.8676,
+            3919187.6875
           ],
           [
             "Wk 12/13",
-            5870187.2653,
-            1964246.6191,
-            3905940.6461
+            5889285.555,
+            1970097.8676,
+            3919187.6875
           ],
           [
             "Wk 12/20",
-            5870187.2653,
-            1964246.6191,
-            3905940.6461
+            5889285.555,
+            1970097.8676,
+            3919187.6875
           ],
           [
             "Wk 12/27",
-            4192990.9038,
-            1403033.2994,
-            2789957.6044
+            4206632.5393,
+            1407212.7625,
+            2799419.7768
           ]
         ]
       },
@@ -5178,27 +5199,27 @@
         "rows": [
           [
             "Insurance",
-            23790.9768,
+            23800.5675,
             18,
-            1321.7209,
-            40.1771,
-            43085458.94
+            1322.2537,
+            40.2084,
+            43507437.36
           ],
           [
             "Retail-Financing",
-            22375.1565,
+            22325.1197,
             18,
-            1243.0643,
-            60.8534,
-            12060209.36
+            1240.2844,
+            60.989,
+            12189515.36
           ],
           [
             "Retail-No Financing",
-            19245.5769,
+            19271.5882,
             18,
-            1069.1987,
-            60.673,
-            38375680.37
+            1070.6438,
+            60.7912,
+            38543176.37
           ]
         ]
       },
@@ -5219,24 +5240,24 @@
             13,
             4,
             18,
-            1811,
-            23790.9768
+            1828,
+            23800.5675
           ],
           [
             "Retail-Financing",
             13,
             5,
             18,
-            539,
-            22375.1565
+            546,
+            22325.1197
           ],
           [
             "Retail-No Financing",
             13,
             5,
             18,
-            1994,
-            19245.5769
+            2000,
+            19271.5882
           ],
           [
             "Repair",
@@ -5259,23 +5280,23 @@
         "rows": [
           [
             "Columbus",
-            149,
-            3371261.3
+            147,
+            3422058.79
           ],
           [
             "Cleveland",
-            84,
-            1790412.44
+            88,
+            1876728.38
           ],
           [
             "Detroit Metro",
-            61,
-            1454595.28
+            60,
+            1456888.28
           ],
           [
             "Cincinnati",
             24,
-            472500
+            492738
           ],
           [
             "Nashville",
@@ -5285,27 +5306,27 @@
           [
             "DC Metro",
             20,
-            337103.72
-          ],
-          [
-            "Knoxville",
-            14,
-            251371.88
+            349156.72
           ],
           [
             "Richmond",
-            8,
-            214111.48
+            11,
+            290314.02
+          ],
+          [
+            "Knoxville",
+            12,
+            209230.35
+          ],
+          [
+            "Raleigh",
+            11,
+            195668.05
           ],
           [
             "Dayton",
             8,
-            196511.35
-          ],
-          [
-            "Raleigh",
-            9,
-            180118.91
+            146068.35
           ],
           [
             "Greenville",
@@ -5325,13 +5346,13 @@
         "rows": [
           [
             "Columbus",
-            96,
-            3016170.62
+            95,
+            2999875.49
           ],
           [
             "Cleveland",
-            65,
-            1687050.16
+            57,
+            1519126.11
           ],
           [
             "Nashville",
@@ -5340,13 +5361,13 @@
           ],
           [
             "Detroit Metro",
-            21,
-            543036.32
+            19,
+            482947.32
           ],
           [
             "Richmond",
-            16,
-            520472.73
+            12,
+            422391.06
           ],
           [
             "Cincinnati",
@@ -5355,23 +5376,28 @@
           ],
           [
             "DC Metro",
-            10,
-            333868.75
+            8,
+            276758.75
           ],
           [
             "Dayton",
-            6,
-            147762
+            7,
+            200247
           ],
           [
             "Raleigh",
             3,
-            87524.59
+            49327.59
           ],
           [
             "Grand Rapids",
-            3,
-            66478.03
+            2,
+            34676.1
+          ],
+          [
+            "Knoxville",
+            1,
+            10454.53
           ]
         ]
       },
@@ -5386,48 +5412,48 @@
         "rows": [
           [
             "Columbus",
-            41,
-            878945.32
+            40,
+            776279.03
           ],
           [
             "Cleveland",
-            14,
-            284251.98
+            12,
+            271744.63
           ],
           [
             "Detroit Metro",
-            10,
-            158767
-          ],
-          [
-            "Cincinnati",
-            6,
-            103299.72
-          ],
-          [
-            "Richmond",
-            4,
-            85961.86
-          ],
-          [
-            "Raleigh",
-            4,
-            53938.77
-          ],
-          [
-            "Dayton",
-            4,
-            52442.11
-          ],
-          [
-            "DC Metro",
-            4,
-            48485.19
+            11,
+            179665
           ],
           [
             "Nashville",
+            2,
+            59469.38
+          ],
+          [
+            "Dayton",
+            3,
+            50683.24
+          ],
+          [
+            "Cincinnati",
+            3,
+            22636.72
+          ],
+          [
+            "DC Metro",
+            2,
+            18932
+          ],
+          [
+            "Raleigh",
+            2,
+            11673.48
+          ],
+          [
+            "Richmond",
             1,
-            42320.38
+            9259.32
           ]
         ]
       },
@@ -5442,33 +5468,38 @@
         "rows": [
           [
             "Columbus",
-            41,
-            944417.61
+            38,
+            765227.82
           ],
           [
             "Richmond",
-            11,
-            331098.41
-          ],
-          [
-            "Detroit Metro",
-            7,
-            226002.74
+            14,
+            412989.19
           ],
           [
             "Cleveland",
-            11,
-            191941.83
+            18,
+            324958.82
+          ],
+          [
+            "Detroit Metro",
+            6,
+            114881.99
           ],
           [
             "DC Metro",
-            4,
-            66473.02
+            5,
+            104508.97
           ],
           [
-            "Cincinnati",
+            "Grand Rapids",
             2,
-            56212.06
+            75352.93
+          ],
+          [
+            "Raleigh",
+            2,
+            71961
           ],
           [
             "Dayton",
@@ -5476,29 +5507,24 @@
             49728.87
           ],
           [
-            "Grand Rapids",
-            1,
-            43551
+            "Knoxville",
+            2,
+            41893.58
           ],
           [
             "Nashville",
-            2,
-            41690
+            1,
+            20637
           ],
           [
-            "Knoxville",
+            "Cincinnati",
             2,
-            25630.58
+            17944
           ],
           [
             "Greenville",
-            2,
-            10003.77
-          ],
-          [
-            "Raleigh",
             1,
-            4500
+            603.06
           ]
         ]
       },
@@ -5513,18 +5539,18 @@
         "rows": [
           [
             "Insurance",
-            966726.8267,
-            46.9808
+            971085.8343,
+            46.971
           ],
           [
             "Retail-No Financing",
-            812474.6667,
-            39.4845
+            816179.4318,
+            39.4782
           ],
           [
             "Retail-Financing",
-            278504.7332,
-            13.5347
+            280151.0712,
+            13.5508
           ]
         ]
       },
@@ -5539,53 +5565,53 @@
         "rows": [
           [
             "Roofing",
-            1093853.8903,
-            53.1589
+            1098951.7795,
+            53.1558
           ],
           [
             "Gutters",
-            799966.1755,
-            38.8766
+            800970.3658,
+            38.7426
           ],
           [
             "Siding",
-            48072.4738,
-            2.3362
+            48391.4975,
+            2.3407
           ],
           [
             "Rack Mounted Solar",
-            21984.5279,
-            1.0684
+            21966.5421,
+            1.0625
           ],
           [
             "Metal",
-            18662.8831,
-            0.907
+            18647.6149,
+            0.902
           ],
           [
             "Flat Roof",
-            16447.6241,
-            0.7993
+            16973.848,
+            0.821
           ],
           [
             "GAF Solar",
-            13979.8049,
-            0.6794
+            13968.3679,
+            0.6756
           ],
           [
             "Masonry",
-            13635.2683,
-            0.6626
+            13624.1132,
+            0.659
           ],
           [
             "Carpentry",
-            10502.4682,
-            0.5104
+            13337.9518,
+            0.6452
           ],
           [
             "Painting",
-            9017.0874,
-            0.4382
+            9009.7104,
+            0.4358
           ]
         ]
       },
@@ -5601,32 +5627,32 @@
           [
             "Wk 11/22",
             "Nov",
-            2836890.703
+            2862050.2528
           ],
           [
             "Wk 11/29",
             "Nov",
-            2213573.5002
+            2224941.4062
           ],
           [
             "Wk 12/06",
             "Dec",
-            1964246.6191
+            1970097.8676
           ],
           [
             "Wk 12/13",
             "Dec",
-            1964246.6191
+            1970097.8676
           ],
           [
             "Wk 12/20",
             "Dec",
-            1964246.6191
+            1970097.8676
           ],
           [
             "Wk 12/27",
             "Dec",
-            1403033.2994
+            1407212.7625
           ]
         ]
       },
@@ -5856,29 +5882,29 @@
               2242046.93,
               2382232.65,
               2748894.66,
-              2868831.8,
+              2870631.8,
               2023323.96,
               2784658.62,
               2733100.57,
               2560842.35,
               2712342.75,
-              2648078.08,
+              2651578.08,
               2603274.12,
               2595405.12,
-              3435495.95,
+              3404569.95,
               2475707,
               2500953.93,
               2571229.15,
               2139661.48,
               2361540.74,
-              1479841.5,
-              1857420.06,
-              1644429.1151,
-              1247776.9068,
-              1046876.1214,
-              845975.3361,
-              645074.5507,
-              444173.7654
+              1457724.63,
+              1939882.99,
+              1555874.8356,
+              1296183.6986,
+              1103415.5104,
+              910647.3221,
+              717879.1339,
+              525110.9457
             ]
           }
         ]
@@ -5914,15 +5940,15 @@
           {
             "label": "Forecast Net Revenue",
             "data": [
-              7279530.5857,
-              9757958.9422,
-              11601101.6652,
-              9188036.1843,
-              12679919.6764,
-              10992683.2343,
-              3322415.9405,
-              12323130.288,
-              8320482.7956
+              7282778.6564,
+              9758084.3392,
+              11600631.4512,
+              9187749.3525,
+              12678899.1355,
+              10996537.973,
+              3163455.5503,
+              12292425.9468,
+              8327907.9237
             ]
           }
         ]
@@ -5948,11 +5974,11 @@
               11714245.78,
               11845208.49,
               11754306.81,
-              10162045.12,
-              12441316.71,
-              13133952.07,
-              12158103.0127,
-              8698806.4561
+              10162305.12,
+              12444816.71,
+              12825882.54,
+              12265929.6548,
+              8724719.1278
             ]
           }
         ]
@@ -5994,35 +6020,35 @@
           {
             "label": "Model Revenue",
             "data": [
-              3078663.3297,
-              3094097.7451,
-              4453216.8017,
-              7483765.3357,
-              9858945.5588,
-              10992943.4228,
-              11397513.7966,
-              10737246.3732,
-              11561748.8027,
-              12426730.0305,
-              12323130.288,
-              10399943.3609
+              3080445.7224,
+              3093557.5925,
+              4455339.0738,
+              7487013.4064,
+              9859070.9559,
+              10992473.2089,
+              11397226.9649,
+              10736225.8323,
+              11565603.5414,
+              12267769.6403,
+              12292425.9468,
+              10407368.489
             ]
           },
           {
             "label": "From Known Sales",
             "data": [
-              3078663.3297,
-              3094097.7451,
-              4453216.8017,
-              7483765.3357,
-              9858945.5588,
-              10992943.4228,
-              11397513.7966,
-              10737246.3732,
-              11561748.8027,
-              12426730.0305,
-              5981966.1159,
-              2434515.6024
+              3080445.7224,
+              3093557.5925,
+              4455339.0738,
+              7487013.4064,
+              9859070.9559,
+              10992473.2089,
+              11397226.9649,
+              10736225.8323,
+              11565603.5414,
+              12267769.6403,
+              5886947.3364,
+              2401202.381
             ]
           }
         ]
@@ -6045,16 +6071,16 @@
           {
             "label": "Mix %",
             "data": [
-              39.613,
-              13.503,
-              10.9303,
-              6.8577,
-              6.3865,
-              5.2119,
-              4.9631,
-              4.2584,
-              2.9065,
-              2.7218
+              39.6349,
+              13.4578,
+              10.9677,
+              6.8199,
+              6.3806,
+              5.2601,
+              4.9619,
+              4.237,
+              2.8905,
+              2.7566
             ]
           }
         ]
@@ -6073,34 +6099,34 @@
           {
             "label": "Insurance",
             "data": [
-              40.1771,
-              31.0459,
-              16.3807,
-              6.8622,
-              2.767,
-              1.3835
+              40.2084,
+              31.0477,
+              16.2918,
+              6.9117,
+              2.7427,
+              1.4262
             ]
           },
           {
             "label": "Retail-Financing",
             "data": [
-              60.8534,
-              27.4583,
-              7.9777,
-              1.1132,
-              1.1132,
-              0.3711
+              60.989,
+              27.1062,
+              8.2418,
+              1.0989,
+              1.0989,
+              0.3663
             ]
           },
           {
             "label": "Retail-No Financing",
             "data": [
-              60.673,
-              25.8162,
-              7.5339,
-              2.9131,
-              1.4063,
-              0.9041
+              60.7912,
+              25.7386,
+              7.5113,
+              2.9044,
+              1.4021,
+              0.9014
             ]
           }
         ]
@@ -6185,8 +6211,8 @@
       9151616.350000001,
       9929275.619999997,
       12273266.67,
-      12323130.288,
-      10399943.3609
+      12292425.9468,
+      10407368.489
     ],
     "revFromKnown": [
       3312733.0599999987,
@@ -6199,8 +6225,8 @@
       9151616.350000001,
       9929275.619999997,
       12273266.67,
-      5981966.1159,
-      2434515.6024
+      5886947.3364,
+      2401202.381
     ],
     "requiredSales": [
       3257140.76,
@@ -6210,192 +6236,192 @@
       11714245.78,
       11845208.49,
       11754306.81,
-      10162045.12,
-      12441316.71,
-      13133952.07,
-      12158103.0127,
-      8698806.4561
+      10162305.12,
+      12444816.71,
+      12825882.54,
+      12265929.6548,
+      8724719.1278
     ],
     "backlogData": [
       {
         "month": "Jan 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 9451540.2,
-        "not_started": 10395076.04,
+        "total_backlog": 19312289.38,
+        "wip_est": 9054418.29,
+        "not_started": 10257871.09,
         "budget_rev": 3312733.06,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 3078663.3297,
-        "revenue_gap": 234069.7303,
+        "rev_from_backlog": 3080445.7224,
+        "revenue_gap": 232287.3376,
         "adjusted_required_sales": 3257140.76,
-        "backlog_surplus": 16589475.48
+        "backlog_surplus": 16055148.62
       },
       {
         "month": "Feb 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 9451540.2,
-        "not_started": 10395076.04,
+        "total_backlog": 19312289.38,
+        "wip_est": 9054418.29,
+        "not_started": 10257871.09,
         "budget_rev": 2855781.11,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 3094097.7451,
+        "rev_from_backlog": 3093557.5925,
         "revenue_gap": 0,
         "adjusted_required_sales": 3101368.34,
-        "backlog_surplus": 16745247.9
+        "backlog_surplus": 16210921.04
       },
       {
         "month": "Mar 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 9451540.2,
-        "not_started": 10395076.04,
+        "total_backlog": 19312289.38,
+        "wip_est": 9054418.29,
+        "not_started": 10257871.09,
         "budget_rev": 6228299.34,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 4453216.8017,
-        "revenue_gap": 1775082.5383,
+        "rev_from_backlog": 4455339.0738,
+        "revenue_gap": 1772960.2662,
         "adjusted_required_sales": 5679200.03,
-        "backlog_surplus": 14167416.21
+        "backlog_surplus": 13633089.35
       },
       {
         "month": "Apr 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 9451540.2,
-        "not_started": 10395076.04,
+        "total_backlog": 19312289.38,
+        "wip_est": 9054418.29,
+        "not_started": 10257871.09,
         "budget_rev": 8405959.81,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 7483765.3357,
-        "revenue_gap": 922194.4743,
+        "rev_from_backlog": 7487013.4064,
+        "revenue_gap": 918946.4036,
         "adjusted_required_sales": 10113960.9,
-        "backlog_surplus": 9732655.34
+        "backlog_surplus": 9198328.48
       },
       {
         "month": "May 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 11907969.744,
-        "not_started": 7938646.496,
+        "total_backlog": 19312289.38,
+        "wip_est": 11587373.628,
+        "not_started": 7724915.752,
         "budget_rev": 8564976.12,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 9858945.5588,
+        "rev_from_backlog": 9859070.9559,
         "revenue_gap": 0,
         "adjusted_required_sales": 11714245.78,
-        "backlog_surplus": 8132370.46
+        "backlog_surplus": 7598043.6
       },
       {
         "month": "Jun 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 11907969.744,
-        "not_started": 7938646.496,
+        "total_backlog": 19312289.38,
+        "wip_est": 11587373.628,
+        "not_started": 7724915.752,
         "budget_rev": 11088423.31,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 10992943.4228,
-        "revenue_gap": 95479.8872,
+        "rev_from_backlog": 10992473.2089,
+        "revenue_gap": 95950.1011,
         "adjusted_required_sales": 11845208.49,
-        "backlog_surplus": 8001407.75
+        "backlog_surplus": 7467080.89
       },
       {
         "month": "Jul 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 11907969.744,
-        "not_started": 7938646.496,
+        "total_backlog": 19312289.38,
+        "wip_est": 11587373.628,
+        "not_started": 7724915.752,
         "budget_rev": 10676120.9,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 11397513.7966,
+        "rev_from_backlog": 11397226.9649,
         "revenue_gap": 0,
         "adjusted_required_sales": 11754306.81,
-        "backlog_surplus": 8092309.43
+        "backlog_surplus": 7557982.57
       },
       {
         "month": "Aug 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 11907969.744,
-        "not_started": 7938646.496,
+        "total_backlog": 19312289.38,
+        "wip_est": 11587373.628,
+        "not_started": 7724915.752,
         "budget_rev": 9151616.35,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 10737246.3732,
+        "rev_from_backlog": 10736225.8323,
         "revenue_gap": 0,
-        "adjusted_required_sales": 10162045.12,
-        "backlog_surplus": 9684571.12
+        "adjusted_required_sales": 10162305.12,
+        "backlog_surplus": 9149984.26
       },
       {
         "month": "Sep 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 11907969.744,
-        "not_started": 7938646.496,
+        "total_backlog": 19312289.38,
+        "wip_est": 11587373.628,
+        "not_started": 7724915.752,
         "budget_rev": 9929275.62,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 11561748.8027,
+        "rev_from_backlog": 11565603.5414,
         "revenue_gap": 0,
-        "adjusted_required_sales": 12441316.71,
-        "backlog_surplus": 7405299.53
+        "adjusted_required_sales": 12444816.71,
+        "backlog_surplus": 6867472.67
       },
       {
         "month": "Oct 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 11907969.744,
-        "not_started": 7938646.496,
+        "total_backlog": 19312289.38,
+        "wip_est": 11587373.628,
+        "not_started": 7724915.752,
         "budget_rev": 12273266.67,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
         "pipe_invoicing": 0,
         "future_invoicing": 0,
-        "rev_from_backlog": 12426730.0305,
-        "revenue_gap": 0,
-        "adjusted_required_sales": 13133952.07,
-        "backlog_surplus": 6712664.17
+        "rev_from_backlog": 12267769.6403,
+        "revenue_gap": 5497.0297,
+        "adjusted_required_sales": 12825882.54,
+        "backlog_surplus": 6486406.84
       },
       {
         "month": "Nov 2026",
-        "total_backlog": 19846616.24,
-        "wip_est": 11907969.744,
-        "not_started": 7938646.496,
+        "total_backlog": 19312289.38,
+        "wip_est": 11587373.628,
+        "not_started": 7724915.752,
         "budget_rev": 12787288.6277,
-        "pipeline_backlog": 19846616.24,
+        "pipeline_backlog": 19312289.38,
         "new_sales_backlog": 0,
-        "pipe_invoicing": 6299685.4,
+        "pipe_invoicing": 5808441.05,
         "future_invoicing": 0,
-        "rev_from_backlog": 5981966.1159,
-        "revenue_gap": 6805322.5118,
-        "adjusted_required_sales": 12158103.0127,
-        "backlog_surplus": 7688513.2273
+        "rev_from_backlog": 5886947.3364,
+        "revenue_gap": 6900341.2912,
+        "adjusted_required_sales": 12265929.6548,
+        "backlog_surplus": 7046359.7252
       },
       {
         "month": "Dec 2026",
-        "total_backlog": 19363869.6805,
-        "wip_est": 11618321.8083,
-        "not_started": 7745547.8722,
+        "total_backlog": 19364299.3744,
+        "wip_est": 11618579.6246,
+        "not_started": 7745719.7498,
         "budget_rev": 10068312.8393,
-        "pipeline_backlog": 13546930.84,
-        "new_sales_backlog": 5816938.8405,
-        "pipe_invoicing": 13361520.32,
-        "future_invoicing": 3135385.5,
-        "rev_from_backlog": 2434515.6024,
-        "revenue_gap": 7633797.2368,
-        "adjusted_required_sales": 8698806.4561,
-        "backlog_surplus": 10665063.2244
+        "pipeline_backlog": 13503848.33,
+        "new_sales_backlog": 5860451.0444,
+        "pipe_invoicing": 13258368.81,
+        "future_invoicing": 3159523.98,
+        "rev_from_backlog": 2401202.381,
+        "revenue_gap": 7667110.4582,
+        "adjusted_required_sales": 8724719.1278,
+        "backlog_surplus": 10639580.2466
       }
     ],
     "methodologyLock": {
@@ -6410,11 +6436,11 @@
     },
     "_source": "calculator/revenue-forecast.js V5-baseline-2026-05-04-shell-1.1",
     "netsuiteInvoiced": {
-      "source": "ResInvoicedYTDResults-2026-11-25.csv",
+      "source": "ResInvoicedYTDResults-2026-11-30.csv",
       "format": "per-invoice",
       "aggregatedOnly": false,
-      "totalInvoiced": 90463024.92000008,
-      "invoiceCount": 5068,
+      "totalInvoiced": 91227198.11000004,
+      "invoiceCount": 5103,
       "monthly": [
         3312733.0599999987,
         2855781.11,
@@ -6426,53 +6452,53 @@
         9151616.350000001,
         9929275.619999997,
         12273266.67,
-        7976572.629999997,
+        8740745.819999997,
         0
       ],
       "byBranch": {
         "Greenville": {
-          "invoiced": 2065774.2399999998,
-          "count": 168
+          "invoiced": 2075174.9499999997,
+          "count": 170
         },
         "Richmond": {
-          "invoiced": 4740861.380000002,
-          "count": 264
+          "invoiced": 4760818.910000002,
+          "count": 265
         },
         "DC Metro": {
-          "invoiced": 6601777.42,
-          "count": 372
+          "invoiced": 6637808.47,
+          "count": 374
         },
         "Cleveland": {
-          "invoiced": 7600766.510000002,
-          "count": 478
+          "invoiced": 7644976.110000001,
+          "count": 481
         },
         "Nashville": {
-          "invoiced": 6811765.880000003,
-          "count": 320
+          "invoiced": 6832818.880000003,
+          "count": 321
         },
         "Columbus": {
-          "invoiced": 35061759.030000016,
-          "count": 1849
+          "invoiced": 35444026.99000002,
+          "count": 1866
         },
         "Dayton": {
           "invoiced": 4233857.17,
           "count": 256
         },
         "Cincinnati": {
-          "invoiced": 4553030.290000001,
-          "count": 265
+          "invoiced": 4588844.870000001,
+          "count": 266
         },
         "Detroit": {
-          "invoiced": 12086906.169999998,
-          "count": 650
+          "invoiced": 12282501.129999999,
+          "count": 656
         },
         "Raleigh": {
-          "invoiced": 3091645.099999999,
-          "count": 222
+          "invoiced": 3096064.8999999994,
+          "count": 223
         },
         "Knoxville": {
-          "invoiced": 2962134.719999999,
-          "count": 184
+          "invoiced": 2977558.719999999,
+          "count": 185
         },
         "Charlotte": {
           "invoiced": 33694.41,
@@ -6496,7 +6522,7 @@
         9,
         10
       ],
-      "latestInvoiceDate": "2026-11-24",
+      "latestInvoiceDate": "2026-11-25",
       "actualMonths": [
         {
           "monthIdx": 0,
@@ -6586,11 +6612,11 @@
     "title": "Job Backlog & Production",
     "subtitle": "Live job-level backlog",
     "headerMeta": {
-      "totalJobs": 619,
-      "totalWOs": 887,
-      "portfolioValue": 15738029.44,
-      "avgDaysInStatus": 20,
-      "lastBuild": "2026-11-25T14:04:26.538Z"
+      "totalJobs": 609,
+      "totalWOs": 874,
+      "portfolioValue": 15539530.77,
+      "avgDaysInStatus": 24,
+      "lastBuild": "2026-11-30T14:16:38.315Z"
     },
     "tabs": [
       {
@@ -6633,37 +6659,37 @@
     "kpisExecutive": [
       {
         "label": "Total Jobs",
-        "value": "619",
-        "sub": "887 work orders",
+        "value": "609",
+        "sub": "874 work orders",
         "tone": "info"
       },
       {
         "label": "In Progress",
-        "value": "234",
-        "sub": "37.8% of book",
+        "value": "219",
+        "sub": "36.0% of book",
         "tone": "info"
       },
       {
         "label": "Not Started",
-        "value": "385",
-        "sub": "62.2% of book",
+        "value": "390",
+        "sub": "64.0% of book",
         "tone": "info"
       },
       {
         "label": "Partially Complete",
-        "value": "40",
-        "sub": "17.1% of In Progress",
+        "value": "38",
+        "sub": "17.4% of In Progress",
         "tone": "crit"
       },
       {
         "label": "Avg Days in Status",
-        "value": "20",
+        "value": "24",
         "sub": "Job-level average",
         "tone": "warn"
       },
       {
         "label": "Total Portfolio Value",
-        "value": "$15.74M",
+        "value": "$15.54M",
         "sub": "Sum of signed contracts in book",
         "tone": "good"
       }
@@ -6671,13 +6697,13 @@
     "kpisRiskOpportunity": [
       {
         "label": "Revenue at Risk",
-        "value": "$3.76M",
+        "value": "$5.00M",
         "sub": "Jobs with WOs >30 days in status",
         "tone": "crit"
       },
       {
         "label": "Immediate Throughput Opportunity",
-        "value": "$1.21M",
+        "value": "$1.15M",
         "sub": "Partial-job value waiting on trailing trades",
         "tone": "good"
       }
@@ -6685,57 +6711,57 @@
     "kpisPartial": [
       {
         "label": "Partial Jobs",
-        "value": "40",
-        "sub": "17.1% of In Progress",
+        "value": "38",
+        "sub": "17.4% of In Progress",
         "tone": "warn"
       },
       {
         "label": "Trapped Value",
-        "value": "$1.21M",
+        "value": "$1.15M",
         "sub": "Recoverable contract value",
         "tone": "good"
       },
       {
         "label": "Open WOs on Partials",
-        "value": "53",
-        "sub": "Across 40 jobs",
+        "value": "49",
+        "sub": "Across 38 jobs",
         "tone": "info"
       },
       {
         "label": "RTS Ready Today",
-        "value": "22",
+        "value": "20",
         "sub": "No blocker, dispatch now",
         "tone": "good"
       },
       {
         "label": "Top Trailing Trade",
         "value": "Gutters",
-        "sub": "29 open WOs / 29 jobs",
+        "sub": "28 open WOs / 28 jobs",
         "tone": "warn"
       }
     ],
     "kpisHolds": [
       {
         "label": "Total Holds",
-        "value": "266",
+        "value": "272",
         "sub": "WOs in On Hold status",
         "tone": "crit"
       },
       {
         "label": "Pending Permit",
-        "value": "101",
-        "sub": "38.0% of all holds",
+        "value": "103",
+        "sub": "37.9% of all holds",
         "tone": "warn"
       },
       {
         "label": "Pending Sales",
-        "value": "31",
+        "value": "27",
         "sub": "Awaiting sales disposition",
         "tone": "warn"
       },
       {
         "label": "Avg Hold Age",
-        "value": "28d",
+        "value": "32d",
         "sub": "Mean days in hold across all sub-statuses",
         "tone": "info"
       }
@@ -6749,19 +6775,19 @@
       },
       {
         "label": "Stuck Value >30d",
-        "value": "$3.76M",
+        "value": "$5.00M",
         "sub": "Sum of stale value across all reps",
         "tone": "crit"
       },
       {
         "label": "Reps with Stuck Work",
-        "value": "62",
+        "value": "69",
         "sub": "Reps carrying any >30d WO",
         "tone": "warn"
       },
       {
         "label": "Top Stuck Rep",
-        "value": "$332K",
+        "value": "$438K",
         "sub": "Highest single-rep stuck value",
         "tone": "warn"
       }
@@ -6769,26 +6795,26 @@
     "kpisBacklog": [
       {
         "label": "Not Started Jobs",
-        "value": "385",
-        "sub": "62.2% of book",
+        "value": "390",
+        "sub": "64.0% of book",
         "tone": "info"
       },
       {
         "label": "Not Started Value",
-        "value": "$8.55M",
+        "value": "$8.74M",
         "sub": "Signed and waiting",
         "tone": "good"
       },
       {
         "label": "Oldest Not Started",
-        "value": "162d",
+        "value": "167d",
         "sub": "Days in status, oldest job",
         "tone": "crit"
       },
       {
         "label": "Top Branch Concentration",
         "value": "Columbus",
-        "sub": "142 jobs (36.9% of backlog)",
+        "sub": "140 jobs (35.9% of backlog)",
         "tone": "warn"
       }
     ],
@@ -6800,19 +6826,19 @@
           "On Hold",
           "Scheduled",
           "Completed",
-          "In Progress",
-          "Requires Additional Service"
+          "Requires Additional Service",
+          "In Progress"
         ],
         "datasets": [
           {
             "label": "Work Orders",
             "data": [
-              275,
-              266,
-              224,
-              50,
-              41,
-              31
+              283,
+              272,
+              218,
+              48,
+              32,
+              21
             ]
           }
         ]
@@ -6825,25 +6851,25 @@
           "Detroit Metro",
           "Cincinnati",
           "DC Metro",
-          "Richmond",
           "Nashville",
+          "Richmond",
           "Dayton",
-          "Knoxville",
           "Raleigh",
-          "Grand Rapids",
-          "Greenville"
+          "Knoxville",
+          "Greenville",
+          "Grand Rapids"
         ],
         "datasets": [
           {
             "label": "Completed",
             "data": [
-              13,
-              26,
+              12,
+              25,
               2,
               1,
               1,
-              1,
               2,
+              1,
               4,
               0,
               0,
@@ -6854,68 +6880,68 @@
           {
             "label": "Open",
             "data": [
-              29,
-              9,
-              6,
+              27,
+              4,
+              4,
               5,
-              5,
-              11,
+              2,
               3,
+              3,
+              2,
               1,
               1,
-              1,
-              1,
-              0
+              0,
+              1
             ]
           },
           {
             "label": "On Hold",
             "data": [
               121,
-              68,
-              20,
-              13,
-              18,
+              73,
+              21,
+              16,
+              19,
               6,
               8,
               4,
               2,
-              5,
-              0,
-              1
+              1,
+              1,
+              0
             ]
           },
           {
             "label": "RTS",
             "data": [
-              58,
-              107,
-              47,
+              66,
+              103,
+              46,
               18,
-              6,
-              11,
-              6,
-              9,
+              4,
+              8,
+              10,
+              10,
               7,
-              1,
-              2,
-              3
+              6,
+              3,
+              2
             ]
           },
           {
             "label": "Scheduled",
             "data": [
-              114,
-              28,
-              24,
-              15,
-              9,
-              4,
+              105,
+              26,
+              27,
+              14,
               11,
-              5,
+              11,
+              7,
+              4,
               6,
               7,
-              1,
+              0,
               0
             ]
           }
@@ -6935,23 +6961,23 @@
           {
             "label": "Avg Days",
             "data": [
-              76,
-              28,
-              24,
-              17,
-              10,
-              3
+              80,
+              32,
+              27,
+              20,
+              13,
+              6
             ]
           },
           {
             "label": "Max Days",
             "data": [
-              261,
-              357,
-              98,
-              114,
-              76,
-              30
+              266,
+              362,
+              103,
+              119,
+              81,
+              35
             ]
           }
         ]
@@ -6967,18 +6993,18 @@
           "Skylights",
           "Metal",
           "Flat Roof",
-          "GAF Solar",
           "Carpentry",
+          "GAF Solar",
           "Other",
-          "Masonry",
           "Stucco",
+          "Masonry",
           "Painting"
         ],
         "datasets": [
           {
             "label": "Completed",
             "data": [
-              45,
+              43,
               2,
               3,
               0,
@@ -6997,19 +7023,19 @@
           {
             "label": "Open",
             "data": [
-              319,
-              300,
-              128,
-              31,
+              320,
+              293,
+              124,
+              30,
               17,
               13,
-              10,
-              5,
+              9,
+              6,
               4,
-              3,
+              4,
               2,
               2,
-              2,
+              1,
               1
             ]
           }
@@ -7018,20 +7044,18 @@
       {
         "id": "ch-incomplete-status",
         "labels": [
-          "Ready to Schedule",
           "On Hold",
+          "Ready to Schedule",
           "Scheduled",
-          "In Progress",
           "Requires Additional Service"
         ],
         "datasets": [
           {
             "label": "WOs",
             "data": [
-              22,
               21,
+              20,
               6,
-              2,
               2
             ]
           }
@@ -7051,12 +7075,12 @@
           {
             "label": "Open WOs",
             "data": [
-              15,
-              3,
+              9,
+              5,
               7,
               6,
-              11,
-              11
+              10,
+              12
             ]
           }
         ]
@@ -7080,16 +7104,16 @@
           {
             "label": "Jobs",
             "data": [
-              142,
-              83,
+              140,
+              86,
               60,
-              24,
+              25,
               20,
               15,
-              14,
+              12,
               10,
-              8,
-              7,
+              10,
+              10,
               2
             ]
           }
@@ -7116,110 +7140,110 @@
         "rows": [
           [
             "Columbus",
-            335,
-            13,
+            331,
+            12,
             121,
-            58,
-            114,
+            66,
+            105,
+            12,
             15,
-            14,
-            38,
-            235,
-            6202779.09
+            37,
+            232,
+            6234131.45
           ],
           [
             "Cleveland",
-            238,
+            231,
+            25,
+            73,
+            103,
             26,
-            68,
-            107,
-            28,
-            6,
+            1,
             3,
-            20,
-            147,
-            3450467.61
+            25,
+            142,
+            3366359.5
           ],
           [
             "Detroit Metro",
-            99,
+            100,
             2,
-            20,
-            47,
-            24,
-            5,
+            21,
+            46,
+            27,
+            3,
             1,
-            14,
-            76,
-            1913519.66
+            13,
+            75,
+            1876563.66
           ],
           [
             "Cincinnati",
-            52,
+            54,
             1,
-            13,
+            16,
             18,
-            15,
+            14,
             1,
             4,
-            6,
-            43,
-            864631.23
+            8,
+            44,
+            906875.23
           ],
           [
             "DC Metro",
-            39,
+            37,
             1,
-            18,
-            6,
-            9,
-            3,
-            2,
-            11,
-            31,
-            683772.47
-          ],
-          [
-            "Richmond",
-            33,
-            1,
-            6,
-            11,
-            4,
-            8,
-            3,
-            0,
             19,
-            630443.97
+            4,
+            11,
+            0,
+            2,
+            12,
+            29,
+            638715.47
           ],
           [
             "Nashville",
             30,
             2,
-            8,
             6,
+            8,
             11,
             1,
             2,
-            2,
+            1,
             21,
             1060413.85
           ],
           [
-            "Dayton",
-            23,
-            4,
-            4,
-            9,
-            5,
-            0,
+            "Richmond",
+            29,
             1,
+            8,
+            10,
+            7,
+            0,
             3,
-            17,
-            338970.63
+            1,
+            18,
+            608564.84
           ],
           [
-            "Knoxville",
+            "Dayton",
+            24,
+            4,
+            4,
+            10,
+            4,
+            1,
+            1,
+            3,
+            18,
+            341012.63
+          ],
+          [
+            "Raleigh",
             16,
             0,
             2,
@@ -7227,35 +7251,22 @@
             6,
             1,
             0,
-            3,
-            14,
-            251371.88
+            0,
+            13,
+            228973.78
           ],
           [
-            "Raleigh",
-            14,
+            "Knoxville",
+            15,
             0,
-            5,
             1,
+            6,
             7,
             1,
             0,
-            3,
-            11,
-            251621.64
-          ],
-          [
-            "Grand Rapids",
-            4,
-            0,
-            0,
             2,
-            1,
-            0,
-            1,
-            0,
-            3,
-            66478.03
+            13,
+            219684.88
           ],
           [
             "Greenville",
@@ -7269,6 +7280,19 @@
             1,
             2,
             23559.38
+          ],
+          [
+            "Grand Rapids",
+            3,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            2,
+            34676.1
           ]
         ]
       },
@@ -7284,39 +7308,39 @@
         "rows": [
           [
             "Pending Material",
-            99,
-            32,
-            129
+            101,
+            36,
+            134
           ],
           [
             "Pending Permit",
-            98,
-            19,
-            357
+            101,
+            22,
+            362
           ],
           [
             "Pending Sales",
-            31,
-            37,
-            133
+            27,
+            45,
+            138
           ],
           [
             "Spring Hold",
-            18,
-            18,
-            162
+            22,
+            22,
+            167
           ],
           [
             "Homeowner Request",
-            18,
-            54,
-            181
+            17,
+            62,
+            186
           ],
           [
             "Pending HOA",
-            2,
-            24,
-            30
+            4,
+            16,
+            35
           ]
         ]
       },
@@ -7332,21 +7356,15 @@
         "rows": [
           [
             "Gutters",
-            29,
-            29,
-            778902.3
+            28,
+            28,
+            737450.26
           ],
           [
             "Siding",
-            15,
-            15,
-            510211.92
-          ],
-          [
-            "Roofing",
-            3,
-            3,
-            66629.16
+            13,
+            13,
+            430565.03
           ],
           [
             "Windows",
@@ -7359,6 +7377,12 @@
             2,
             2,
             148482.44
+          ],
+          [
+            "Roofing",
+            2,
+            2,
+            47251.77
           ],
           [
             "Other",
@@ -7384,23 +7408,19 @@
         "rows": [
           [
             "Ready to Schedule",
-            127
+            126
           ],
           [
             "Scheduled",
-            89
+            87
           ],
           [
             "On Hold",
-            76
-          ],
-          [
-            "In Progress",
-            5
+            78
           ],
           [
             "Requires Additional Service",
-            3
+            2
           ],
           [
             "Completed",
@@ -7422,35 +7442,35 @@
         "rows": [
           [
             "Roofing",
-            364,
-            45,
-            319,
-            359,
-            10003613.13
+            363,
+            43,
+            320,
+            360,
+            9908758.34
           ],
           [
             "Gutters",
-            302,
+            295,
             2,
-            300,
-            302,
-            7443077.81
+            293,
+            295,
+            7267325.72
           ],
           [
             "Siding",
-            131,
+            127,
             3,
-            128,
-            131,
-            2896063.98
+            124,
+            127,
+            2850041.78
           ],
           [
             "Rack Mounted Solar",
-            31,
+            30,
             0,
-            31,
-            26,
-            935427.68
+            30,
+            25,
+            903625.75
           ],
           [
             "Windows",
@@ -7470,19 +7490,27 @@
           ],
           [
             "Metal",
-            10,
+            9,
             0,
-            10,
-            10,
-            471521.19
+            9,
+            9,
+            444652.09
           ],
           [
             "Flat Roof",
-            5,
+            6,
             0,
-            5,
-            5,
-            128766.68
+            6,
+            6,
+            154631.68
+          ],
+          [
+            "Carpentry",
+            4,
+            0,
+            4,
+            4,
+            214014.29
           ],
           [
             "GAF Solar",
@@ -7493,14 +7521,6 @@
             298150.92
           ],
           [
-            "Carpentry",
-            3,
-            0,
-            3,
-            3,
-            77707.5
-          ],
-          [
             "Other",
             2,
             0,
@@ -7509,20 +7529,20 @@
             88527
           ],
           [
-            "Masonry",
-            2,
-            0,
-            2,
-            2,
-            46967.36
-          ],
-          [
             "Stucco",
             2,
             0,
             2,
             2,
             29810.32
+          ],
+          [
+            "Masonry",
+            1,
+            0,
+            1,
+            1,
+            42567.36
           ],
           [
             "Painting",
@@ -7548,7 +7568,7 @@
           ],
           [
             "Metal",
-            10
+            9
           ]
         ]
       },
@@ -7565,27 +7585,59 @@
         ],
         "rows": [
           [
+            "Gabe Baker",
+            2,
+            2,
+            438186.2,
+            1,
+            1
+          ],
+          [
             "Rob Blackmore-INACTIVE",
             34,
             15,
             332328.19,
-            28,
+            29,
             2
           ],
           [
             "Mark Younce",
-            11,
+            10,
             8,
             274373.24,
             6,
             3
           ],
           [
-            "Frank Drummond",
-            23,
-            19,
-            217894.16,
+            "Tyler Sponseller",
+            37,
+            25,
+            220778.95,
             11,
+            1
+          ],
+          [
+            "Frank Drummond",
+            24,
+            18,
+            216085.16,
+            11,
+            1
+          ],
+          [
+            "Gary Benedict Jr",
+            6,
+            6,
+            204874.42,
+            2,
+            1
+          ],
+          [
+            "Bill Applegate",
+            24,
+            19,
+            198488.84,
+            6,
             1
           ],
           [
@@ -7597,91 +7649,59 @@
             1
           ],
           [
-            "Tyler Sponseller",
-            37,
-            25,
-            180927.71,
+            "Brian Ogrin",
+            15,
             10,
-            1
-          ],
-          [
-            "Bill Applegate",
-            24,
-            19,
-            171928.64,
+            162117.64,
             5,
             1
           ],
           [
             "Frank Butts",
-            27,
+            26,
             16,
             147345.36,
             7,
             1
           ],
           [
-            "Brian Ogrin",
+            "Derik Heinz",
+            24,
             14,
-            10,
-            116577.27,
-            4,
+            131738.33,
+            6,
             1
           ],
           [
-            "Justin Koenig",
-            12,
-            7,
-            102321.04,
-            4,
-            1
-          ],
-          [
-            "Jake Ross",
-            23,
+            "Robert Beck",
             15,
-            96885.39,
-            7,
-            1
-          ],
-          [
-            "Mike Stack",
-            15,
-            10,
-            96680.63,
+            11,
+            109665.72,
             4,
             1
           ],
           [
-            "Bryce Fink",
-            19,
-            13,
-            92456.83,
-            7,
+            "Sam Scorziell",
+            9,
+            5,
+            106894.8,
+            6,
             1
           ],
           [
-            "Gary Benedict Jr",
-            7,
-            7,
-            89351.42,
-            1,
-            1
-          ],
-          [
-            "Cole Burgess",
-            12,
+            "Jake Caldwell",
+            11,
             8,
-            87967,
-            4,
+            106416.32,
+            6,
             1
           ],
           [
-            "Luke Allberry",
+            "Caleb Severance",
+            14,
             8,
-            4,
-            85489,
-            1,
+            97845.83,
+            7,
             1
           ]
         ]
@@ -7698,69 +7718,69 @@
         "rows": [
           [
             "Columbus",
-            142,
-            3256760.2,
-            152
+            140,
+            3304407.69,
+            157
           ],
           [
             "Cleveland",
-            83,
-            1789017.44,
-            125
+            86,
+            1872833.38,
+            130
           ],
           [
             "Detroit Metro",
             60,
-            1460837.34,
-            36
+            1466988.34,
+            41
           ],
           [
             "Cincinnati",
-            24,
-            472500,
-            56
+            25,
+            514744,
+            61
           ],
           [
             "DC Metro",
             20,
-            337103.72,
-            162
+            349156.72,
+            167
           ],
           [
             "Nashville",
             15,
             394617.97,
-            75
+            80
           ],
           [
             "Knoxville",
-            14,
-            251371.88,
-            27
+            12,
+            209230.35,
+            32
           ],
           [
             "Dayton",
             10,
-            188406.21,
-            57
+            137963.21,
+            62
           ],
           [
             "Raleigh",
-            8,
-            164097.05,
-            76
+            10,
+            179646.19,
+            26
           ],
           [
             "Richmond",
-            7,
-            214110.48,
-            44
+            10,
+            290313.02,
+            49
           ],
           [
             "Greenville",
             2,
             23559.38,
-            16
+            21
           ]
         ]
       },
@@ -7785,7 +7805,7 @@
             "GAF Solar",
             "Spring Hold",
             "Derrick Sieber",
-            162,
+            167,
             59822
           ],
           [
@@ -7795,17 +7815,17 @@
             "Siding",
             "Homeowner Request",
             "Mark Daggett",
-            152,
+            157,
             27000
           ],
           [
             "Job-117302",
             "Marcia Williams",
             "Cleveland",
-            "Gutters",
+            "Siding",
             "Pending Material",
             "Jake Ross",
-            125,
+            130,
             19654.5
           ],
           [
@@ -7815,7 +7835,7 @@
             "Siding",
             "Pending Sales",
             "Frank Drummond",
-            107,
+            112,
             2608
           ],
           [
@@ -7825,18 +7845,8 @@
             "Roofing",
             "Homeowner Request",
             "David Poole",
-            98,
+            103,
             9833
-          ],
-          [
-            "Job-116908",
-            "Corey and Shemika Hamilton",
-            "Raleigh",
-            "Roofing",
-            "",
-            "Trevor Frazier",
-            76,
-            11805.8
           ],
           [
             "Job-116547",
@@ -7845,7 +7855,7 @@
             "Roofing",
             "Homeowner Request",
             "Jeff Camp",
-            75,
+            80,
             21659.5
           ],
           [
@@ -7855,7 +7865,7 @@
             "Siding",
             "Pending Sales",
             "Yosef Kumnegere",
-            68,
+            73,
             21664.28
           ],
           [
@@ -7865,7 +7875,7 @@
             "Roofing",
             "Pending Material",
             "Bill Applegate",
-            65,
+            70,
             4000
           ],
           [
@@ -7875,7 +7885,7 @@
             "Siding",
             "Pending Material",
             "Tyler Sponseller",
-            65,
+            70,
             22336.47
           ],
           [
@@ -7885,27 +7895,17 @@
             "Roofing",
             "Homeowner Request",
             "Frank Drummond",
-            64,
+            69,
             20336.04
-          ],
-          [
-            "Job-121346",
-            "Ted McDonnell",
-            "Columbus",
-            "Gutters",
-            "",
-            "Frank Drummond",
-            63,
-            7281
           ],
           [
             "Job-121437",
             "Janean Chambers",
             "DC Metro",
-            "Roofing",
+            "Gutters",
             "Homeowner Request",
             "David Poole",
-            62,
+            67,
             23150
           ],
           [
@@ -7915,18 +7915,38 @@
             "Roofing",
             "Pending Permit",
             "Alec Arehart",
-            57,
+            62,
             24816
           ],
           [
-            "Job-118155",
-            "James and Pamela Vanek Siding/Gutters",
-            "Cleveland",
-            "Gutters",
-            "",
-            "Jake Ross",
-            57,
-            32036.58
+            "Job-121746",
+            "Brian Bolan",
+            "Cincinnati",
+            "Rack Mounted Solar",
+            "Pending Material",
+            "Mark Younce",
+            61,
+            49896
+          ],
+          [
+            "Job-122031",
+            "Mark Anderson",
+            "DC Metro",
+            "Roofing",
+            "Pending Permit",
+            "Michael Lyons-INACTIVE",
+            55,
+            5800
+          ],
+          [
+            "Job-122059",
+            "Mary Beth Tighe",
+            "Columbus",
+            "Windows",
+            "Pending Material",
+            "Jean Poirier",
+            55,
+            6780
           ]
         ]
       }
@@ -7935,23 +7955,23 @@
       "permitsByBranch": [
         {
           "branch": "Columbus",
-          "permits": 38
+          "permits": 37
         },
         {
           "branch": "Cleveland",
-          "permits": 20
+          "permits": 25
         },
         {
           "branch": "Detroit Metro",
-          "permits": 14
+          "permits": 13
         },
         {
           "branch": "DC Metro",
-          "permits": 11
+          "permits": 12
         },
         {
           "branch": "Cincinnati",
-          "permits": 6
+          "permits": 8
         },
         {
           "branch": "Dayton",
@@ -7959,15 +7979,15 @@
         },
         {
           "branch": "Knoxville",
-          "permits": 3
-        },
-        {
-          "branch": "Raleigh",
-          "permits": 3
+          "permits": 2
         },
         {
           "branch": "Nashville",
-          "permits": 2
+          "permits": 1
+        },
+        {
+          "branch": "Richmond",
+          "permits": 1
         },
         {
           "branch": "Greenville",
@@ -7976,12 +7996,12 @@
       ]
     },
     "actionPlan": {
-      "strategicGoal": "Convert $1.21M of trapped partial-job revenue into billable revenue, reduce $3.76M of at-risk contract value, and clear the not-started backlog without adding headcount.",
+      "strategicGoal": "Convert $1.15M of trapped partial-job revenue into billable revenue, reduce $5.00M of at-risk contract value, and clear the not-started backlog without adding headcount.",
       "immediate": [
-        "Dispatch the 22 RTS WOs sitting on partial jobs. No blocker, no hold, just dispatch.",
-        "Re-dispatch the 31 RAS WOs (oldest at 98 days). These are pure re-work fastballs.",
-        "Gutters sweep: 29 open WOs across 29 partial jobs blocking $779K. Highest single-trade leverage in the book.",
-        "Columbus permit sweep: 38 pending-permit WOs concentrated at one branch. AHJ-relations problem, not a company-wide one.",
+        "Dispatch the 20 RTS WOs sitting on partial jobs. No blocker, no hold, just dispatch.",
+        "Re-dispatch the 32 RAS WOs (oldest at 103 days). These are pure re-work fastballs.",
+        "Gutters sweep: 28 open WOs across 28 partial jobs blocking $737K. Highest single-trade leverage in the book.",
+        "Columbus permit sweep: 37 pending-permit WOs concentrated at one branch. AHJ-relations problem, not a company-wide one.",
         "Close out the 7 zombie jobs (all WOs Completed, parent still In Progress). Pure paperwork."
       ],
       "structural": [
@@ -7989,7 +8009,7 @@
         "Add a Permit Aging escalation path: any pending-permit WO over 14 days routes to the branch GM with a daily AHJ touchpoint requirement.",
         "Trade-specific dispatch surge for the dominant trailing trade (currently Gutters): evaluate whether sub-fleet expansion or schedule re-balance moves the number faster than headcount.",
         "Pending Sales disposition cadence: weekly meeting with the top stuck reps to triage. Most are dispositions, not deals to lose.",
-        "Not-Started intake review: 385 jobs ($8.55M) sit waiting. Audit the dispatch trigger so jobs do not languish post-signature."
+        "Not-Started intake review: 390 jobs ($8.74M) sit waiting. Audit the dispatch trigger so jobs do not languish post-signature."
       ],
       "cadence": [
         "Weekly Monday Action Plan refresh: re-baseline the Immediate list every 7 days.",
@@ -7998,7 +8018,7 @@
         "Monthly Salesperson View read: surface the top stuck reps to sales leadership for joint disposition.",
         "Quarterly Trade Analysis read: validate that Roofing-to-Gutters cadence still matches install volume."
       ],
-      "bottomLine": "The book is healthy in volume terms. The drag is in the middle of the funnel: partial jobs trap $1.21M, holds are concentrated in permits, and the not-started cohort needs an intake audit. The fix list is operational, not strategic. The top three workstreams (RTS dispatch, RAS re-dispatch, permit sweep) move the number without adding headcount."
+      "bottomLine": "The book is healthy in volume terms. The drag is in the middle of the funnel: partial jobs trap $1.15M, holds are concentrated in permits, and the not-started cohort needs an intake audit. The fix list is operational, not strategic. The top three workstreams (RTS dispatch, RAS re-dispatch, permit sweep) move the number without adding headcount."
     }
   }
 }
