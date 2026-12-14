@@ -1,8 +1,8 @@
-/* AUTO-GENERATED — do not edit. Generated 2026-12-08T14:04:21.864Z (service) */
+/* AUTO-GENERATED — do not edit. Generated 2026-12-14T14:04:26.221Z (service) */
 window.FZ = window.FZ || {};
 window.FZ.data = {
   "_meta": {
-    "builtAt": "2026-12-08T14:04:21.864Z",
+    "builtAt": "2026-12-14T14:04:26.221Z",
     "pipelineVersion": "2.0.0",
     "lob": "service",
     "lastBuiltProjects": [
@@ -13,22 +13,22 @@ window.FZ.data = {
       {
         "id": "revenue-forecast",
         "version": "V5-baseline-2026-05-04-shell-1.1",
-        "elapsedMs": 662,
-        "builtAt": "2026-12-08T14:04:21.864Z"
+        "elapsedMs": 663,
+        "builtAt": "2026-12-14T14:04:26.221Z"
       },
       {
         "id": "service-calls",
         "version": "Service-Calls-v1.1-2026-05-07",
-        "elapsedMs": 1002,
-        "builtAt": "2026-12-08T14:04:21.864Z"
+        "elapsedMs": 1010,
+        "builtAt": "2026-12-14T14:04:26.221Z"
       }
     ]
   },
   "REVENUE_FORECAST": {
     "_source": "calculator/revenue-forecast-service.js Service-v1.0-2026-05-06",
     "title": "Service Revenue Forecast",
-    "subtitle": "Service-v1 · Budget-anchored forecast · Data through 2026-12-07",
-    "runDate": "2026-12-08",
+    "subtitle": "Service-v1 · Budget-anchored forecast · Data through 2026-12-11",
+    "runDate": "2026-12-14",
     "methodologyLock": {
       "version": "Service-v1.0-2026-05-06",
       "lockedOn": "2026-05-06",
@@ -43,24 +43,24 @@ window.FZ.data = {
     "kpis": [
       {
         "label": "Invoiced YTD",
-        "value": "$6.82M",
-        "sub": "12 months elapsed · 6743 invoices"
+        "value": "$6.98M",
+        "sub": "12 months elapsed · 6888 invoices"
       },
       {
         "label": "YTD vs Plan",
-        "value": "$-122,181",
+        "value": "+$42K",
         "sub": "Plan YTD: $6.94M",
-        "trend": "negative"
+        "trend": "positive"
       },
       {
         "label": "Annualized Pace",
-        "value": "$6.82M",
+        "value": "$6.98M",
         "sub": "YTD × 12/12",
         "trend": "positive"
       },
       {
         "label": "Plan-Rest Forecast",
-        "value": "$6.82M",
+        "value": "$6.98M",
         "sub": "YTD actual + remaining-month plan"
       },
       {
@@ -70,26 +70,26 @@ window.FZ.data = {
       },
       {
         "label": "Forecast vs Budget",
-        "value": "+$20K",
+        "value": "+$184K",
         "sub": "0.0% uplift needed",
         "trend": "positive"
       },
       {
         "label": "Last Month Revenue",
-        "value": "$243K",
+        "value": "$407K",
         "sub": "December 2026"
       },
       {
         "label": "Last Month vs Plan",
-        "value": "$-181,708",
+        "value": "$-17,659",
         "sub": "Plan: $424K"
       }
     ],
     "execSummary": {
       "budget": 6800179.48,
-      "modelAnnualInvoiced": 6819851.470000023,
-      "gap": 19671.990000022575,
-      "narrative": "12 months of FY2026 Service activity reported, $6.82M invoiced YTD. Run-rate annualizes to $6.82M against the $6.8M plan, a $20K lead."
+      "modelAnnualInvoiced": 6983900.280000025,
+      "gap": 183720.80000002496,
+      "narrative": "12 months of FY2026 Service activity reported, $6.98M invoiced YTD. Run-rate annualizes to $6.98M against the $6.8M plan, a $184K lead."
     },
     "monthRevenue": {
       "january": {
@@ -160,9 +160,9 @@ window.FZ.data = {
       },
       "december": {
         "label": "December",
-        "invoiced": 242603.69000000012,
+        "invoiced": 406652.49999999994,
         "budget": 424311.64,
-        "gap": -181707.9499999999
+        "gap": -17659.140000000072
       }
     },
     "weeklyTargetsHeader": {
@@ -181,52 +181,52 @@ window.FZ.data = {
       "recoveryRatio": 0
     },
     "profitabilitySummary": {
-      "combinedGP": 1068251.38,
-      "combinedGP_pct": 49.46290599848581,
-      "combinedRevenue": 2159702.0200000014,
+      "combinedGP": 1129071.6600000013,
+      "combinedGP_pct": 50.26223938841049,
+      "combinedRevenue": 2246361.6300000027,
       "y2025_GP_pct": 0,
       "y2025_revenue": 0,
       "y2025_jobs": 0,
-      "y2026_GP_pct": 49.46290599848581,
-      "y2026_revenue": 2159702.0200000014,
-      "y2026_jobs": 1224,
-      "materialCost": 350570.3300000006,
-      "laborCost": 711681.3699999998,
+      "y2026_GP_pct": 50.26223938841049,
+      "y2026_revenue": 2246361.6300000027,
+      "y2026_jobs": 1314,
+      "materialCost": 361425.6900000007,
+      "laborCost": 724967.9799999997,
       "otherCost": 27872.55999999999,
-      "commissions": 63119.89000000003,
-      "materialPctContract": 16.232347182784057,
-      "laborPctContract": 32.95275752902242,
-      "otherPctContract": 1.2905743358058244,
-      "commissionPctContract": 2.9226203159267308,
-      "sourceFile": "GregProfitabilityServiceResults-2026-12-08.csv",
-      "jobsParsed": 1224
+      "commissions": 63905.65000000003,
+      "materialPctContract": 16.089381387804433,
+      "laborPctContract": 32.27298625110503,
+      "otherPctContract": 1.2407868629771759,
+      "commissionPctContract": 2.8448513875301527,
+      "sourceFile": "GregProfitabilityServiceResults-2026-12-14.csv",
+      "jobsParsed": 1314
     },
     "profitabilityByJobType": [
       {
         "key": "Repair",
-        "jobs": 595,
-        "revenue": 1567041.8200000008,
-        "expenses": 818270.3199999997,
-        "gross_profit": 748771.5000000003,
-        "material": 280247.4099999997,
-        "labor": 518962.89,
+        "jobs": 614,
+        "revenue": 1610913.1800000009,
+        "expenses": 838172.0599999997,
+        "gross_profit": 772741.1200000003,
+        "material": 289657.8099999999,
+        "labor": 528749.5,
         "other": 18893.639999999996,
-        "commission": 62427.73000000003,
-        "contract": 1583019.4700000004,
-        "gp_pct": 47.78248355873489
+        "commission": 63213.49000000003,
+        "contract": 1627006.7900000005,
+        "gp_pct": 47.969135121236015
       },
       {
         "key": "T&M",
-        "jobs": 616,
-        "revenue": 577035.2,
-        "expenses": 261219.8699999999,
-        "gross_profit": 315815.3299999997,
-        "material": 66200.92999999993,
-        "labor": 184918.71999999997,
+        "jobs": 687,
+        "revenue": 619823.45,
+        "expenses": 267157.45999999996,
+        "gross_profit": 352665.9899999996,
+        "material": 67645.88999999996,
+        "labor": 188418.71999999997,
         "other": 8978.92,
         "commission": 0,
-        "contract": 573044.2,
-        "gp_pct": 54.730687140056574
+        "contract": 613932.45,
+        "gp_pct": 56.89781340154194
       },
       {
         "key": "Warranty",
@@ -245,68 +245,68 @@ window.FZ.data = {
     "profitabilityByMarket": [
       {
         "key": "Columbus",
-        "jobs": 455,
-        "revenue": 842070.38,
-        "expenses": 439517.40000000026,
-        "gross_profit": 402552.9799999999,
-        "material": 152924.06999999983,
-        "labor": 275139.31000000006,
+        "jobs": 508,
+        "revenue": 877633.7400000001,
+        "expenses": 449123.4700000003,
+        "gross_profit": 428510.27,
+        "material": 156160.99999999983,
+        "labor": 280375.9200000001,
         "other": 9248.51,
-        "commission": 34416.9,
-        "contract": 844896.3699999999,
-        "gp_pct": 47.805146643443265
+        "commission": 35102.659999999996,
+        "contract": 880475.6900000001,
+        "gp_pct": 48.82563767432186
       },
       {
         "key": "Detroit Metro",
-        "jobs": 146,
-        "revenue": 514551.72,
-        "expenses": 263121.65,
-        "gross_profit": 251430.0699999999,
-        "material": 61620.80000000001,
-        "labor": 187523.93,
+        "jobs": 157,
+        "revenue": 542143.97,
+        "expenses": 273554.28,
+        "gross_profit": 268589.6899999998,
+        "material": 67474.29000000001,
+        "labor": 192073.93,
         "other": 14004.14,
         "commission": 10974.060000000001,
-        "contract": 525053.72,
-        "gp_pct": 48.86390623667528
+        "contract": 552745.97,
+        "gp_pct": 49.54213361443453
       },
       {
         "key": "Cincinnati",
-        "jobs": 248,
-        "revenue": 246251.1,
-        "expenses": 152323.9499999999,
-        "gross_profit": 93927.15000000002,
-        "material": 43541.970000000016,
+        "jobs": 251,
+        "revenue": 248330.1,
+        "expenses": 153194.92999999993,
+        "gross_profit": 95135.17000000003,
+        "material": 44412.950000000026,
         "labor": 109241.53,
         "other": 0,
         "commission": 1987.43,
-        "contract": 244353.1,
-        "gp_pct": 38.14283469190595
+        "contract": 246432.1,
+        "gp_pct": 38.30996323039375
       },
       {
         "key": "Raleigh",
-        "jobs": 178,
-        "revenue": 204088.91999999998,
-        "expenses": 89590.14000000001,
-        "gross_profit": 114498.77999999998,
-        "material": 18309.500000000007,
-        "labor": 67110.8,
+        "jobs": 193,
+        "revenue": 216968.91999999998,
+        "expenses": 93335.36000000003,
+        "gross_profit": 123633.55999999997,
+        "material": 18400.03000000001,
+        "labor": 70610.8,
         "other": 4114.17,
-        "commission": 1331.8500000000001,
-        "contract": 203903.86,
-        "gp_pct": 56.10239889554024
+        "commission": 1431.8500000000001,
+        "contract": 216783.86,
+        "gp_pct": 56.98215209809773
       },
       {
         "key": "DC Metro",
-        "jobs": 54,
-        "revenue": 122605.84,
-        "expenses": 38120.749999999985,
-        "gross_profit": 84485.09000000001,
-        "material": 29541.249999999996,
+        "jobs": 60,
+        "revenue": 129255.84,
+        "expenses": 38744.249999999985,
+        "gross_profit": 90511.59000000001,
+        "material": 29783.749999999996,
         "labor": 8470,
         "other": 0,
         "commission": 5627.1900000000005,
-        "contract": 122819.48999999999,
-        "gp_pct": 68.9078839963904
+        "contract": 127569.48999999999,
+        "gp_pct": 70.02514547891995
       },
       {
         "key": "Dayton",
@@ -322,7 +322,20 @@ window.FZ.data = {
         "gp_pct": 37.89758605494401
       },
       {
-        "key": "Nashville",
+        "key": "Cleveland",
+        "jobs": 28,
+        "revenue": 53660.23,
+        "expenses": 20308.77,
+        "gross_profit": 33351.46000000001,
+        "material": 15056.519999999997,
+        "labor": 5204.92,
+        "other": 226.39000000000001,
+        "commission": 1588.98,
+        "contract": 53792.090000000004,
+        "gp_pct": 62.15303214317196
+      },
+      {
+        "key": "Nashville-Music City",
         "jobs": 46,
         "revenue": 52822.409999999996,
         "expenses": 14622.279999999997,
@@ -333,19 +346,6 @@ window.FZ.data = {
         "commission": 3935.17,
         "contract": 52868.62,
         "gp_pct": 72.3180369846813
-      },
-      {
-        "key": "Cleveland",
-        "jobs": 27,
-        "revenue": 52265.23,
-        "expenses": 19797.97,
-        "gross_profit": 32467.260000000002,
-        "material": 14545.719999999998,
-        "labor": 5204.92,
-        "other": 226.39000000000001,
-        "commission": 1588.98,
-        "contract": 52397.090000000004,
-        "gp_pct": 62.120189655723316
       },
       {
         "key": "Richmond",
@@ -424,6 +424,19 @@ window.FZ.data = {
         "commission": 0,
         "contract": 500,
         "gp_pct": 50
+      },
+      {
+        "key": "Nashville-Feazel",
+        "jobs": 1,
+        "revenue": 500,
+        "expenses": 50.13,
+        "gross_profit": 449.87,
+        "material": 50.13,
+        "labor": 0,
+        "other": 0,
+        "commission": 0,
+        "contract": 500,
+        "gp_pct": 89.974
       }
     ],
     "profitabilityByJobType2025": [],
@@ -431,55 +444,55 @@ window.FZ.data = {
     "profitabilityByTrade": [
       {
         "key": "Roofing",
-        "jobs": 952,
-        "revenue": 1699523.6800000016,
-        "expenses": 833768.1599999993,
-        "gross_profit": 865755.5200000003,
-        "material": 288678.33000000013,
-        "labor": 532024.28,
+        "jobs": 1026,
+        "revenue": 1773571.0700000015,
+        "expenses": 857427.6499999998,
+        "gross_profit": 916143.4200000003,
+        "material": 298198.0900000002,
+        "labor": 544910.89,
         "other": 11914.73,
         "commission": 57714.220000000016,
-        "contract": 1702409.1900000013,
-        "gp_pct": 50.941068382171615
+        "contract": 1774672.5400000014,
+        "gp_pct": 51.65529791822774
       },
       {
         "key": "Siding",
-        "jobs": 111,
-        "revenue": 199531.30000000002,
-        "expenses": 111523.22999999994,
-        "gross_profit": 88008.07000000005,
-        "material": 23241.010000000002,
-        "labor": 75406.56,
+        "jobs": 119,
+        "revenue": 208543.52000000002,
+        "expenses": 113148.28999999995,
+        "gross_profit": 95395.23000000004,
+        "material": 24431.170000000002,
+        "labor": 75806.56,
         "other": 12878.019999999999,
         "commission": 1219.1399999999999,
-        "contract": 209636.63000000003,
-        "gp_pct": 44.1074006935253
+        "contract": 218648.85000000003,
+        "gp_pct": 45.74355990538571
       },
       {
         "key": "Gutters",
-        "jobs": 123,
-        "revenue": 164191.30000000002,
-        "expenses": 90048.93,
-        "gross_profit": 74142.37,
-        "material": 18789.519999999993,
+        "jobs": 130,
+        "revenue": 167441.30000000002,
+        "expenses": 90569.96999999999,
+        "gross_profit": 76871.33,
+        "material": 18934.959999999995,
         "labor": 68259.35,
         "other": 2772.76,
         "commission": 1124,
-        "contract": 161096.30000000002,
-        "gp_pct": 45.15608926904166
+        "contract": 164346.30000000002,
+        "gp_pct": 45.909420196809265
       },
       {
         "key": "(unassigned)",
         "jobs": 24,
         "revenue": 56897.96,
-        "expenses": 39646.77999999999,
-        "gross_profit": 17251.18,
+        "expenses": 39670.01999999999,
+        "gross_profit": 17227.94,
         "material": 16618.73,
         "labor": 22770.379999999997,
         "other": 307.05,
-        "commission": 1199.98,
+        "commission": 1985.74,
         "contract": 58238.77,
-        "gp_pct": 30.319505303880845
+        "gp_pct": 30.278660254251644
       },
       {
         "key": "Masonry",
@@ -496,16 +509,16 @@ window.FZ.data = {
       },
       {
         "key": "Other",
-        "jobs": 3,
-        "revenue": 8717,
-        "expenses": 2317.58,
-        "gross_profit": 6399.42,
+        "jobs": 4,
+        "revenue": 9067,
+        "expenses": 2328.08,
+        "gross_profit": 6738.92,
         "material": 936.78,
         "labor": 1380.8,
         "other": 0,
         "commission": 0,
-        "contract": 8717,
-        "gp_pct": 73.41310083744408
+        "contract": 9067,
+        "gp_pct": 74.3235910444469
       },
       {
         "key": "Carpentry",
@@ -541,7 +554,7 @@ window.FZ.data = {
     },
     "commentary": {
       "actionableRecommendations": [
-        "Service tracking ahead of plan by $20K. Hold pace."
+        "Service tracking ahead of plan by $184K. Hold pace."
       ],
       "strategyHighlights": []
     },
@@ -648,10 +661,10 @@ window.FZ.data = {
           ],
           [
             "December",
-            "$243K",
+            "$407K",
             "$424K",
-            "$-181,708",
-            168
+            "$-17,659",
+            313
           ]
         ]
       },
@@ -672,53 +685,58 @@ window.FZ.data = {
         "rows": [
           [
             "Columbus",
-            "$2.19M",
-            2155
+            "$2.23M",
+            2185
           ],
           [
             "Detroit",
-            "$1.68M",
-            1141
+            "$1.74M",
+            1176
           ],
           [
             "Raleigh",
-            "$924K",
-            1164
+            "$939K",
+            1184
           ],
           [
             "Cincinnati",
-            "$626K",
-            933
+            "$644K",
+            949
           ],
           [
             "DC Metro",
-            "$565K",
-            337
+            "$566K",
+            341
           ],
           [
             "Cleveland",
-            "$316K",
-            449
+            "$322K",
+            456
           ],
           [
-            "Nashville",
-            "$197K",
-            218
-          ],
-          [
-            "Dayton",
-            "$140K",
-            171
+            "Nashville-Music City",
+            "$198K",
+            222
           ],
           [
             "Richmond",
-            "$133K",
-            116
+            "$156K",
+            140
+          ],
+          [
+            "Dayton",
+            "$141K",
+            173
           ],
           [
             "Indianapolis",
             "$35K",
             45
+          ],
+          [
+            "Nashville-Feazel",
+            "$5K",
+            3
           ],
           [
             "Grand Rapids",
@@ -772,7 +790,7 @@ window.FZ.data = {
               623406.29,
               611719.6099999998,
               620287.2699999996,
-              242603.69000000012
+              406652.49999999994
             ],
             "backgroundColor": "#16a085"
           },
@@ -828,7 +846,7 @@ window.FZ.data = {
                   623406.29,
                   611719.6099999998,
                   620287.2699999996,
-                  242603.69000000012
+                  406652.49999999994
                 ],
                 "backgroundColor": "#16a085",
                 "borderRadius": 4
@@ -897,7 +915,7 @@ window.FZ.data = {
       623406.29,
       611719.6099999998,
       620287.2699999996,
-      242603.69000000012
+      406652.49999999994
     ],
     "revFromKnown": [
       434089.77000000025,
@@ -911,7 +929,7 @@ window.FZ.data = {
       623406.29,
       611719.6099999998,
       620287.2699999996,
-      242603.69000000012
+      406652.49999999994
     ],
     "requiredSales": [
       461401.71,
@@ -942,10 +960,10 @@ window.FZ.data = {
       0
     ],
     "netsuiteInvoiced": {
-      "source": "ServiceInvoicedYTDResults-2026-12-08.csv",
+      "source": "ServiceInvoicedYTDResults-2026-12-14.csv",
       "format": "per-invoice",
-      "totalInvoiced": 6819851.470000024,
-      "invoiceCount": 6743,
+      "totalInvoiced": 6983900.280000025,
+      "invoiceCount": 6888,
       "monthly": [
         434089.77000000025,
         412095.43,
@@ -958,48 +976,48 @@ window.FZ.data = {
         623406.29,
         611719.6099999998,
         620287.2699999996,
-        242603.69000000012
+        406652.49999999994
       ],
       "byBranch": {
         "Cincinnati": {
-          "invoiced": 626380.6000000001,
-          "count": 933
+          "invoiced": 644295.17,
+          "count": 949
         },
         "Raleigh": {
-          "invoiced": 923643.500000004,
-          "count": 1164
+          "invoiced": 938566.3200000043,
+          "count": 1184
         },
         "DC Metro": {
-          "invoiced": 564620.61,
-          "count": 337
+          "invoiced": 566310.61,
+          "count": 341
         },
         "Dayton": {
-          "invoiced": 139636.14,
-          "count": 171
+          "invoiced": 141368.14,
+          "count": 173
         },
         "Detroit": {
-          "invoiced": 1681091.3599999999,
-          "count": 1141
+          "invoiced": 1738288.6099999999,
+          "count": 1176
         },
         "Columbus": {
-          "invoiced": 2193083.2200000007,
-          "count": 2155
+          "invoiced": 2226697.89,
+          "count": 2185
         },
         "Richmond": {
-          "invoiced": 132687.19,
-          "count": 116
+          "invoiced": 156323.44,
+          "count": 140
         },
-        "Nashville": {
-          "invoiced": 196717.24,
-          "count": 218
+        "Nashville-Music City": {
+          "invoiced": 198117.24,
+          "count": 222
         },
         "Indianapolis": {
           "invoiced": 34645,
           "count": 45
         },
         "Cleveland": {
-          "invoiced": 315537.7299999999,
-          "count": 449
+          "invoiced": 322228.9799999999,
+          "count": 456
         },
         "Knoxville": {
           "invoiced": 2350,
@@ -1012,22 +1030,26 @@ window.FZ.data = {
         "Greenville": {
           "invoiced": 4557.18,
           "count": 3
+        },
+        "Nashville-Feazel": {
+          "invoiced": 5250,
+          "count": 3
         }
       },
-      "latestInvoiceDate": "2026-12-07"
+      "latestInvoiceDate": "2026-12-11"
     },
     "installServiceOverlap": {
-      "sourceFile": "All Jobs with WOs and SAs-2026-12-08-09-00-06.xlsx",
-      "rowCount": 24487,
+      "sourceFile": "All Jobs with WOs and SAs-2026-12-14-09-00-06.xlsx",
+      "rowCount": 24762,
       "totals": {
-        "installJobs": 5681,
-        "installJobsWithSvc": 813,
-        "installAccounts": 5161,
-        "installAccountsWithSvc": 544,
-        "repairWOsAtInstallAccts": 7996,
+        "installJobs": 5710,
+        "installJobsWithSvc": 832,
+        "installAccounts": 5187,
+        "installAccountsWithSvc": 561,
+        "repairWOsAtInstallAccts": 8126,
         "hoursAtInstallAccts": 0,
         "avgHoursPerWO": 0,
-        "repairAmtAtInstallAccts": 5714067
+        "repairAmtAtInstallAccts": 5881005
       },
       "buckets": {
         "<1h": 0,
@@ -1039,59 +1061,59 @@ window.FZ.data = {
       "branchRows": [
         {
           "branch": "Columbus",
-          "installJobs": 2110,
-          "installJobsWithSvc": 320,
-          "repairWOs": 2329,
+          "installJobs": 2115,
+          "installJobsWithSvc": 332,
+          "repairWOs": 2354,
           "hours": 0,
-          "repairAmt": 1374608.1400000018
+          "repairAmt": 1389005.570000002
         },
         {
           "branch": "Detroit",
-          "installJobs": 789,
-          "installJobsWithSvc": 99,
-          "repairWOs": 1333,
+          "installJobs": 793,
+          "installJobsWithSvc": 101,
+          "repairWOs": 1356,
           "hours": 0,
-          "repairAmt": 1294713.5899999999
+          "repairAmt": 1387899.0899999999
         },
         {
           "branch": "Cleveland",
-          "installJobs": 681,
+          "installJobs": 684,
           "installJobsWithSvc": 90,
-          "repairWOs": 548,
+          "repairWOs": 557,
           "hours": 0,
-          "repairAmt": 642587.19
+          "repairAmt": 649111.5299999999
         },
         {
           "branch": "Raleigh",
           "installJobs": 250,
           "installJobsWithSvc": 68,
-          "repairWOs": 1941,
+          "repairWOs": 1979,
           "hours": 0,
-          "repairAmt": 1032681.84
+          "repairAmt": 1051321.84
         },
         {
           "branch": "Cincinnati",
-          "installJobs": 317,
+          "installJobs": 320,
           "installJobsWithSvc": 60,
-          "repairWOs": 1107,
+          "repairWOs": 1125,
           "hours": 0,
-          "repairAmt": 364694.13
+          "repairAmt": 378569.13
         },
         {
           "branch": "DC Metro",
-          "installJobs": 366,
-          "installJobsWithSvc": 47,
-          "repairWOs": 267,
+          "installJobs": 372,
+          "installJobsWithSvc": 49,
+          "repairWOs": 275,
           "hours": 0,
-          "repairAmt": 652566
+          "repairAmt": 665783
         },
         {
           "branch": "Nashville",
-          "installJobs": 318,
-          "installJobsWithSvc": 45,
-          "repairWOs": 89,
+          "installJobs": 319,
+          "installJobsWithSvc": 46,
+          "repairWOs": 91,
           "hours": 0,
-          "repairAmt": 34624
+          "repairAmt": 34974
         },
         {
           "branch": "Dayton",
@@ -1099,19 +1121,19 @@ window.FZ.data = {
           "installJobsWithSvc": 31,
           "repairWOs": 210,
           "hours": 0,
-          "repairAmt": 69585
+          "repairAmt": 69935
         },
         {
           "branch": "Richmond",
-          "installJobs": 261,
-          "installJobsWithSvc": 29,
-          "repairWOs": 112,
+          "installJobs": 263,
+          "installJobsWithSvc": 31,
+          "repairWOs": 119,
           "hours": 0,
-          "repairAmt": 214127.5
+          "repairAmt": 220526.25
         },
         {
           "branch": "Knoxville",
-          "installJobs": 184,
+          "installJobs": 186,
           "installJobsWithSvc": 13,
           "repairWOs": 10,
           "hours": 0,
@@ -1135,7 +1157,7 @@ window.FZ.data = {
         },
         {
           "branch": "Greenville",
-          "installJobs": 111,
+          "installJobs": 114,
           "installJobsWithSvc": 2,
           "repairWOs": 2,
           "hours": 0,
@@ -1145,79 +1167,71 @@ window.FZ.data = {
       "tradeRows": [
         {
           "trade": "Roofing",
-          "installJobs": 3942,
-          "installJobsWithSvc": 543,
-          "repairWOs": 6780,
+          "installJobs": 3934,
+          "installJobsWithSvc": 566,
+          "repairWOs": 6890,
           "hours": 0,
-          "repairAmt": 4802906.950000001
+          "repairAmt": 4911915.190000001
         },
         {
           "trade": "Gutters",
-          "installJobs": 1084,
-          "installJobsWithSvc": 154,
-          "repairWOs": 596,
+          "installJobs": 1109,
+          "installJobsWithSvc": 158,
+          "repairWOs": 609,
           "hours": 0,
-          "repairAmt": 401494.55999999994
+          "repairAmt": 436701.55999999994
         },
         {
           "trade": "Siding",
-          "installJobs": 436,
-          "installJobsWithSvc": 74,
-          "repairWOs": 464,
+          "installJobs": 424,
+          "installJobsWithSvc": 69,
+          "repairWOs": 470,
           "hours": 0,
-          "repairAmt": 398955.63999999996
+          "repairAmt": 420498.4199999999
         },
         {
           "trade": "Windows",
-          "installJobs": 44,
+          "installJobs": 57,
           "installJobsWithSvc": 9,
-          "repairWOs": 85,
+          "repairWOs": 86,
           "hours": 0,
-          "repairAmt": 54348.23999999999
+          "repairAmt": 54148.23999999999
+        },
+        {
+          "trade": "Other",
+          "installJobs": 12,
+          "installJobsWithSvc": 8,
+          "repairWOs": 37,
+          "hours": 0,
+          "repairAmt": 20775
         },
         {
           "trade": "Masonry",
-          "installJobs": 37,
-          "installJobsWithSvc": 9,
+          "installJobs": 34,
+          "installJobsWithSvc": 7,
           "repairWOs": 19,
           "hours": 0,
           "repairAmt": 24835
         },
         {
-          "trade": "Other",
-          "installJobs": 14,
-          "installJobsWithSvc": 7,
-          "repairWOs": 37,
+          "trade": "Rack Mounted Solar",
+          "installJobs": 37,
+          "installJobsWithSvc": 4,
+          "repairWOs": 0,
           "hours": 0,
-          "repairAmt": 19395
+          "repairAmt": 0
         },
         {
           "trade": "Flat Roof",
-          "installJobs": 22,
-          "installJobsWithSvc": 5,
-          "repairWOs": 0,
-          "hours": 0,
-          "repairAmt": 0
-        },
-        {
-          "trade": "Metal",
-          "installJobs": 27,
-          "installJobsWithSvc": 3,
-          "repairWOs": 0,
-          "hours": 0,
-          "repairAmt": 0
-        },
-        {
-          "trade": "Rack Mounted Solar",
-          "installJobs": 28,
-          "installJobsWithSvc": 3,
+          "installJobs": 17,
+          "installJobsWithSvc": 4,
           "repairWOs": 0,
           "hours": 0,
           "repairAmt": 0
         },
         {
           "trade": "Skylights",
-          "installJobs": 14,
+          "installJobs": 13,
           "installJobsWithSvc": 3,
           "repairWOs": 1,
           "hours": 0,
@@ -1232,8 +1246,16 @@ window.FZ.data = {
           "repairAmt": 6450
         },
         {
+          "trade": "Metal",
+          "installJobs": 32,
+          "installJobsWithSvc": 1,
+          "repairWOs": 0,
+          "hours": 0,
+          "repairAmt": 0
+        },
+        {
           "trade": "Painting",
-          "installJobs": 11,
+          "installJobs": 19,
           "installJobsWithSvc": 1,
           "repairWOs": 4,
           "hours": 0,
@@ -1241,7 +1263,7 @@ window.FZ.data = {
         },
         {
           "trade": "GAF Solar",
-          "installJobs": 5,
+          "installJobs": 6,
           "installJobsWithSvc": 0,
           "repairWOs": 0,
           "hours": 0,
@@ -1265,7 +1287,7 @@ window.FZ.data = {
         },
         {
           "trade": "Stucco",
-          "installJobs": 3,
+          "installJobs": 2,
           "installJobsWithSvc": 0,
           "repairWOs": 0,
           "hours": 0,
@@ -1301,9 +1323,9 @@ window.FZ.data = {
           "account": "Towne Properties - Northern Kentucky",
           "installJobs": 5,
           "installAmt": 204646,
-          "repairWOs": 80,
+          "repairWOs": 81,
           "hours": 0,
-          "repairAmt": 25995
+          "repairAmt": 26345
         },
         {
           "account": "Mark Beers",
@@ -1317,7 +1339,7 @@ window.FZ.data = {
           "account": "Management Plus",
           "installJobs": 3,
           "installAmt": 436122.88,
-          "repairWOs": 50,
+          "repairWOs": 51,
           "hours": 0,
           "repairAmt": 14200
         },
@@ -1461,9 +1483,9 @@ window.FZ.data = {
           "account": "Stonegate Property Management - Northern Kentucky",
           "installJobs": 4,
           "installAmt": 343011,
-          "repairWOs": 78,
+          "repairWOs": 79,
           "hours": 0,
-          "repairAmt": 26775
+          "repairAmt": 33775
         },
         {
           "account": "glen brendel gutter guards",
@@ -1477,9 +1499,9 @@ window.FZ.data = {
           "account": "Towne Properties - Cincinnati West District Office",
           "installJobs": 5,
           "installAmt": 277210.79000000004,
-          "repairWOs": 297,
+          "repairWOs": 302,
           "hours": 0,
-          "repairAmt": 92250
+          "repairAmt": 92950
         }
       ],
       "installJobRows": [
@@ -1490,9 +1512,9 @@ window.FZ.data = {
           "trade": "Siding",
           "salesperson": "Mark Leedy",
           "installAmt": 40825,
-          "acctRepairWOs": 80,
+          "acctRepairWOs": 81,
           "acctHours": 0,
-          "acctRepairAmt": 25995
+          "acctRepairAmt": 26345
         },
         {
           "jobNumber": "Job-106353",
@@ -1501,9 +1523,9 @@ window.FZ.data = {
           "trade": "Siding",
           "salesperson": "Mark Leedy",
           "installAmt": 42560,
-          "acctRepairWOs": 80,
+          "acctRepairWOs": 81,
           "acctHours": 0,
-          "acctRepairAmt": 25995
+          "acctRepairAmt": 26345
         },
         {
           "jobNumber": "Job-109960",
@@ -1512,9 +1534,9 @@ window.FZ.data = {
           "trade": "Gutters",
           "salesperson": "Mark Leedy",
           "installAmt": 10847,
-          "acctRepairWOs": 80,
+          "acctRepairWOs": 81,
           "acctHours": 0,
-          "acctRepairAmt": 25995
+          "acctRepairAmt": 26345
         },
         {
           "jobNumber": "Job-117667",
@@ -1523,9 +1545,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 69490,
-          "acctRepairWOs": 80,
+          "acctRepairWOs": 81,
           "acctHours": 0,
-          "acctRepairAmt": 25995
+          "acctRepairAmt": 26345
         },
         {
           "jobNumber": "Job-124012",
@@ -1534,9 +1556,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 40924,
-          "acctRepairWOs": 80,
+          "acctRepairWOs": 81,
           "acctHours": 0,
-          "acctRepairAmt": 25995
+          "acctRepairAmt": 26345
         },
         {
           "jobNumber": "Job-106687",
@@ -1545,7 +1567,7 @@ window.FZ.data = {
           "trade": "Other",
           "salesperson": "Mark Leedy",
           "installAmt": 32200,
-          "acctRepairWOs": 50,
+          "acctRepairWOs": 51,
           "acctHours": 0,
           "acctRepairAmt": 14200
         },
@@ -1556,7 +1578,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 221438.74,
-          "acctRepairWOs": 50,
+          "acctRepairWOs": 51,
           "acctHours": 0,
           "acctRepairAmt": 14200
         },
@@ -1567,7 +1589,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 182484.14,
-          "acctRepairWOs": 50,
+          "acctRepairWOs": 51,
           "acctHours": 0,
           "acctRepairAmt": 14200
         },
@@ -1597,7 +1619,7 @@ window.FZ.data = {
           "jobNumber": "Job-106834",
           "account": "Laura Vest",
           "branch": "Cincinnati",
-          "trade": "Roofing",
+          "trade": "Gutters",
           "salesperson": "Michael Conley-INACTIVE",
           "installAmt": 31000,
           "acctRepairWOs": 1,
@@ -1611,9 +1633,9 @@ window.FZ.data = {
           "trade": "Gutters",
           "salesperson": "Mark Leedy",
           "installAmt": 33431,
-          "acctRepairWOs": 78,
+          "acctRepairWOs": 79,
           "acctHours": 0,
-          "acctRepairAmt": 26775
+          "acctRepairAmt": 33775
         },
         {
           "jobNumber": "Job-112100",
@@ -1622,9 +1644,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 178585,
-          "acctRepairWOs": 78,
+          "acctRepairWOs": 79,
           "acctHours": 0,
-          "acctRepairAmt": 26775
+          "acctRepairAmt": 33775
         },
         {
           "jobNumber": "Job-112101",
@@ -1633,9 +1655,9 @@ window.FZ.data = {
           "trade": "Gutters",
           "salesperson": "Mark Leedy",
           "installAmt": 40232,
-          "acctRepairWOs": 78,
+          "acctRepairWOs": 79,
           "acctHours": 0,
-          "acctRepairAmt": 26775
+          "acctRepairAmt": 33775
         },
         {
           "jobNumber": "Job-112103",
@@ -1644,9 +1666,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 90763,
-          "acctRepairWOs": 78,
+          "acctRepairWOs": 79,
           "acctHours": 0,
-          "acctRepairAmt": 26775
+          "acctRepairAmt": 33775
         },
         {
           "jobNumber": "Job-108318",
@@ -1655,9 +1677,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 30745.4,
-          "acctRepairWOs": 297,
+          "acctRepairWOs": 302,
           "acctHours": 0,
-          "acctRepairAmt": 92250
+          "acctRepairAmt": 92950
         },
         {
           "jobNumber": "Job-108754",
@@ -1666,9 +1688,9 @@ window.FZ.data = {
           "trade": "Siding",
           "salesperson": "Mark Leedy",
           "installAmt": 4500,
-          "acctRepairWOs": 297,
+          "acctRepairWOs": 302,
           "acctHours": 0,
-          "acctRepairAmt": 92250
+          "acctRepairAmt": 92950
         },
         {
           "jobNumber": "Job-122168",
@@ -1677,9 +1699,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 62372.39,
-          "acctRepairWOs": 297,
+          "acctRepairWOs": 302,
           "acctHours": 0,
-          "acctRepairAmt": 92250
+          "acctRepairAmt": 92950
         },
         {
           "jobNumber": "Job-122190",
@@ -1688,9 +1710,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 65438,
-          "acctRepairWOs": 297,
+          "acctRepairWOs": 302,
           "acctHours": 0,
-          "acctRepairAmt": 92250
+          "acctRepairAmt": 92950
         },
         {
           "jobNumber": "Job-122773",
@@ -1699,20 +1721,20 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 114155,
-          "acctRepairWOs": 297,
+          "acctRepairWOs": 302,
           "acctHours": 0,
-          "acctRepairAmt": 92250
+          "acctRepairAmt": 92950
         },
         {
           "jobNumber": "Job-108416",
           "account": "Towne Properties - East Cincinnati District Office",
           "branch": "Cincinnati",
-          "trade": "Gutters",
+          "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 56812.3,
-          "acctRepairWOs": 405,
+          "acctRepairWOs": 412,
           "acctHours": 0,
-          "acctRepairAmt": 142530
+          "acctRepairAmt": 147655
         },
         {
           "jobNumber": "Job-108707",
@@ -1721,9 +1743,9 @@ window.FZ.data = {
           "trade": "Gutters",
           "salesperson": "Mark Leedy",
           "installAmt": 7074,
-          "acctRepairWOs": 405,
+          "acctRepairWOs": 412,
           "acctHours": 0,
-          "acctRepairAmt": 142530
+          "acctRepairAmt": 147655
         },
         {
           "jobNumber": "Job-112768",
@@ -1732,9 +1754,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 129146.36,
-          "acctRepairWOs": 405,
+          "acctRepairWOs": 412,
           "acctHours": 0,
-          "acctRepairAmt": 142530
+          "acctRepairAmt": 147655
         },
         {
           "jobNumber": "Job-115219",
@@ -1743,9 +1765,9 @@ window.FZ.data = {
           "trade": "Gutters",
           "salesperson": "Mark Leedy",
           "installAmt": 98128,
-          "acctRepairWOs": 405,
+          "acctRepairWOs": 412,
           "acctHours": 0,
-          "acctRepairAmt": 142530
+          "acctRepairAmt": 147655
         },
         {
           "jobNumber": "Job-116644",
@@ -1754,9 +1776,9 @@ window.FZ.data = {
           "trade": "Roofing",
           "salesperson": "Mark Leedy",
           "installAmt": 107499.01,
-          "acctRepairWOs": 405,
+          "acctRepairWOs": 412,
           "acctHours": 0,
-          "acctRepairAmt": 142530
+          "acctRepairAmt": 147655
         }
       ]
     },
@@ -1765,57 +1787,57 @@ window.FZ.data = {
   "SERVICE_CALLS": {
     "_source": "calculator/service-calls.js Service-Calls-v1.1-2026-05-07",
     "title": "Service Calls YTD",
-    "subtitle": "Service Appointments · 15,079 calls across 102 techs · 2026-01 through 2026-12",
-    "sourceFile": "Service Appointments YTD-2026-12-08-09-00-06.xlsx",
+    "subtitle": "Service Appointments · 15,300 calls across 104 techs · 2026-01 through 2026-12",
+    "sourceFile": "Service Appointments YTD-2026-12-14-09-00-06.xlsx",
     "headerMeta": {
-      "totalAppts": 15079,
-      "uniqTechs": 102,
-      "uniqWOs": 12153,
-      "uniqAccounts": 4251,
-      "uniqJobs": 11527,
-      "totalHours": 27973,
-      "totalBillable": 16046,
-      "networkBillRatio": 0.574,
-      "totalContract": 11457294.73,
+      "totalAppts": 15300,
+      "uniqTechs": 104,
+      "uniqWOs": 12329,
+      "uniqAccounts": 4300,
+      "uniqJobs": 11693,
+      "totalHours": 28425.5,
+      "totalBillable": 16134,
+      "networkBillRatio": 0.568,
+      "totalContract": 11670298.21,
       "avgMinPerAppt": 111,
-      "aptsCompleted": 10379,
-      "aptsOpen": 4700,
+      "aptsCompleted": 10587,
+      "aptsOpen": 4713,
       "monthsCovered": 12
     },
     "kpis": [
       {
         "label": "Appointments YTD",
-        "value": "15,079",
-        "sub": "12 months · 12,153 work orders",
+        "value": "15,300",
+        "sub": "12 months · 12,329 work orders",
         "tone": "info"
       },
       {
         "label": "Service Techs",
-        "value": "102",
+        "value": "104",
         "sub": "distinct primary resources",
         "tone": "info"
       },
       {
         "label": "Total Hours",
-        "value": "27,973 h",
+        "value": "28,425.5 h",
         "sub": "avg 111 min/appt",
         "tone": "info"
       },
       {
         "label": "Billable Man-Hours",
-        "value": "16,046 h",
+        "value": "16,134 h",
         "sub": "0.60x actual (laborers × time)",
         "tone": "info"
       },
       {
         "label": "Contract $ on Calls",
-        "value": "$11.46M",
-        "sub": "4,251 unique accounts",
+        "value": "$11.67M",
+        "sub": "4,300 unique accounts",
         "tone": "good"
       },
       {
         "label": "Open Appointments",
-        "value": "4,700",
+        "value": "4,713",
         "sub": "no Actual End in Salesforce",
         "tone": "warn"
       }
@@ -1891,15 +1913,15 @@ window.FZ.data = {
         "count": 988,
         "hours": 3670.4,
         "billable": 242,
-        "contract": 621846.31
+        "contract": 625329.34
       },
       {
         "key": "2026-10",
         "label": "2026-10",
-        "count": 1001,
-        "hours": 2562.7,
+        "count": 1000,
+        "hours": 2560.6,
         "billable": 286,
-        "contract": 727224.12
+        "contract": 733636.28
       },
       {
         "key": "2026-11",
@@ -1907,208 +1929,208 @@ window.FZ.data = {
         "count": 788,
         "hours": 2405.4,
         "billable": 472.5,
-        "contract": 656136.37
+        "contract": 659203.37
       },
       {
         "key": "2026-12",
         "label": "2026-12",
-        "count": 267,
-        "hours": 409.5,
-        "billable": 24.5,
-        "contract": 197765.08
+        "count": 477,
+        "hours": 864.1,
+        "billable": 112.5,
+        "contract": 288744.27
       }
     ],
     "techRows": [
       {
         "tech": "(unassigned)",
-        "count": 2023,
-        "hours": 7.5,
-        "billHours": 7.5,
+        "count": 2034,
+        "hours": 15.5,
+        "billHours": 15.5,
         "billRatio": 1,
         "avgMinPerAppt": 0,
-        "contract": 1378161.87,
-        "avgContract": 681,
-        "jobs": 1973,
-        "accounts": 1361,
+        "contract": 1393792.43,
+        "avgContract": 685,
+        "jobs": 1981,
+        "accounts": 1378,
         "branches": "Cincinnati, Cleveland, Columbus, DC Metro, Dayton, Detroit, Grand Rapids, Greenville, Indianapolis, Knoxville, Nashville, Raleigh, Richmond"
       },
       {
         "tech": "Matt Large",
-        "count": 869,
-        "hours": 2021.9,
+        "count": 878,
+        "hours": 2038.9,
         "billHours": 606.5,
-        "billRatio": 0.3,
-        "avgMinPerAppt": 140,
-        "contract": 408588.21,
-        "avgContract": 470,
-        "jobs": 754,
-        "accounts": 317,
-        "branches": "Columbus, Dayton"
+        "billRatio": 0.297,
+        "avgMinPerAppt": 139,
+        "contract": 406469.83,
+        "avgContract": 463,
+        "jobs": 764,
+        "accounts": 319,
+        "branches": "Columbus, Dayton, Raleigh"
       },
       {
         "tech": "Darren Vaught",
-        "count": 857,
-        "hours": 1005.1,
+        "count": 869,
+        "hours": 1024.1,
         "billHours": 1228.5,
-        "billRatio": 1.222,
-        "avgMinPerAppt": 70,
-        "contract": 324296.46,
-        "avgContract": 378,
-        "jobs": 782,
-        "accounts": 338,
+        "billRatio": 1.2,
+        "avgMinPerAppt": 71,
+        "contract": 332357.62,
+        "avgContract": 382,
+        "jobs": 791,
+        "accounts": 346,
         "branches": "Columbus"
       },
       {
         "tech": "Nick Foster",
-        "count": 777,
-        "hours": 1214.2,
+        "count": 780,
+        "hours": 1231.9,
         "billHours": 492.5,
-        "billRatio": 0.406,
-        "avgMinPerAppt": 94,
-        "contract": 369274.3,
-        "avgContract": 475,
-        "jobs": 734,
+        "billRatio": 0.4,
+        "avgMinPerAppt": 95,
+        "contract": 373694.3,
+        "avgContract": 479,
+        "jobs": 737,
         "accounts": 147,
         "branches": "Raleigh"
       },
       {
         "tech": "Chris Coyour",
-        "count": 729,
-        "hours": 1392.7,
+        "count": 741,
+        "hours": 1416.2,
         "billHours": 622.5,
-        "billRatio": 0.447,
+        "billRatio": 0.44,
         "avgMinPerAppt": 115,
-        "contract": 387244.76,
-        "avgContract": 531,
-        "jobs": 656,
+        "contract": 392504.76,
+        "avgContract": 530,
+        "jobs": 665,
         "accounts": 142,
         "branches": "Greenville, Raleigh"
       },
       {
-        "tech": "Randy Pfeiffer",
-        "count": 640,
-        "hours": 1413.3,
-        "billHours": 837,
-        "billRatio": 0.5920000000000001,
-        "avgMinPerAppt": 132,
-        "contract": 175160.53,
-        "avgContract": 274,
-        "jobs": 538,
-        "accounts": 239,
-        "branches": "Cincinnati, Columbus, Dayton, Detroit, Indianapolis"
-      },
-      {
         "tech": "Kevin Green",
-        "count": 637,
-        "hours": 1107.4,
+        "count": 659,
+        "hours": 1147.1,
         "billHours": 382.5,
-        "billRatio": 0.345,
+        "billRatio": 0.33299999999999996,
         "avgMinPerAppt": 104,
-        "contract": 245909.4,
+        "contract": 254664.4,
         "avgContract": 386,
-        "jobs": 594,
-        "accounts": 120,
+        "jobs": 615,
+        "accounts": 123,
         "branches": "Raleigh"
       },
       {
+        "tech": "Randy Pfeiffer",
+        "count": 644,
+        "hours": 1430.2,
+        "billHours": 837,
+        "billRatio": 0.585,
+        "avgMinPerAppt": 133,
+        "contract": 176560.53,
+        "avgContract": 274,
+        "jobs": 541,
+        "accounts": 240,
+        "branches": "Cincinnati, Columbus, Dayton, Detroit, Indianapolis"
+      },
+      {
         "tech": "Wayne Young",
-        "count": 542,
-        "hours": 911.9,
+        "count": 559,
+        "hours": 924.9,
         "billHours": 394,
-        "billRatio": 0.43200000000000005,
-        "avgMinPerAppt": 101,
-        "contract": 223617.86,
-        "avgContract": 413,
-        "jobs": 480,
-        "accounts": 231,
+        "billRatio": 0.426,
+        "avgMinPerAppt": 99,
+        "contract": 226512.86,
+        "avgContract": 405,
+        "jobs": 497,
+        "accounts": 237,
         "branches": "Columbus"
       },
       {
         "tech": "Richard Hoffman",
-        "count": 515,
-        "hours": 2215.5,
+        "count": 521,
+        "hours": 2218.9,
         "billHours": 2529.5,
-        "billRatio": 1.1420000000000001,
-        "avgMinPerAppt": 258,
-        "contract": 518333.27,
-        "avgContract": 1006,
-        "jobs": 453,
-        "accounts": 208,
+        "billRatio": 1.14,
+        "avgMinPerAppt": 256,
+        "contract": 522332.83,
+        "avgContract": 1003,
+        "jobs": 458,
+        "accounts": 209,
         "branches": "Cincinnati, Cleveland, Columbus, Detroit"
       },
       {
         "tech": "Will Vickers",
-        "count": 484,
-        "hours": 940.5,
+        "count": 497,
+        "hours": 961.9,
         "billHours": 1159,
-        "billRatio": 1.232,
-        "avgMinPerAppt": 117,
-        "contract": 358132.25,
-        "avgContract": 740,
-        "jobs": 414,
-        "accounts": 142,
+        "billRatio": 1.205,
+        "avgMinPerAppt": 116,
+        "contract": 363824.5,
+        "avgContract": 732,
+        "jobs": 425,
+        "accounts": 144,
         "branches": "Cleveland, Detroit, Grand Rapids"
       },
       {
-        "tech": "David Frindt",
-        "count": 478,
-        "hours": 941.5,
-        "billHours": 399.5,
-        "billRatio": 0.424,
-        "avgMinPerAppt": 118,
-        "contract": 413697.58,
-        "avgContract": 865,
-        "jobs": 401,
-        "accounts": 190,
-        "branches": "Cleveland, Columbus"
-      },
-      {
         "tech": "Maxwell Sousa",
-        "count": 476,
-        "hours": 892.8,
+        "count": 494,
+        "hours": 928.4,
         "billHours": 3,
         "billRatio": 0.003,
         "avgMinPerAppt": 113,
-        "contract": 243880.39,
-        "avgContract": 512,
-        "jobs": 406,
-        "accounts": 111,
+        "contract": 247910.39,
+        "avgContract": 502,
+        "jobs": 423,
+        "accounts": 113,
         "branches": "Cincinnati, Dayton, Raleigh"
       },
       {
+        "tech": "David Frindt",
+        "count": 484,
+        "hours": 950.3,
+        "billHours": 399.5,
+        "billRatio": 0.42,
+        "avgMinPerAppt": 118,
+        "contract": 416222.36,
+        "avgContract": 860,
+        "jobs": 407,
+        "accounts": 191,
+        "branches": "Cleveland, Columbus"
+      },
+      {
+        "tech": "Edwin Irizarry-Vasquez",
+        "count": 446,
+        "hours": 794.9,
+        "billHours": 502.5,
+        "billRatio": 0.632,
+        "avgMinPerAppt": 107,
+        "contract": 367505.7,
+        "avgContract": 824,
+        "jobs": 396,
+        "accounts": 154,
+        "branches": "Detroit, Grand Rapids"
+      },
+      {
         "tech": "Ricardo Nunez",
-        "count": 442,
-        "hours": 1366,
+        "count": 443,
+        "hours": 1393.6,
         "billHours": 650,
-        "billRatio": 0.47600000000000003,
-        "avgMinPerAppt": 185,
-        "contract": 352754,
-        "avgContract": 798,
+        "billRatio": 0.466,
+        "avgMinPerAppt": 189,
+        "contract": 360153,
+        "avgContract": 813,
         "jobs": 405,
         "accounts": 162,
         "branches": "Detroit, Grand Rapids"
       },
       {
-        "tech": "Edwin Irizarry-Vasquez",
-        "count": 439,
-        "hours": 794.9,
-        "billHours": 502.5,
-        "billRatio": 0.632,
-        "avgMinPerAppt": 109,
-        "contract": 371509.7,
-        "avgContract": 846,
-        "jobs": 389,
-        "accounts": 154,
-        "branches": "Detroit, Grand Rapids"
-      },
-      {
         "tech": "Wilver Velasquez",
         "count": 384,
-        "hours": 735.7,
+        "hours": 759.8,
         "billHours": 247.5,
-        "billRatio": 0.336,
-        "avgMinPerAppt": 115,
-        "contract": 468670.97,
+        "billRatio": 0.326,
+        "avgMinPerAppt": 119,
+        "contract": 468665.97,
         "avgContract": 1220,
         "jobs": 346,
         "accounts": 186,
@@ -2116,81 +2138,94 @@ window.FZ.data = {
       },
       {
         "tech": "Rene Alvarado",
-        "count": 361,
-        "hours": 947.9,
+        "count": 380,
+        "hours": 974.5,
         "billHours": 278.5,
-        "billRatio": 0.294,
-        "avgMinPerAppt": 158,
-        "contract": 173656.44,
-        "avgContract": 481,
-        "jobs": 301,
-        "accounts": 164,
+        "billRatio": 0.28600000000000003,
+        "avgMinPerAppt": 154,
+        "contract": 178856.44,
+        "avgContract": 471,
+        "jobs": 316,
+        "accounts": 170,
         "branches": "Cincinnati, Knoxville, Nashville"
       },
       {
         "tech": "Andrii Shvets",
-        "count": 356,
-        "hours": 571.6,
+        "count": 357,
+        "hours": 599.8,
         "billHours": 408.5,
-        "billRatio": 0.715,
-        "avgMinPerAppt": 96,
-        "contract": 90431.33,
-        "avgContract": 254,
-        "jobs": 315,
+        "billRatio": 0.6809999999999999,
+        "avgMinPerAppt": 101,
+        "contract": 92881.33,
+        "avgContract": 260,
+        "jobs": 316,
         "accounts": 124,
         "branches": "Cincinnati, Columbus, Dayton, Detroit, Indianapolis"
       },
       {
         "tech": "Andrew Pruitt",
-        "count": 344,
-        "hours": 424.6,
+        "count": 346,
+        "hours": 434.6,
         "billHours": 401.5,
-        "billRatio": 0.946,
-        "avgMinPerAppt": 74,
-        "contract": 89840,
-        "avgContract": 261,
-        "jobs": 319,
-        "accounts": 98,
+        "billRatio": 0.924,
+        "avgMinPerAppt": 75,
+        "contract": 94422.78,
+        "avgContract": 273,
+        "jobs": 321,
+        "accounts": 97,
         "branches": "Cincinnati, Columbus, Dayton, Indianapolis"
       },
       {
         "tech": "Santos Alfaro-Delcid",
-        "count": 328,
-        "hours": 1863,
-        "billHours": 1552.5,
-        "billRatio": 0.833,
-        "avgMinPerAppt": 341,
-        "contract": 420678.69,
-        "avgContract": 1283,
-        "jobs": 268,
-        "accounts": 175,
+        "count": 338,
+        "hours": 1954.1,
+        "billHours": 1632.5,
+        "billRatio": 0.835,
+        "avgMinPerAppt": 347,
+        "contract": 433428.69,
+        "avgContract": 1282,
+        "jobs": 278,
+        "accounts": 181,
         "branches": "DC Metro, Nashville, Richmond"
       },
       {
         "tech": "G3 Construction",
-        "count": 326,
+        "count": 327,
         "hours": 37.3,
         "billHours": 38,
         "billRatio": 1.02,
         "avgMinPerAppt": 7,
-        "contract": 131711.63,
-        "avgContract": 404,
-        "jobs": 319,
-        "accounts": 67,
+        "contract": 136056.63,
+        "avgContract": 416,
+        "jobs": 320,
+        "accounts": 68,
         "branches": "Cincinnati, Dayton"
       },
       {
         "tech": "Israel Velasquez",
-        "count": 282,
+        "count": 289,
         "hours": 922,
         "billHours": 336,
         "billRatio": 0.364,
-        "avgMinPerAppt": 196,
-        "contract": 434088.4,
-        "avgContract": 1539,
-        "jobs": 228,
-        "accounts": 154,
+        "avgMinPerAppt": 191,
+        "contract": 448864.59,
+        "avgContract": 1553,
+        "jobs": 235,
+        "accounts": 159,
         "branches": "DC Metro, Richmond"
+      },
+      {
+        "tech": "Tristan Waters",
+        "count": 247,
+        "hours": 915.6,
+        "billHours": 4.5,
+        "billRatio": 0.005,
+        "avgMinPerAppt": 222,
+        "contract": 305552.7,
+        "avgContract": 1237,
+        "jobs": 220,
+        "accounts": 100,
+        "branches": "Cincinnati, Detroit, Grand Rapids"
       },
       {
         "tech": "Nick Velazquez",
@@ -2206,29 +2241,16 @@ window.FZ.data = {
         "branches": "Cincinnati, Columbus"
       },
       {
-        "tech": "Tristan Waters",
-        "count": 245,
-        "hours": 915.6,
-        "billHours": 4.5,
-        "billRatio": 0.005,
-        "avgMinPerAppt": 224,
-        "contract": 302034.7,
-        "avgContract": 1233,
-        "jobs": 218,
-        "accounts": 99,
-        "branches": "Cincinnati, Detroit, Grand Rapids"
-      },
-      {
         "tech": "GGM Guillermo Campuzano",
-        "count": 219,
+        "count": 222,
         "hours": 0,
         "billHours": 1,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 541622.87,
-        "avgContract": 2473,
-        "jobs": 207,
-        "accounts": 147,
+        "contract": 549325.47,
+        "avgContract": 2474,
+        "jobs": 210,
+        "accounts": 150,
         "branches": "Columbus"
       },
       {
@@ -2251,8 +2273,8 @@ window.FZ.data = {
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 111,
-        "contract": 74557.91,
-        "avgContract": 367,
+        "contract": 75000.73,
+        "avgContract": 369,
         "jobs": 183,
         "accounts": 104,
         "branches": "Columbus"
@@ -2285,15 +2307,15 @@ window.FZ.data = {
       },
       {
         "tech": "Ethan Epperson",
-        "count": 187,
-        "hours": 722.5,
+        "count": 194,
+        "hours": 743.4,
         "billHours": 815.5,
-        "billRatio": 1.129,
-        "avgMinPerAppt": 232,
-        "contract": 238155.97,
-        "avgContract": 1274,
-        "jobs": 174,
-        "accounts": 80,
+        "billRatio": 1.097,
+        "avgMinPerAppt": 230,
+        "contract": 243536.97,
+        "avgContract": 1255,
+        "jobs": 181,
+        "accounts": 85,
         "branches": "Columbus, Detroit, Grand Rapids"
       },
       {
@@ -2324,15 +2346,15 @@ window.FZ.data = {
       },
       {
         "tech": "Ignacio Roofing and Siding",
-        "count": 93,
+        "count": 95,
         "hours": 0,
         "billHours": 2,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 177641.33,
-        "avgContract": 1910,
-        "jobs": 93,
-        "accounts": 69,
+        "contract": 181641.33,
+        "avgContract": 1912,
+        "jobs": 95,
+        "accounts": 71,
         "branches": "Columbus"
       },
       {
@@ -2402,28 +2424,28 @@ window.FZ.data = {
       },
       {
         "tech": "ASM Construction",
-        "count": 48,
+        "count": 51,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 118209.15,
-        "avgContract": 2463,
-        "jobs": 48,
+        "contract": 128267.15,
+        "avgContract": 2515,
+        "jobs": 51,
         "accounts": 18,
         "branches": "Detroit"
       },
       {
         "tech": "M&K Repairs",
-        "count": 43,
+        "count": 45,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 344213.37,
-        "avgContract": 8005,
-        "jobs": 36,
-        "accounts": 19,
+        "contract": 388678.62,
+        "avgContract": 8637,
+        "jobs": 37,
+        "accounts": 20,
         "branches": "Detroit"
       },
       {
@@ -2453,6 +2475,19 @@ window.FZ.data = {
         "branches": "Detroit, Grand Rapids"
       },
       {
+        "tech": "Anthony Berry",
+        "count": 17,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 7773.91,
+        "avgContract": 457,
+        "jobs": 17,
+        "accounts": 13,
+        "branches": "Columbus"
+      },
+      {
         "tech": "Rene/Choppo",
         "count": 16,
         "hours": 10,
@@ -2466,19 +2501,6 @@ window.FZ.data = {
         "branches": "Cincinnati, Dayton, Indianapolis"
       },
       {
-        "tech": "Gutters Unlimited - Brian Bell",
-        "count": 13,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 24877.78,
-        "avgContract": 1914,
-        "jobs": 13,
-        "accounts": 11,
-        "branches": "Columbus"
-      },
-      {
         "tech": "PREMIER ROOFING",
         "count": 12,
         "hours": 0,
@@ -2489,6 +2511,32 @@ window.FZ.data = {
         "avgContract": 3273,
         "jobs": 12,
         "accounts": 12,
+        "branches": "Cincinnati, Dayton"
+      },
+      {
+        "tech": "Gutters Unlimited - Brian Bell",
+        "count": 12,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 21777.78,
+        "avgContract": 1815,
+        "jobs": 12,
+        "accounts": 10,
+        "branches": "Columbus"
+      },
+      {
+        "tech": "Jonnell Morgan",
+        "count": 11,
+        "hours": 14.3,
+        "billHours": 11.5,
+        "billRatio": 0.807,
+        "avgMinPerAppt": 78,
+        "contract": 7063,
+        "avgContract": 642,
+        "jobs": 11,
+        "accounts": 10,
         "branches": "Cincinnati, Dayton"
       },
       {
@@ -2516,19 +2564,6 @@ window.FZ.data = {
         "jobs": 11,
         "accounts": 9,
         "branches": "Detroit"
-      },
-      {
-        "tech": "Jonnell Morgan",
-        "count": 10,
-        "hours": 14.3,
-        "billHours": 11.5,
-        "billRatio": 0.807,
-        "avgMinPerAppt": 86,
-        "contract": 6713,
-        "avgContract": 671,
-        "jobs": 10,
-        "accounts": 10,
-        "branches": "Cincinnati, Dayton"
       },
       {
         "tech": "Intermediaries In Construction Services LLC",
@@ -2571,16 +2606,29 @@ window.FZ.data = {
       },
       {
         "tech": "Alpha & Omega Gutters Installation LLC",
-        "count": 6,
+        "count": 7,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 13588,
-        "avgContract": 2265,
-        "jobs": 6,
-        "accounts": 6,
+        "contract": 17913,
+        "avgContract": 2559,
+        "jobs": 7,
+        "accounts": 7,
         "branches": "DC Metro, Richmond"
+      },
+      {
+        "tech": "Chris Atkins",
+        "count": 5,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 1098,
+        "avgContract": 220,
+        "jobs": 4,
+        "accounts": 4,
+        "branches": "Detroit"
       },
       {
         "tech": "EAL Roofing",
@@ -2591,19 +2639,6 @@ window.FZ.data = {
         "avgMinPerAppt": 0,
         "contract": 7011,
         "avgContract": 1753,
-        "jobs": 4,
-        "accounts": 4,
-        "branches": "Columbus"
-      },
-      {
-        "tech": "Guerra Construction",
-        "count": 4,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 35112.99,
-        "avgContract": 8778,
         "jobs": 4,
         "accounts": 4,
         "branches": "Columbus"
@@ -2622,14 +2657,27 @@ window.FZ.data = {
         "branches": "Columbus"
       },
       {
-        "tech": "Chris Atkins",
+        "tech": "Guerra Construction",
         "count": 4,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 0,
-        "avgContract": 0,
+        "contract": 35112.99,
+        "avgContract": 8778,
+        "jobs": 4,
+        "accounts": 4,
+        "branches": "Columbus"
+      },
+      {
+        "tech": "Brittian Construction LLC",
+        "count": 4,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 148025,
+        "avgContract": 37006,
         "jobs": 3,
         "accounts": 3,
         "branches": "Detroit"
@@ -2661,14 +2709,14 @@ window.FZ.data = {
         "branches": "Cincinnati"
       },
       {
-        "tech": "Rodela's Masonry LLC",
+        "tech": "Skillz Contracting Co",
         "count": 3,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 10532.78,
-        "avgContract": 3511,
+        "contract": 6245.2,
+        "avgContract": 2082,
         "jobs": 3,
         "accounts": 3,
         "branches": "Columbus"
@@ -2687,30 +2735,17 @@ window.FZ.data = {
         "branches": "Columbus"
       },
       {
-        "tech": "Skillz Contracting Co",
+        "tech": "Rodela's Masonry LLC",
         "count": 3,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 6245.2,
-        "avgContract": 2082,
+        "contract": 10532.78,
+        "avgContract": 3511,
         "jobs": 3,
         "accounts": 3,
         "branches": "Columbus"
-      },
-      {
-        "tech": "JMU Construction",
-        "count": 3,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 450,
-        "avgContract": 150,
-        "jobs": 3,
-        "accounts": 3,
-        "branches": "DC Metro"
       },
       {
         "tech": "Shaddai Services",
@@ -2726,17 +2761,17 @@ window.FZ.data = {
         "branches": "DC Metro"
       },
       {
-        "tech": "Brittian Construction LLC",
+        "tech": "JMU Construction",
         "count": 3,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 138198,
-        "avgContract": 46066,
-        "jobs": 2,
-        "accounts": 2,
-        "branches": "Detroit"
+        "contract": 450,
+        "avgContract": 150,
+        "jobs": 3,
+        "accounts": 3,
+        "branches": "DC Metro"
       },
       {
         "tech": "HDZ Roofing and Construction",
@@ -2752,19 +2787,6 @@ window.FZ.data = {
         "branches": "Raleigh"
       },
       {
-        "tech": "Bow Fish",
-        "count": 2,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 14235,
-        "avgContract": 7118,
-        "jobs": 2,
-        "accounts": 2,
-        "branches": "Columbus"
-      },
-      {
         "tech": "JCR Roofing, LLC",
         "count": 2,
         "hours": 0,
@@ -2778,14 +2800,14 @@ window.FZ.data = {
         "branches": "Columbus"
       },
       {
-        "tech": "Richard Lenyk",
+        "tech": "Bow Fish",
         "count": 2,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 1550,
-        "avgContract": 775,
+        "contract": 14235,
+        "avgContract": 7118,
         "jobs": 2,
         "accounts": 2,
         "branches": "Columbus"
@@ -2799,6 +2821,19 @@ window.FZ.data = {
         "avgMinPerAppt": 0,
         "contract": 0,
         "avgContract": 0,
+        "jobs": 2,
+        "accounts": 2,
+        "branches": "Columbus"
+      },
+      {
+        "tech": "Richard Lenyk",
+        "count": 2,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 1550,
+        "avgContract": 775,
         "jobs": 2,
         "accounts": 2,
         "branches": "Columbus"
@@ -2830,6 +2865,19 @@ window.FZ.data = {
         "branches": "DC Metro, Richmond"
       },
       {
+        "tech": "BM Exterior Construction LLC",
+        "count": 2,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 30245,
+        "avgContract": 15123,
+        "jobs": 2,
+        "accounts": 2,
+        "branches": "Detroit"
+      },
+      {
         "tech": "Cameron Campbell",
         "count": 2,
         "hours": 0.5,
@@ -2851,19 +2899,6 @@ window.FZ.data = {
         "avgMinPerAppt": 0,
         "contract": 47568,
         "avgContract": 23784,
-        "jobs": 2,
-        "accounts": 2,
-        "branches": "Detroit"
-      },
-      {
-        "tech": "BM Exterior Construction LLC",
-        "count": 2,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 30245,
-        "avgContract": 15123,
         "jobs": 2,
         "accounts": 2,
         "branches": "Detroit"
@@ -2895,32 +2930,6 @@ window.FZ.data = {
         "branches": "Nashville"
       },
       {
-        "tech": "380 Exteriors",
-        "count": 1,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 12325.45,
-        "avgContract": 12325,
-        "jobs": 1,
-        "accounts": 1,
-        "branches": "Cleveland"
-      },
-      {
-        "tech": "Edwin Morales Roofing",
-        "count": 1,
-        "hours": 5.5,
-        "billHours": 8,
-        "billRatio": 1.455,
-        "avgMinPerAppt": 330,
-        "contract": 2800,
-        "avgContract": 2800,
-        "jobs": 1,
-        "accounts": 1,
-        "branches": "Cleveland"
-      },
-      {
         "tech": "Malva Roofing LLC",
         "count": 1,
         "hours": 0,
@@ -2929,6 +2938,19 @@ window.FZ.data = {
         "avgMinPerAppt": 0,
         "contract": 14500,
         "avgContract": 14500,
+        "jobs": 1,
+        "accounts": 1,
+        "branches": "Cleveland"
+      },
+      {
+        "tech": "380 Exteriors",
+        "count": 1,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 12325.45,
+        "avgContract": 12325,
         "jobs": 1,
         "accounts": 1,
         "branches": "Cleveland"
@@ -2960,27 +2982,27 @@ window.FZ.data = {
         "branches": "Cleveland"
       },
       {
-        "tech": "Gale Gutters",
+        "tech": "Edwin Morales Roofing",
         "count": 1,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 31000,
-        "avgContract": 31000,
+        "hours": 5.5,
+        "billHours": 8,
+        "billRatio": 1.455,
+        "avgMinPerAppt": 330,
+        "contract": 2800,
+        "avgContract": 2800,
         "jobs": 1,
         "accounts": 1,
-        "branches": "Columbus"
+        "branches": "Cleveland"
       },
       {
-        "tech": "Porfirio Pacheco",
+        "tech": "Tase Inc",
         "count": 1,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 15594.35,
-        "avgContract": 15594,
+        "contract": 0,
+        "avgContract": 0,
         "jobs": 1,
         "accounts": 1,
         "branches": "Columbus"
@@ -3025,19 +3047,6 @@ window.FZ.data = {
         "branches": "Columbus"
       },
       {
-        "tech": "Matt Sherry",
-        "count": 1,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 0,
-        "avgContract": 0,
-        "jobs": 1,
-        "accounts": 1,
-        "branches": "Columbus"
-      },
-      {
         "tech": "Kerns Gutters Plus LLC",
         "count": 1,
         "hours": 0,
@@ -3046,19 +3055,6 @@ window.FZ.data = {
         "avgMinPerAppt": 0,
         "contract": 3354.81,
         "avgContract": 3355,
-        "jobs": 1,
-        "accounts": 1,
-        "branches": "Columbus"
-      },
-      {
-        "tech": "Skylights Plus",
-        "count": 1,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 4400,
-        "avgContract": 4400,
         "jobs": 1,
         "accounts": 1,
         "branches": "Columbus"
@@ -3090,7 +3086,46 @@ window.FZ.data = {
         "branches": "Columbus"
       },
       {
-        "tech": "Tase Inc",
+        "tech": "Gale Gutters",
+        "count": 1,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 31000,
+        "avgContract": 31000,
+        "jobs": 1,
+        "accounts": 1,
+        "branches": "Columbus"
+      },
+      {
+        "tech": "Porfirio Pacheco",
+        "count": 1,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 15594.35,
+        "avgContract": 15594,
+        "jobs": 1,
+        "accounts": 1,
+        "branches": "Columbus"
+      },
+      {
+        "tech": "Skylights Plus",
+        "count": 1,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 4400,
+        "avgContract": 4400,
+        "jobs": 1,
+        "accounts": 1,
+        "branches": "Columbus"
+      },
+      {
+        "tech": "Matt Sherry",
         "count": 1,
         "hours": 0,
         "billHours": 0,
@@ -3103,17 +3138,17 @@ window.FZ.data = {
         "branches": "Columbus"
       },
       {
-        "tech": "Zunun Roofing LLC",
+        "tech": "Cazales Roofing - Alfredo",
         "count": 1,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 0,
-        "avgContract": 0,
+        "contract": 9118,
+        "avgContract": 9118,
         "jobs": 1,
         "accounts": 1,
-        "branches": "Dayton"
+        "branches": "Columbus"
       },
       {
         "tech": "Gutter Doctor",
@@ -3129,14 +3164,27 @@ window.FZ.data = {
         "branches": "Dayton"
       },
       {
-        "tech": "Gutter Werks",
+        "tech": "Zunun Roofing LLC",
         "count": 1,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 1845,
-        "avgContract": 1845,
+        "contract": 0,
+        "avgContract": 0,
+        "jobs": 1,
+        "accounts": 1,
+        "branches": "Dayton"
+      },
+      {
+        "tech": "DS Windows",
+        "count": 1,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 4496,
+        "avgContract": 4496,
         "jobs": 1,
         "accounts": 1,
         "branches": "DC Metro"
@@ -3155,14 +3203,14 @@ window.FZ.data = {
         "branches": "DC Metro"
       },
       {
-        "tech": "DS Windows",
+        "tech": "Gutter Werks",
         "count": 1,
         "hours": 0,
         "billHours": 0,
         "billRatio": 0,
         "avgMinPerAppt": 0,
-        "contract": 4496,
-        "avgContract": 4496,
+        "contract": 1845,
+        "avgContract": 1845,
         "jobs": 1,
         "accounts": 1,
         "branches": "DC Metro"
@@ -3181,19 +3229,6 @@ window.FZ.data = {
         "branches": "Detroit"
       },
       {
-        "tech": "Top Experts Renovation",
-        "count": 1,
-        "hours": 0,
-        "billHours": 0,
-        "billRatio": 0,
-        "avgMinPerAppt": 0,
-        "contract": 17897,
-        "avgContract": 17897,
-        "jobs": 1,
-        "accounts": 1,
-        "branches": "Detroit"
-      },
-      {
         "tech": "Operation Exterior Shield, LLC",
         "count": 1,
         "hours": 0,
@@ -3202,6 +3237,19 @@ window.FZ.data = {
         "avgMinPerAppt": 0,
         "contract": 2590,
         "avgContract": 2590,
+        "jobs": 1,
+        "accounts": 1,
+        "branches": "Detroit"
+      },
+      {
+        "tech": "Top Experts Renovation",
+        "count": 1,
+        "hours": 0,
+        "billHours": 0,
+        "billRatio": 0,
+        "avgMinPerAppt": 0,
+        "contract": 17897,
+        "avgContract": 17897,
         "jobs": 1,
         "accounts": 1,
         "branches": "Detroit"
@@ -3249,103 +3297,103 @@ window.FZ.data = {
     "branchRows": [
       {
         "branch": "Columbus",
-        "count": 4806,
-        "techs": 46,
-        "accounts": 1654,
-        "hours": 5926.7,
+        "count": 4859,
+        "techs": 48,
+        "accounts": 1671,
+        "hours": 5975.7,
         "billHours": 3948.5,
-        "contract": 2959532.4,
+        "contract": 2986822.29,
         "avgMinPerAppt": 74
       },
       {
         "branch": "Raleigh",
-        "count": 2739,
-        "techs": 8,
-        "accounts": 342,
-        "hours": 6729.8,
-        "billHours": 1571,
-        "contract": 1367521.44,
-        "avgMinPerAppt": 147
+        "count": 2787,
+        "techs": 9,
+        "accounts": 344,
+        "hours": 6854.3,
+        "billHours": 1579,
+        "contract": 1390336.44,
+        "avgMinPerAppt": 148
       },
       {
         "branch": "Detroit",
-        "count": 2389,
+        "count": 2426,
         "techs": 24,
-        "accounts": 614,
-        "hours": 4773.7,
+        "accounts": 622,
+        "hours": 4843.5,
         "billHours": 3172.5,
-        "contract": 3237217.11,
+        "contract": 3332813.61,
         "avgMinPerAppt": 120
       },
       {
         "branch": "Cincinnati",
-        "count": 1737,
+        "count": 1763,
         "techs": 21,
-        "accounts": 394,
-        "hours": 2194.8,
+        "accounts": 400,
+        "hours": 2229.6,
         "billHours": 886.5,
-        "contract": 640207.53,
+        "contract": 662474.53,
         "avgMinPerAppt": 76
       },
       {
         "branch": "Cleveland",
-        "count": 1088,
+        "count": 1101,
         "techs": 10,
-        "accounts": 349,
-        "hours": 3153.1,
+        "accounts": 351,
+        "hours": 3165.2,
         "billHours": 2921,
-        "contract": 992513.67,
-        "avgMinPerAppt": 174
+        "contract": 999038.01,
+        "avgMinPerAppt": 172
       },
       {
         "branch": "DC Metro",
-        "count": 928,
+        "count": 952,
         "techs": 11,
-        "accounts": 380,
-        "hours": 3221.6,
-        "billHours": 2054.5,
-        "contract": 1359224.05,
-        "avgMinPerAppt": 208
+        "accounts": 389,
+        "hours": 3336.8,
+        "billHours": 2134.5,
+        "contract": 1386136.05,
+        "avgMinPerAppt": 210
       },
       {
         "branch": "Nashville",
-        "count": 558,
+        "count": 573,
         "techs": 6,
-        "accounts": 254,
-        "hours": 1207.6,
+        "accounts": 259,
+        "hours": 1234.2,
         "billHours": 535.5,
-        "contract": 268080.16,
-        "avgMinPerAppt": 130
+        "contract": 272930.16,
+        "avgMinPerAppt": 129
       },
       {
         "branch": "Dayton",
         "count": 472,
         "techs": 17,
         "accounts": 191,
-        "hours": 546.1,
+        "hours": 555.5,
         "billHours": 784,
-        "contract": 284156.75,
-        "avgMinPerAppt": 69
+        "contract": 284506.75,
+        "avgMinPerAppt": 71
       },
       {
         "branch": "Richmond",
-        "count": 241,
+        "count": 245,
         "techs": 8,
-        "accounts": 99,
+        "accounts": 100,
         "hours": 86.5,
         "billHours": 71.5,
-        "contract": 296923.34,
-        "avgMinPerAppt": 22
+        "contract": 303322.09,
+        "avgMinPerAppt": 21
       },
       {
         "branch": "Indianapolis",
-        "count": 87,
+        "count": 88,
         "techs": 8,
         "accounts": 29,
-        "hours": 104.8,
+        "hours": 115.8,
         "billHours": 73.5,
         "contract": 26130,
-        "avgMinPerAppt": 72
+        "avgMinPerAppt": 79
       },
       {
         "branch": "Knoxville",
@@ -3381,135 +3429,135 @@ window.FZ.data = {
     "accountRows": [
       {
         "account": "Towne Properties - Columbus",
-        "count": 565,
-        "jobs": 442,
-        "hours": 1612.2,
+        "count": 567,
+        "jobs": 443,
+        "hours": 1612.8,
         "billHours": 385.5,
-        "contract": 341898.31,
+        "contract": 342948.28,
         "branches": "Columbus"
       },
       {
         "account": "Priestley Management Company",
-        "count": 479,
-        "jobs": 346,
-        "hours": 1238.2,
+        "count": 494,
+        "jobs": 358,
+        "hours": 1264.5,
         "billHours": 334,
-        "contract": 352888,
+        "contract": 360598,
         "branches": "Raleigh"
       },
       {
         "account": "Charleston Management",
-        "count": 438,
-        "jobs": 319,
-        "hours": 966.9,
+        "count": 445,
+        "jobs": 324,
+        "hours": 995.1,
         "billHours": 148,
-        "contract": 229240,
+        "contract": 232180,
         "branches": "Raleigh"
       },
       {
         "account": "Capital Property Solutions",
-        "count": 420,
-        "jobs": 317,
-        "hours": 556,
+        "count": 423,
+        "jobs": 320,
+        "hours": 560.2,
         "billHours": 408.5,
-        "contract": 229056.52,
+        "contract": 230889.3,
         "branches": "Columbus"
       },
       {
         "account": "Towne Properties - East Cincinnati District Office",
-        "count": 405,
-        "jobs": 352,
-        "hours": 488.3,
+        "count": 412,
+        "jobs": 356,
+        "hours": 500,
         "billHours": 227.5,
-        "contract": 142530,
+        "contract": 147655,
         "branches": "Cincinnati"
       },
       {
-        "account": "Condo Management of Columbus",
-        "count": 298,
-        "jobs": 229,
-        "hours": 317.3,
-        "billHours": 172,
-        "contract": 194288.8,
-        "branches": "Cincinnati, Columbus"
-      },
-      {
         "account": "Towne Properties - Cincinnati West District Office",
-        "count": 297,
-        "jobs": 261,
-        "hours": 266.5,
+        "count": 302,
+        "jobs": 266,
+        "hours": 273.8,
         "billHours": 127,
-        "contract": 92250,
+        "contract": 92950,
         "branches": "Cincinnati, Dayton"
       },
       {
+        "account": "Condo Management of Columbus",
+        "count": 301,
+        "jobs": 230,
+        "hours": 319.9,
+        "billHours": 172,
+        "contract": 197737.92,
+        "branches": "Cincinnati, Columbus"
+      },
+      {
         "account": "Towne Properties - Raleigh District",
-        "count": 296,
-        "jobs": 220,
-        "hours": 803.2,
+        "count": 300,
+        "jobs": 224,
+        "hours": 807.7,
         "billHours": 166.5,
-        "contract": 120150,
+        "contract": 121395,
         "branches": "Raleigh"
       },
       {
         "account": "Professional Properties Management",
-        "count": 281,
-        "jobs": 210,
-        "hours": 566.1,
+        "count": 284,
+        "jobs": 213,
+        "hours": 589.1,
         "billHours": 151.5,
-        "contract": 143659,
+        "contract": 149704,
         "branches": "Raleigh"
       },
       {
         "account": "KS Management",
-        "count": 260,
-        "jobs": 198,
-        "hours": 304.4,
+        "count": 263,
+        "jobs": 201,
+        "hours": 307.6,
         "billHours": 177.5,
-        "contract": 172777.94,
+        "contract": 173902.94,
         "branches": "DC Metro, Detroit, Grand Rapids"
       },
       {
         "account": "Associated Property Management, LLC",
-        "count": 248,
-        "jobs": 186,
-        "hours": 467.9,
+        "count": 255,
+        "jobs": 193,
+        "hours": 475.3,
         "billHours": 205,
-        "contract": 194593.28,
-        "branches": "Cincinnati, Cleveland, Columbus, Dayton"
+        "contract": 195643.28,
+        "branches": "Cincinnati, Cleveland, Columbus, Dayton, Detroit"
       },
       {
         "account": "Compass Management Professionals",
-        "count": 246,
-        "jobs": 187,
-        "hours": 292.5,
+        "count": 249,
+        "jobs": 189,
+        "hours": 295.5,
         "billHours": 250.5,
-        "contract": 213830.94,
+        "contract": 222365.44,
         "branches": "Detroit"
       },
       {
         "account": "Singh Management",
-        "count": 237,
+        "count": 239,
         "jobs": 185,
-        "hours": 937,
+        "hours": 938.6,
         "billHours": 828.5,
-        "contract": 274955.8,
+        "contract": 312342.8,
         "branches": "Detroit"
       },
       {
         "account": "Solomon Organization, LLC",
-        "count": 210,
-        "jobs": 157,
-        "hours": 334.2,
+        "count": 213,
+        "jobs": 160,
+        "hours": 336.8,
         "billHours": 421,
-        "contract": 244742,
+        "contract": 245442,
         "branches": "Cincinnati, Cleveland, Columbus, Detroit, Grand Rapids"
       },
       {
         "account": "Towne Properties - Dayton",
         "count": 167,
         "jobs": 137,
-        "hours": 154.3,
+        "hours": 155.3,
         "billHours": 118,
         "contract": 62440,
         "branches": "Cincinnati, Dayton"
@@ -3518,78 +3566,78 @@ window.FZ.data = {
         "account": "Associa On Call",
         "count": 159,
         "jobs": 121,
-        "hours": 143.1,
+        "hours": 145.6,
         "billHours": 67.5,
-        "contract": 78317.94,
+        "contract": 78667.94,
         "branches": "Cincinnati, Columbus, Dayton"
       },
       {
         "account": "RowCal Construction & Maintenance TN, LLC",
-        "count": 130,
-        "jobs": 109,
-        "hours": 263.9,
+        "count": 136,
+        "jobs": 112,
+        "hours": 277.8,
         "billHours": 119.5,
-        "contract": 44200,
+        "contract": 47700,
         "branches": "Cincinnati, Nashville, Knoxville"
       },
       {
         "account": "Kare Condominium Management Company",
-        "count": 126,
-        "jobs": 103,
-        "hours": 172.4,
+        "count": 129,
+        "jobs": 104,
+        "hours": 175.1,
         "billHours": 60.5,
-        "contract": 63210.27,
+        "contract": 68684.61,
         "branches": "Cincinnati, Cleveland"
       },
       {
         "account": "Link Real Estate Group",
         "count": 104,
         "jobs": 70,
-        "hours": 80.6,
+        "hours": 82.7,
         "billHours": 44,
-        "contract": 52964.8,
+        "contract": 53964.8,
         "branches": "Cincinnati, Columbus"
       },
       {
         "account": "In Rhodes Management, Inc",
-        "count": 95,
-        "jobs": 68,
+        "count": 98,
+        "jobs": 70,
         "hours": 198.9,
         "billHours": 479,
-        "contract": 210050,
+        "contract": 246170,
         "branches": "Detroit"
       },
       {
-        "account": "Towne Properties - Northern Kentucky",
-        "count": 80,
-        "jobs": 62,
-        "hours": 301.1,
-        "billHours": 25.5,
-        "contract": 25995,
-        "branches": "Cincinnati"
-      },
-      {
         "account": "Sentry Management - Columbus",
-        "count": 80,
-        "jobs": 67,
-        "hours": 70,
+        "count": 83,
+        "jobs": 69,
+        "hours": 71.1,
         "billHours": 52,
-        "contract": 35652.18,
+        "contract": 38637.82,
         "branches": "Columbus"
       },
       {
+        "account": "Towne Properties - Northern Kentucky",
+        "count": 81,
+        "jobs": 63,
+        "hours": 304,
+        "billHours": 25.5,
+        "contract": 26345,
+        "branches": "Cincinnati"
+      },
+      {
         "account": "Stonegate Property Management - Northern Kentucky",
-        "count": 78,
+        "count": 79,
         "jobs": 64,
         "hours": 54.4,
         "billHours": 26,
-        "contract": 26775,
+        "contract": 33775,
         "branches": "Cincinnati"
       },
       {
         "account": "Greystar Real Estate Management - NC",
-        "count": 73,
-        "jobs": 46,
+        "count": 74,
+        "jobs": 47,
         "hours": 158.4,
         "billHours": 159.5,
         "contract": 17820,
@@ -3667,7 +3715,7 @@ window.FZ.data = {
           "wo": "00222132",
           "account": "Josh Henry",
           "branch": "Detroit",
-          "tech": "Tristan Waters",
+          "tech": "Ethan Epperson",
           "appointments": 2,
           "hours": 4.2,
           "billHours": 0,
@@ -3751,7 +3799,7 @@ window.FZ.data = {
           "wo": "00212471",
           "account": "Terese M Coon",
           "branch": "Cleveland",
-          "tech": "David Frindt",
+          "tech": "Richard Hoffman",
           "appointments": 6,
           "hours": 5.1,
           "billHours": 0,
@@ -3821,7 +3869,7 @@ window.FZ.data = {
           "wo": "00199135",
           "account": "In Rhodes Management, Inc",
           "branch": "Detroit",
-          "tech": "Ethan Epperson",
+          "tech": "Will Vickers",
           "appointments": 2,
           "hours": 7.4,
           "billHours": 3,
@@ -3877,7 +3925,7 @@ window.FZ.data = {
           "wo": "00213025",
           "account": "Singh Management",
           "branch": "Detroit",
-          "tech": "Will Vickers",
+          "tech": "Ricardo Nunez",
           "appointments": 3,
           "hours": 1.5,
           "billHours": 1,
@@ -3916,20 +3964,6 @@ window.FZ.data = {
           "spanDays": 95
         },
         {
-          "wo": "00207898",
-          "account": "Adam Ferne",
-          "branch": "Columbus",
-          "tech": "Matt Velazquez",
-          "appointments": 5,
-          "hours": 6.8,
-          "billHours": 3,
-          "contract": 0,
-          "hoursPer100": 0,
-          "oldest": "2026-04-13",
-          "newest": "2026-07-15",
-          "spanDays": 93
-        },
-        {
           "wo": "00198210",
           "account": "Towne Properties - Columbus",
           "branch": "Columbus",
@@ -3944,10 +3978,24 @@ window.FZ.data = {
           "spanDays": 93
         },
         {
+          "wo": "00207898",
+          "account": "Adam Ferne",
+          "branch": "Columbus",
+          "tech": "Matt Velazquez",
+          "appointments": 5,
+          "hours": 6.8,
+          "billHours": 3,
+          "contract": 0,
+          "hoursPer100": 0,
+          "oldest": "2026-04-13",
+          "newest": "2026-07-15",
+          "spanDays": 93
+        },
+        {
           "wo": "00229284",
           "account": "Kettler Management",
           "branch": "DC Metro",
-          "tech": "Wilver Velasquez",
+          "tech": "Israel Velasquez",
           "appointments": 4,
           "hours": 3,
           "billHours": 0,
@@ -3960,121 +4008,13 @@ window.FZ.data = {
       ],
       "inProgress60Plus": [
         {
-          "wo": "00231102",
-          "account": "Walt Weiskopf",
-          "branch": "Richmond",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "",
-          "days": 102.67,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00232112",
-          "account": "BH Management Services, LLC",
-          "branch": "Cleveland",
-          "trade": "Gutters",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 83.97,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00232184",
-          "account": "Capital Property Solutions",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 83.04,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00232552",
-          "account": "Kare Condominium Management Company",
-          "branch": "Cleveland",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 83.01,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00231352",
-          "account": "Towne Properties - Columbus",
-          "branch": "Columbus",
-          "trade": "Siding",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 81.7,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00235307",
-          "account": "The Bray Company",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 80.93,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00235388",
-          "account": "Oakwood Management Company",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 79.71,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00234103",
-          "account": "Chad Jordan",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 75.82,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00235405",
-          "account": "Associated Property Management, LLC",
-          "branch": "Cleveland",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 69.04,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
           "wo": "00237078",
           "account": "Associated Property Management, LLC",
           "branch": "Cleveland",
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 67.04,
+          "days": 73.04,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4086,7 +4026,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 63.77,
+          "days": 69.77,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4098,19 +4038,7 @@ window.FZ.data = {
           "trade": "Gutters",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 62.86,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00237446",
-          "account": "Kare Condominium Management Company",
-          "branch": "Cleveland",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 62.85,
+          "days": 68.86,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4122,20 +4050,8 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 62.75,
+          "days": 68.75,
           "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00234892",
-          "account": "Gahanna Moose Lodge",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 60.87,
-          "contract": 0,
           "contractSigned": null,
           "hasSA": false
         },
@@ -4146,236 +4062,8 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 56.84,
+          "days": 62.84,
           "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00236853",
-          "account": "Condo Management of Columbus",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 49.78,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00235454",
-          "account": "Towne Properties - Columbus",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 49.77,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00232232",
-          "account": "Condo Management of Columbus",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 48.01,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00238353",
-          "account": "AMC LLC",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 46.87,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00233212",
-          "account": "Condo Administrators",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 46.83,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00234350",
-          "account": "Towne Properties - Columbus",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 46.76,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00238909",
-          "account": "Towne Properties - Columbus",
-          "branch": "Columbus",
-          "trade": "Windows",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 42.84,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00235995",
-          "account": "Select Management",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 42.82,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00236309",
-          "account": "Kramer Triad Management - Troy",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 42.03,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00240605",
-          "account": "Towne Properties - Columbus",
-          "branch": "Columbus",
-          "trade": "Windows",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 41.79,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00238731",
-          "account": "Jeffrey Braun",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 41.01,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00238865",
-          "account": "Robert Albright",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 40.95,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00233962",
-          "account": "Ackermann Group",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 40.9,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00233964",
-          "account": "Ackermann Group",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 40.89,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00233965",
-          "account": "Ackermann Group",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 40.89,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00233966",
-          "account": "Ackermann Group",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 40.85,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00238202",
-          "account": "Capital Property Solutions",
-          "branch": "Columbus",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 40.78,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00239947",
-          "account": "Associa - Community Management Corporation DC Market - Opp# 254255",
-          "branch": "DC Metro",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Return Trip Required",
-          "days": 39.95,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00239229",
-          "account": "Garrett Ochalek",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 38.79,
-          "contract": 0,
           "contractSigned": null,
           "hasSA": false
         },
@@ -4386,7 +4074,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Work Completed",
-          "days": 35.91,
+          "days": 41.91,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4398,7 +4086,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 35.81,
+          "days": 41.81,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4410,7 +4098,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 34.94,
+          "days": 40.94,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4422,7 +4110,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 34.89,
+          "days": 40.89,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4434,7 +4122,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 33.99,
+          "days": 39.99,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4446,7 +4134,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 28.92,
+          "days": 34.92,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4458,56 +4146,8 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Work Completed",
-          "days": 28.81,
+          "days": 34.81,
           "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00239707",
-          "account": "Singh Management",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 27.95,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00239799",
-          "account": "Singh Management",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 27.93,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00239800",
-          "account": "Singh Management",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 27.82,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00239801",
-          "account": "Singh Management",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 27.8,
-          "contract": 350,
           "contractSigned": null,
           "hasSA": false
         },
@@ -4518,7 +4158,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 27.01,
+          "days": 33.01,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4530,7 +4170,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 26.91,
+          "days": 32.91,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4542,7 +4182,7 @@ window.FZ.data = {
           "trade": "Siding",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 25.93,
+          "days": 31.94,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4554,7 +4194,7 @@ window.FZ.data = {
           "trade": "Gutters",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 25.91,
+          "days": 31.91,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4565,44 +4205,8 @@ window.FZ.data = {
           "branch": "DC Metro",
           "trade": "Roofing",
           "status": "In Progress",
-          "subStatus": "Return Trip Required",
-          "days": 25.06,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00241266",
-          "account": "Centerra Pointe",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 24.95,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00241265",
-          "account": "Centerra Pointe",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Quote Required",
-          "days": 24.92,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00243869",
-          "account": "Nicholson Manley",
-          "branch": "Raleigh",
-          "trade": "Roofing",
-          "status": "In Progress",
           "subStatus": "Work Completed",
-          "days": 19.83,
+          "days": 31.06,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4614,7 +4218,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "",
-          "days": 18.96,
+          "days": 24.96,
           "contract": 1000,
           "contractSigned": null,
           "hasSA": false
@@ -4626,7 +4230,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Work Completed",
-          "days": 18.93,
+          "days": 24.93,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4638,7 +4242,7 @@ window.FZ.data = {
           "trade": "Gutters",
           "status": "In Progress",
           "subStatus": "Work Completed",
-          "days": 18.92,
+          "days": 24.92,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4650,20 +4254,8 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 18.88,
+          "days": 24.88,
           "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00244198",
-          "account": "Marc  Oslar",
-          "branch": "Raleigh",
-          "trade": "Roofing",
-          "status": "In Progress",
-          "subStatus": "Return Trip Required",
-          "days": 17.88,
-          "contract": 0,
           "contractSigned": null,
           "hasSA": false
         },
@@ -4674,7 +4266,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 17.83,
+          "days": 23.83,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4686,7 +4278,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 17.79,
+          "days": 23.79,
           "contract": 500,
           "contractSigned": null,
           "hasSA": false
@@ -4698,19 +4290,19 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "In Progress",
           "subStatus": "Quote Required",
-          "days": 17.75,
+          "days": 23.75,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
         },
         {
-          "wo": "00244577",
-          "account": "Dhanajaya Kasireddy",
-          "branch": "Raleigh",
+          "wo": "00244546",
+          "account": "Jeanine Haddix",
+          "branch": "Cleveland",
           "trade": "Roofing",
           "status": "In Progress",
-          "subStatus": "Work Completed",
-          "days": 14,
+          "subStatus": "Quote Required",
+          "days": 19.8,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4724,7 +4316,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Insurance Claim",
           "subStatus": "",
-          "days": 334.88,
+          "days": 340.88,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4736,7 +4328,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Insurance Claim",
           "subStatus": "",
-          "days": 325.95,
+          "days": 331.95,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4748,7 +4340,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Insurance Claim",
           "subStatus": "",
-          "days": 322.83,
+          "days": 328.83,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4760,7 +4352,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Insurance Claim",
           "subStatus": "",
-          "days": 277.9,
+          "days": 283.9,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4772,7 +4364,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Ready to Schedule",
           "subStatus": "",
-          "days": 194.97,
+          "days": 200.97,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4784,7 +4376,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Ready to Schedule",
           "subStatus": "",
-          "days": 133.82,
+          "days": 139.82,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4796,7 +4388,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "On Hold",
           "subStatus": "Pending Deposit",
-          "days": 123.92,
+          "days": 129.92,
           "contract": 168762.5,
           "contractSigned": null,
           "hasSA": false
@@ -4808,20 +4400,8 @@ window.FZ.data = {
           "trade": "Siding",
           "status": "On Hold",
           "subStatus": "Pending Sales",
-          "days": 119.72,
+          "days": 125.72,
           "contract": 2608,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00233579",
-          "account": "Priestley Management Company",
-          "branch": "Raleigh",
-          "trade": "Roofing",
-          "status": "Pending Estimate Approval",
-          "subStatus": "",
-          "days": 89.97,
-          "contract": 350,
           "contractSigned": null,
           "hasSA": false
         },
@@ -4832,7 +4412,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Estimate Approval",
           "subStatus": "",
-          "days": 88.72,
+          "days": 94.72,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4844,7 +4424,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Estimate Approval",
           "subStatus": "",
-          "days": 82.57,
+          "days": 88.57,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4856,7 +4436,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Scheduled",
           "subStatus": "",
-          "days": 81.95,
+          "days": 87.95,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4868,32 +4448,8 @@ window.FZ.data = {
           "trade": "Windows",
           "status": "Ready to Schedule",
           "subStatus": "",
-          "days": 81.9,
+          "days": 87.9,
           "contract": 2802.42,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00234384",
-          "account": "Priestley Management Company",
-          "branch": "Raleigh",
-          "trade": "Roofing",
-          "status": "Pending Estimate Approval",
-          "subStatus": "",
-          "days": 80.95,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00232165",
-          "account": "Avenue5",
-          "branch": "DC Metro",
-          "trade": "Roofing",
-          "status": "Pending Estimate Approval",
-          "subStatus": "",
-          "days": 77.76,
-          "contract": 750,
           "contractSigned": null,
           "hasSA": false
         },
@@ -4904,7 +4460,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Estimate Approval",
           "subStatus": "",
-          "days": 77.65,
+          "days": 83.65,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4916,19 +4472,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Estimate Approval",
           "subStatus": "",
-          "days": 76.86,
-          "contract": 350,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00234041",
-          "account": "KS Management",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "Pending Estimate Approval",
-          "subStatus": "",
-          "days": 71.04,
+          "days": 82.86,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -4940,7 +4484,7 @@ window.FZ.data = {
           "trade": "Other",
           "status": "Ready to Schedule",
           "subStatus": "",
-          "days": 66.85,
+          "days": 72.85,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4952,19 +4496,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "On Hold",
           "subStatus": "Homeowner Request",
-          "days": 63.04,
-          "contract": 0,
-          "contractSigned": null,
-          "hasSA": false
-        },
-        {
-          "wo": "00235172",
-          "account": "Fellowship Evangelical Presbyterian Church",
-          "branch": "Detroit",
-          "trade": "Roofing",
-          "status": "Pending Estimate Approval",
-          "subStatus": "",
-          "days": 62.73,
+          "days": 69.04,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4976,7 +4508,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "On Hold",
           "subStatus": "",
-          "days": 60.82,
+          "days": 66.82,
           "contract": 0,
           "contractSigned": null,
           "hasSA": false
@@ -4988,7 +4520,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Ready to Schedule",
           "subStatus": "",
-          "days": 56.86,
+          "days": 62.86,
           "contract": 1350,
           "contractSigned": null,
           "hasSA": false
@@ -5000,7 +4532,7 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "Pending Estimate Approval",
           "subStatus": "",
-          "days": 56.83,
+          "days": 62.83,
           "contract": 350,
           "contractSigned": null,
           "hasSA": false
@@ -5012,8 +4544,68 @@ window.FZ.data = {
           "trade": "Roofing",
           "status": "On Hold",
           "subStatus": "Pending Material",
-          "days": 55.72,
+          "days": 61.72,
           "contract": 350,
+          "contractSigned": null,
+          "hasSA": false
+        },
+        {
+          "wo": "00236326",
+          "account": "Singh Management",
+          "branch": "Detroit",
+          "trade": "Roofing",
+          "status": "Pending Estimate Approval",
+          "subStatus": "",
+          "days": 59.91,
+          "contract": 0,
+          "contractSigned": null,
+          "hasSA": false
+        },
+        {
+          "wo": "00237996",
+          "account": "Herriman & Associates, Inc.",
+          "branch": "Detroit",
+          "trade": "Roofing",
+          "status": "Pending Estimate Approval",
+          "subStatus": "",
+          "days": 59.88,
+          "contract": 350,
+          "contractSigned": null,
+          "hasSA": false
+        },
+        {
+          "wo": "00220317",
+          "account": "Melissa Powell",
+          "branch": "Detroit",
+          "trade": "Siding",
+          "status": "On Hold",
+          "subStatus": "Homeowner Request",
+          "days": 59.77,
+          "contract": 0,
+          "contractSigned": null,
+          "hasSA": false
+        },
+        {
+          "wo": "00240148",
+          "account": "Charleston Management",
+          "branch": "Raleigh",
+          "trade": "Roofing",
+          "status": "Ready to Schedule",
+          "subStatus": "",
+          "days": 56.03,
+          "contract": 0,
+          "contractSigned": null,
+          "hasSA": false
+        },
+        {
+          "wo": "00240153",
+          "account": "Charleston Management",
+          "branch": "Raleigh",
+          "trade": "Roofing",
+          "status": "Ready to Schedule",
+          "subStatus": "",
+          "days": 56.02,
+          "contract": 0,
           "contractSigned": null,
           "hasSA": false
         }
@@ -5021,48 +4613,48 @@ window.FZ.data = {
       "notStartedByStatus": [
         {
           "status": "Scheduled",
-          "count": 351,
-          "avgDays": 10,
-          "maxDays": 82
+          "count": 333,
+          "avgDays": 9.6,
+          "maxDays": 88
         },
         {
           "status": "Ready to Schedule",
-          "count": 182,
-          "avgDays": 9.3,
-          "maxDays": 195
+          "count": 172,
+          "avgDays": 11.5,
+          "maxDays": 201
         },
         {
           "status": "Pending Estimate Approval",
-          "count": 96,
-          "avgDays": 33.3,
-          "maxDays": 90
+          "count": 86,
+          "avgDays": 19.3,
+          "maxDays": 94.7
         },
         {
           "status": "New",
-          "count": 70,
-          "avgDays": 1.3,
-          "maxDays": 42.7
+          "count": 38,
+          "avgDays": 0.2,
+          "maxDays": 8.8
         },
         {
           "status": "On Hold",
-          "count": 29,
-          "avgDays": 33.4,
-          "maxDays": 123.9
+          "count": 32,
+          "avgDays": 30.6,
+          "maxDays": 129.9
         },
         {
           "status": "Pending Insurance Claim",
           "count": 4,
-          "avgDays": 315.4,
-          "maxDays": 334.9
+          "avgDays": 321.4,
+          "maxDays": 340.9
         }
       ],
-      "notStartedTotal": 732,
+      "notStartedTotal": 665,
       "multiTouch": [
         {
           "wo": "00220969",
           "account": "Associa - Community Management Corporation DC Market - Opp# 254255",
           "branch": "DC Metro",
-          "tech": "Israel Velasquez",
+          "tech": "(unassigned)",
           "appointments": 12,
           "hours": 62.5,
           "billHours": 31.5,
@@ -5076,7 +4668,7 @@ window.FZ.data = {
           "wo": "00233652",
           "account": "Abaris Realty, Inc.",
           "branch": "DC Metro",
-          "tech": "Wilver Velasquez",
+          "tech": "Israel Velasquez",
           "appointments": 11,
           "hours": 82.9,
           "billHours": 63.5,
@@ -5146,7 +4738,7 @@ window.FZ.data = {
           "wo": "00238386",
           "account": "Blanca Quezada",
           "branch": "DC Metro",
-          "tech": "Wilver Velasquez",
+          "tech": "Santos Alfaro-Delcid",
           "appointments": 7,
           "hours": 23.8,
           "billHours": 0,
@@ -5169,20 +4761,6 @@ window.FZ.data = {
           "oldest": "2026-02-03",
           "newest": "2026-03-20",
           "spanDays": 45
-        },
-        {
-          "wo": "00212471",
-          "account": "Terese M Coon",
-          "branch": "Cleveland",
-          "tech": "David Frindt",
-          "appointments": 6,
-          "hours": 5.1,
-          "billHours": 0,
-          "contract": 1001.63,
-          "hoursPer100": 0.5,
-          "oldest": "2026-04-30",
-          "newest": "2026-08-19",
-          "spanDays": 111
         },
         {
           "wo": "00199282",
@@ -5213,10 +4791,24 @@ window.FZ.data = {
           "spanDays": 11
         },
         {
+          "wo": "00212471",
+          "account": "Terese M Coon",
+          "branch": "Cleveland",
+          "tech": "Richard Hoffman",
+          "appointments": 6,
+          "hours": 5.1,
+          "billHours": 0,
+          "contract": 1001.63,
+          "hoursPer100": 0.5,
+          "oldest": "2026-04-30",
+          "newest": "2026-08-19",
+          "spanDays": 111
+        },
+        {
           "wo": "00231609",
           "account": "Towne Properties - Columbus",
           "branch": "Columbus",
-          "tech": "Darren Vaught",
+          "tech": "Matt Large",
           "appointments": 6,
           "hours": 8.8,
           "billHours": 0,
@@ -5225,20 +4817,6 @@ window.FZ.data = {
           "oldest": "2026-08-22",
           "newest": "2026-09-16",
           "spanDays": 25
-        },
-        {
-          "wo": "00218367",
-          "account": "Tanks Direct- John Massey",
-          "branch": "DC Metro",
-          "tech": "Israel Velasquez",
-          "appointments": 6,
-          "hours": 7.7,
-          "billHours": 0,
-          "contract": 350,
-          "hoursPer100": 2.2,
-          "oldest": "2026-05-22",
-          "newest": "2026-07-09",
-          "spanDays": 48
         },
         {
           "wo": "00213959",
@@ -5255,10 +4833,24 @@ window.FZ.data = {
           "spanDays": 25
         },
         {
+          "wo": "00218367",
+          "account": "Tanks Direct- John Massey",
+          "branch": "DC Metro",
+          "tech": "Wilver Velasquez",
+          "appointments": 6,
+          "hours": 7.7,
+          "billHours": 0,
+          "contract": 350,
+          "hoursPer100": 2.2,
+          "oldest": "2026-05-22",
+          "newest": "2026-07-09",
+          "spanDays": 48
+        },
+        {
           "wo": "00219852",
           "account": "Comsource Management, Inc.",
           "branch": "DC Metro",
-          "tech": "Israel Velasquez",
+          "tech": "Santos Alfaro-Delcid",
           "appointments": 6,
           "hours": 7.1,
           "billHours": 2,
@@ -5286,7 +4878,7 @@ window.FZ.data = {
           "wo": "00234151",
           "account": "Claire Gellion",
           "branch": "Raleigh",
-          "tech": "Kevin Green",
+          "tech": "Nick Foster",
           "appointments": 6,
           "hours": 8.6,
           "billHours": 0,
@@ -5295,6 +4887,34 @@ window.FZ.data = {
           "oldest": "2026-09-10",
           "newest": "2026-11-18",
           "spanDays": 69
+        },
+        {
+          "wo": "00232132",
+          "account": "Priestley Management Company",
+          "branch": "Raleigh",
+          "tech": "Nick Foster",
+          "appointments": 6,
+          "hours": 6.2,
+          "billHours": 0,
+          "contract": 0,
+          "hoursPer100": 0,
+          "oldest": "2026-08-31",
+          "newest": "2026-09-22",
+          "spanDays": 22
+        },
+        {
+          "wo": "00242044",
+          "account": "Legere Connections",
+          "branch": "Raleigh",
+          "tech": "Nick Foster",
+          "appointments": 6,
+          "hours": 3.7,
+          "billHours": 0,
+          "contract": 0,
+          "hoursPer100": 0,
+          "oldest": "2026-11-05",
+          "newest": "2026-11-25",
+          "spanDays": 20
         },
         {
           "wo": "00222675",
@@ -5309,34 +4929,6 @@ window.FZ.data = {
           "oldest": "2026-06-25",
           "newest": "2026-08-13",
           "spanDays": 49
-        },
-        {
-          "wo": "00242044",
-          "account": "Legere Connections",
-          "branch": "Raleigh",
-          "tech": "Kevin Green",
-          "appointments": 6,
-          "hours": 3.7,
-          "billHours": 0,
-          "contract": 0,
-          "hoursPer100": 0,
-          "oldest": "2026-11-05",
-          "newest": "2026-11-25",
-          "spanDays": 20
-        },
-        {
-          "wo": "00232132",
-          "account": "Priestley Management Company",
-          "branch": "Raleigh",
-          "tech": "Maxwell Sousa",
-          "appointments": 6,
-          "hours": 6.2,
-          "billHours": 0,
-          "contract": 0,
-          "hoursPer100": 0,
-          "oldest": "2026-08-31",
-          "newest": "2026-09-22",
-          "spanDays": 22
         },
         {
           "wo": "00221259",
@@ -5370,7 +4962,7 @@ window.FZ.data = {
           "wo": "00235027",
           "account": "Daniel Giraldo",
           "branch": "Cincinnati",
-          "tech": "Randy Pfeiffer",
+          "tech": "Andrew Pruitt",
           "appointments": 5,
           "hours": 11.1,
           "billHours": 0,
@@ -5381,32 +4973,32 @@ window.FZ.data = {
           "spanDays": 23
         },
         {
-          "wo": "00213400",
-          "account": "Solomon Organization, LLC",
+          "wo": "00219825",
+          "account": "Kare Condominium Management Company",
           "branch": "Cleveland",
-          "tech": "Richard Hoffman",
+          "tech": "David Frindt",
           "appointments": 5,
-          "hours": 6.4,
+          "hours": 5.5,
           "billHours": 0,
-          "contract": 350,
-          "hoursPer100": 1.8,
-          "oldest": "2026-05-06",
-          "newest": "2026-05-12",
-          "spanDays": 6
+          "contract": 0,
+          "hoursPer100": 0,
+          "oldest": "2026-06-10",
+          "newest": "2026-10-05",
+          "spanDays": 117
         },
         {
-          "wo": "00201158",
-          "account": "Lawrence Community Management Group, Inc",
+          "wo": "00202635",
+          "account": "Associated Property Management, LLC",
           "branch": "Cleveland",
-          "tech": "Richard Hoffman",
+          "tech": "David Frindt",
           "appointments": 5,
-          "hours": 6.1,
-          "billHours": 357.5,
-          "contract": 35750,
-          "hoursPer100": 0,
-          "oldest": "2026-03-09",
-          "newest": "2026-06-30",
-          "spanDays": 113
+          "hours": 2.9,
+          "billHours": 8,
+          "contract": 800,
+          "hoursPer100": 0.4,
+          "oldest": "2026-03-05",
+          "newest": "2026-03-16",
+          "spanDays": 11
         }
       ],
       "disproportionate": [
@@ -5512,7 +5104,7 @@ window.FZ.data = {
           "wo": "00236008",
           "account": "Singh Management",
           "branch": "Detroit",
-          "tech": "Tristan Waters",
+          "tech": "Ricardo Nunez",
           "appointments": 2,
           "hours": 258.2,
           "billHours": 0,
@@ -6040,54 +5632,53 @@ window.FZ.data = {
       }
     ],
     "buckets": {
-      "<30m": 6577,
-      "30-60m": 1945,
-      "1-2h": 3599,
-      "2-4h": 2099,
-      "4-8h": 588,
-      ">8h": 271
+      "<30m": 6624,
+      "30-60m": 1991,
+      "1-2h": 3663,
+      "2-4h": 2147,
+      "4-8h": 597,
+      ">8h": 278
     },
     "findings": {
       "concerns": [
         "(unassigned) bills 1.00x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
-        "Darren Vaught bills 1.22x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
+        "Darren Vaught bills 1.20x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Richard Hoffman bills 1.14x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
-        "Will Vickers bills 1.23x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
-        "Andrew Pruitt bills 0.95x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
+        "Will Vickers bills 1.21x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
+        "Andrew Pruitt bills 0.92x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Santos Alfaro-Delcid bills 0.83x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "G3 Construction bills 1.02x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Nick Velazquez bills 1.42x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Matt Velazquez bills 1.50x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Jose Cartagena bills 1.85x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
-        "Ethan Epperson bills 1.13x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
+        "Ethan Epperson bills 1.10x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Jose Alberto-Amaya bills 0.99x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Alonzie/Lonnie Wright bills 1.45x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
         "Ryan Brady bills 1.03x actual hours (network avg 0.57x). Review crew sizing or labor allocation.",
-        "Richard Hoffman averages 258min per appointment vs network 154min. Heavy skew on this tech's book.",
-        "Santos Alfaro-Delcid averages 341min per appointment vs network 154min. Heavy skew on this tech's book.",
-        "Ethan Epperson averages 232min per appointment vs network 154min. Heavy skew on this tech's book.",
+        "Richard Hoffman averages 256min per appointment vs network 154min. Heavy skew on this tech's book.",
+        "Santos Alfaro-Delcid averages 347min per appointment vs network 154min. Heavy skew on this tech's book.",
         "Daniel Brown averages 2065min per appointment vs network 154min. Heavy skew on this tech's book."
       ],
       "watch": [
-        "63 work orders are In Progress 14+ days. Oldest: WO 00231102 (103 days, Walt Weiskopf). Should be closed or escalated.",
-        "732 Repair WOs are not yet started; the oldest has been in \"Pending Insurance Claim\" for 335 days (WO 00198032, Associa Tennessee). Slow-scheduling backlog.",
+        "25 work orders are In Progress 14+ days. Oldest: WO 00237078 (73 days, Associated Property Management, LLC). Should be closed or escalated.",
+        "665 Repair WOs are not yet started; the oldest has been in \"Pending Insurance Claim\" for 341 days (WO 00198032, Associa Tennessee). Slow-scheduling backlog.",
         "25 work orders are eating disproportionate hours vs their contract value. Top offender: WO 00237240 (649.7h on $350 contract).",
-        "4700 appointments have no Actual End — either still in progress or never closed out. Likely a data hygiene problem in Salesforce."
+        "4713 appointments have no Actual End — either still in progress or never closed out. Likely a data hygiene problem in Salesforce."
       ],
       "positives": [
-        "Darren Vaught runs 857 appointments at just 70min avg — efficient dispatch density.",
-        "Nick Foster runs 777 appointments at just 94min avg — efficient dispatch density.",
-        "Chris Coyour runs 729 appointments at just 115min avg — efficient dispatch density.",
-        "Kevin Green runs 637 appointments at just 104min avg — efficient dispatch density.",
-        "Wayne Young runs 542 appointments at just 101min avg — efficient dispatch density.",
-        "Will Vickers runs 484 appointments at just 117min avg — efficient dispatch density.",
-        "David Frindt runs 478 appointments at just 118min avg — efficient dispatch density.",
-        "Maxwell Sousa runs 476 appointments at just 113min avg — efficient dispatch density.",
-        "Edwin Irizarry-Vasquez runs 439 appointments at just 109min avg — efficient dispatch density.",
-        "Wilver Velasquez runs 384 appointments at just 115min avg — efficient dispatch density.",
-        "Andrii Shvets runs 356 appointments at just 96min avg — efficient dispatch density.",
-        "Andrew Pruitt runs 344 appointments at just 74min avg — efficient dispatch density.",
-        "G3 Construction runs 326 appointments at just 7min avg — efficient dispatch density.",
+        "Darren Vaught runs 869 appointments at just 71min avg — efficient dispatch density.",
+        "Nick Foster runs 780 appointments at just 95min avg — efficient dispatch density.",
+        "Chris Coyour runs 741 appointments at just 115min avg — efficient dispatch density.",
+        "Kevin Green runs 659 appointments at just 104min avg — efficient dispatch density.",
+        "Wayne Young runs 559 appointments at just 99min avg — efficient dispatch density.",
+        "Will Vickers runs 497 appointments at just 116min avg — efficient dispatch density.",
+        "Maxwell Sousa runs 494 appointments at just 113min avg — efficient dispatch density.",
+        "David Frindt runs 484 appointments at just 118min avg — efficient dispatch density.",
+        "Edwin Irizarry-Vasquez runs 446 appointments at just 107min avg — efficient dispatch density.",
+        "Wilver Velasquez runs 384 appointments at just 119min avg — efficient dispatch density.",
+        "Andrii Shvets runs 357 appointments at just 101min avg — efficient dispatch density.",
+        "Andrew Pruitt runs 346 appointments at just 75min avg — efficient dispatch density.",
+        "G3 Construction runs 327 appointments at just 7min avg — efficient dispatch density.",
         "Nick Velazquez runs 247 appointments at just 91min avg — efficient dispatch density.",
         "Matt Velazquez runs 211 appointments at just 71min avg — efficient dispatch density.",
         "Gavyn Stone runs 203 appointments at just 111min avg — efficient dispatch density.",
@@ -6095,7 +5686,7 @@ window.FZ.data = {
       ]
     },
     "benchmarks": {
-      "avgBillRatio": 0.5710000000000001,
+      "avgBillRatio": 0.5660000000000001,
       "avgMinPerAppt": 154
     },
     "tabs": [
